@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T17:59:09Z",
+  "generated_at": "2026-11-28T23:34:59Z",
   "articles": [
     {
       "rank": 1,
@@ -73,20 +73,6 @@
     },
     {
       "rank": 6,
-      "hn_id": 50679653,
-      "title": "AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
-      "title_ja": "AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
-      "hn_url": "https://news.ycombinator.com/item?id=50679653",
-      "source_url": "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
-      "image_url": "https://lh3.googleusercontent.com/wHhZuc4W5BpN52Utujo0ULdCYXAs3Te6FJciZLi6_9XCZetqt4L5692CUcYqPdXcGZC8dLimY3dezJZdyk_4bhwsKg=s128-rj-sc0x00ffffff",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-11-28T17:05:57Z",
-      "summary_ja": "Title: AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD\nArticle title: AI Chat Exporter - Chrome Web Store\nDescription: Save ChatGPT, Gemini, Claude, Grok, and DeepSeek chats as Markdown, HTML, Word, or PDF. Chats stay on your device.\n\nArticle text:\nAI Chat Exporter - Chrome Web Store chrome web store My extensions \u0026 themes\nSign in chrome web store Discover Extensions Themes AI Chat Exporter\nShare Extension Tools Add to Chrome Overview\nSave ChatGPT, Gemini, Claude, Grok, and DeepSeek chats as Markdown, HTML, Word, or PDF. Chats stay on your device.\nAI Chat Exporter lets you save and export conversations from ChatGPT, Gemini, Claude, Grok, and DeepSeek into clean, well-formatted files with one click.\nSUPPORTED PLATFORMS:\n- ChatGPT (chatgpt.com)\n- Google Gemini (gemini.google.com)\n- Claude (claude.ai)\n- Grok (grok.com)\n- DeepSeek (chat.deepseek.com)\nEXPORT FOR…"
-    },
-    {
-      "rank": 7,
       "hn_id": 50675972,
       "title": "Refusals and Fallback of Anthropic Models",
       "title_ja": "Refusals and Fallback of Anthropic Models",
@@ -100,20 +86,21 @@
       "summary_ja": "Title: Refusals and Fallback of Anthropic Models\nArticle title: Refusals and fallback - Claude Platform Docs\nDescription: How Claude Fable models, Claude Opus models, Claude Sonnet 5.5, and Claude Haiku 5.5 return classifier refusals and how to retry refused requests on a fallback model.\n\nArticle text:\nRefusals and fallback - Claude Platform Docs Claude Platform Docs Messages\nHow Claude Fable models, Claude Opus models, Claude Sonnet 5.5, and Claude Haiku 5.5 return classifier refusals and how to retry refused requests on a fallback model.\n Limited support for other models; see details\nClaude Fable 5.2, Claude Fable 5.1, Claude Fable 5, Claude Opus 5.5, Claude Opus 5, Claude Sonnet 5.5, and Claude Haiku 5.5 include safety classifiers that can decline a request. When that happens, you receive a normal response, not an error, with stop_reason: \"refusal\" . Its stop_details.category names t…"
     },
     {
-      "rank": 8,
-      "hn_id": 50676138,
-      "title": "Cryptography Incident Review Group",
-      "title_ja": "Cryptography Incident Review Group",
-      "hn_url": "https://news.ycombinator.com/item?id=50676138",
-      "source_url": "https://cirg.org/",
+      "rank": 7,
+      "hn_id": 50679653,
+      "title": "AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
+      "title_ja": "AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
+      "hn_url": "https://news.ycombinator.com/item?id=50679653",
+      "source_url": "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
+      "image_url": "https://lh3.googleusercontent.com/wHhZuc4W5BpN52Utujo0ULdCYXAs3Te6FJciZLi6_9XCZetqt4L5692CUcYqPdXcGZC8dLimY3dezJZdyk_4bhwsKg=s128-rj-sc0x00ffffff",
       "score": 1,
-      "final_score": 1,
+      "final_score": 2,
       "comments": 0,
-      "posted_at": "2026-11-28T09:44:39Z",
-      "summary_ja": "Title: Cryptography Incident Review Group\nDescription: The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.\n\nArticle text:\nCryptography Incident Review Group\nThe CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.\nWe advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience.\nIf you would like to contribute, we would be glad to hear from you .\nper member. --\u003e\nDivesh Aggarwal National University of Singapore\nMatthew Green Johns Hopkins University\nNadia Heninger UC San Diego \u0026 Inria Saclay\nAayush Jain Carnegie Mellon University\nHuijia (Rachel) Lin University of Washington\nVadim Lyubashevsky IBM Research\nAlexander May Ruhr University Bochum\nDaniele Micciancio UC San Diego\nPhong Nguyen Inria Paris and ENS/PSL\nChris Peikert University of Michigan\nJonathan Rouach…"
+      "posted_at": "2026-11-28T17:05:57Z",
+      "summary_ja": "Title: AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD\nArticle title: AI Chat Exporter - Chrome Web Store\nDescription: Save ChatGPT, Gemini, Claude, Grok, and DeepSeek chats as Markdown, HTML, Word, or PDF. Chats stay on your device.\n\nArticle text:\nAI Chat Exporter - Chrome Web Store chrome web store My extensions \u0026 themes\nSign in chrome web store Discover Extensions Themes AI Chat Exporter\nShare Extension Tools Add to Chrome Overview\nSave ChatGPT, Gemini, Claude, Grok, and DeepSeek chats as Markdown, HTML, Word, or PDF. Chats stay on your device.\nAI Chat Exporter lets you save and export conversations from ChatGPT, Gemini, Claude, Grok, and DeepSeek into clean, well-formatted files with one click.\nSUPPORTED PLATFORMS:\n- ChatGPT (chatgpt.com)\n- Google Gemini (gemini.google.com)\n- Claude (claude.ai)\n- Grok (grok.com)\n- DeepSeek (chat.deepseek.com)\nEXPORT FOR…"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "hn_id": 50673192,
       "title": "Game-Changing Move Just Gave America the Edge over China in AI",
       "title_ja": "Game-Changing Move Just Gave America the Edge over China in AI",
@@ -124,6 +111,19 @@
       "comments": 1,
       "posted_at": "2026-11-28T00:38:56Z",
       "summary_ja": "AI 分野でアメリカが中国に対して優位に立った、ゲームを変える動き"
+    },
+    {
+      "rank": 9,
+      "hn_id": 50683089,
+      "title": "MatchBit: A matchmaking API for your AI agent",
+      "title_ja": "MatchBit: A matchmaking API for your AI agent",
+      "hn_url": "https://news.ycombinator.com/item?id=50683089",
+      "source_url": "https://www.matchbit.ai/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-11-28T23:00:43Z",
+      "summary_ja": "Title: MatchBit: A matchmaking API for your AI agent\nArticle title: Matchbit — There’s a match for that.\nDescription: Find unexpected opportunities with a matchmaking API for your AI.\n\nArticle text:\nmatchbit How it works Docs Log in Try Matchbit There’s a match for that.\nFind unexpected opportunities with a matchmaking API for your AI .\nCopy prompt Read and follow the instructions for Matchbit:\nhttps://www.matchbit.ai/llms.txt Match through shared context\nMatchbit parses your AI context to connect you with others\nRead and follow the instructions for Matchbit:\nhttps://www.matchbit.ai/llms.txt\nI pulled together a few searches and offers from our chats. What would you like me to post?\nA GTM partner in SF for my app that turns customer interviews into research notes.\nA founding product designer role at a startup building tools for researchers.\nA secondhand ergonomic office chair in SF for my…"
     },
     {
       "rank": 10,
@@ -141,6 +141,33 @@
     },
     {
       "rank": 11,
+      "hn_id": 50683063,
+      "title": "Knuth pauses bug bounty because of too many LLM submissions",
+      "title_ja": "Knuth pauses bug bounty because of too many LLM submissions",
+      "hn_url": "https://news.ycombinator.com/item?id=50683063",
+      "source_url": "https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-11-28T22:58:04Z",
+      "summary_ja": "Title: Knuth pauses bug bounty because of too many LLM submissions\nArticle title: Knuth: Moratorium\n\nArticle text:\nFor more than fifty years I've been welcoming reports from readers\nof errors in my books, so that I can correct them before new copies\nare printed.\nAlas, the rise of LLMs has increased the productivity of my readers\nso greatly that error reports are now being submitted much faster\nthan I can read them!\nThis content is very important to me, and I wish to take personal\nresponsibility for getting everything right. Therefore I insist\non verifying everything carefully.\nThat takes time. But the amount of available time is now less\nthan zero.\nRandom sampling indicates that the vast majority of errors that\nhave been reported in recent weeks are repeats of issues already\nsubmitted by others.\nTherefore, I shall not be able to look at any error reports\nsubmitted after 25 November, 2026…"
+    },
+    {
+      "rank": 12,
+      "hn_id": 50682866,
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "title_ja": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "hn_url": "https://news.ycombinator.com/item?id=50682866",
+      "source_url": "https://lmwarden.com/leanprompt/audits/",
+      "image_url": "https://lmwarden.com/leanprompt/assets/og-image.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-11-28T22:36:44Z",
+      "summary_ja": "Title: Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need\nArticle title: Audits | leanprompt\nDescription: Audits of public repositories: what each app’s LLM calls get wrong and what it costs, estimated from the code, dated, with the maintainers’ response.\nHN text: Hi HN. We build LM Warden, a self-hosted LLM gateway, so we spend our days looking at what apps actually send to model APIs. We see same mistakes popping up over and over again; everywhere in github projects with thousands of stars and in small vibecoded apps. We classified them and wrote down as rules and turned them into leanprompt - a skill + scripts that your agent use to code review projects that call external llm providers. Then we ran it on public repositories: 32 apps so far, among them NextChat (89k stars), MiroFish (87k), OpenMontage (84k), screenshot-to-code (81k), learn-claude-code (81k),…"
+    },
+    {
+      "rank": 13,
       "hn_id": 50679780,
       "title": "Signs of AI Writing, Backed by Data",
       "title_ja": "Signs of AI Writing, Backed by Data",
@@ -152,6 +179,19 @@
       "comments": 0,
       "posted_at": "2026-11-28T17:19:59Z",
       "summary_ja": "Title: Signs of AI Writing, Backed by Data\nArticle title: 9 Signs of AI Writing, Backed by Data | Pangram\nDescription: We measured 9 telltale signs of AI writing, from em dashes to \"delve\" to bullet lists, across millions of AI and human documents. Here's what we found.\n\nArticle text:\n9 Signs of AI Writing, Backed by Data | Pangram\nSkip to main content Products\nLogin Try It for Free Try It for Free 9 Signs of AI Writing, Backed by Data\nWe measured 9 telltale signs of AI writing, from em dashes to \"delve\". Here's what we found.\nBy Elyas Masrour · Updated November 2026\nYou probably know the giveaways. The word \"delve\". The scattered em dashes. The off-putting emojis, or advanced formatting where it shouldn't be. Or maybe, you can't put your finger on it, but a certain document just smells like AI .\nYou're likely to be right. Research has shown that individuals can train their personal intu…"
+    },
+    {
+      "rank": 14,
+      "hn_id": 50676138,
+      "title": "Cryptography Incident Review Group",
+      "title_ja": "Cryptography Incident Review Group",
+      "hn_url": "https://news.ycombinator.com/item?id=50676138",
+      "source_url": "https://cirg.org/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-11-28T09:44:39Z",
+      "summary_ja": "Title: Cryptography Incident Review Group\nDescription: The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.\n\nArticle text:\nCryptography Incident Review Group\nThe CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.\nWe advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience.\nIf you would like to contribute, we would be glad to hear from you .\nper member. --\u003e\nDivesh Aggarwal National University of Singapore\nMatthew Green Johns Hopkins University\nNadia Heninger UC San Diego \u0026 Inria Saclay\nAayush Jain Carnegie Mellon University\nHuijia (Rachel) Lin University of Washington\nVadim Lyubashevsky IBM Research\nAlexander May Ruhr University Bochum\nDaniele Micciancio UC San Diego\nPhong Nguyen Inria Paris and ENS/PSL\nChris Peikert University of Michigan\nJonathan Rouach…"
     }
   ]
 }

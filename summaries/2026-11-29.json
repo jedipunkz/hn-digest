@@ -1,9 +1,23 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T15:12:18Z",
+  "generated_at": "2026-11-29T22:31:07Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 50692564,
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_ja": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "hn_url": "https://news.ycombinator.com/item?id=50692564",
+      "source_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "image_url": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "score": 75,
+      "final_score": 157,
+      "comments": 18,
+      "posted_at": "2026-11-29T21:46:02Z",
+      "summary_ja": "Title: MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"\nArticle title: ckpt · zkpstandard/latticefrontier@fc671dd · GitHub\nDescription: Contribute to zkpstandard/latticefrontier development by creating an account on GitHub.\n\nArticle text:\nckpt · zkpstandard/latticefrontier@fc671dd · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one…"
+    },
+    {
+      "rank": 2,
       "hn_id": 50685165,
       "title": "Human tutors beat AI at difficult maths teaching",
       "title_ja": "Human tutors beat AI at difficult maths teaching",
@@ -15,20 +29,6 @@
       "comments": 0,
       "posted_at": "2026-11-29T05:08:00Z",
       "summary_ja": "Title: Human tutors beat AI at difficult maths teaching\nArticle title: Cambridge University study finds AI no match for maths teachers\nDescription: Students were less stressed and solved more problems with help from a human teacher, study shows.\n\nArticle text:\nSkip to content Watch Live British Broadcasting Corporation Home\nHome News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Weather Newsletters Watch Live Human tutors beat AI at difficult maths teaching\nShare Save Add as preferred on Google Katy Prickett Getty Images Sixth form students found the maths increasingly manageable if they were paired with a human teacher rather than an AI chatbox, experiment shows A human teacher was found to be better at helping students tackle difficult maths questions than an artificial intelligence (AI) tutor, according to research.\nResearchers from the Univ…"
-    },
-    {
-      "rank": 2,
-      "hn_id": 50685191,
-      "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
-      "title_ja": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
-      "hn_url": "https://news.ycombinator.com/item?id=50685191",
-      "source_url": "https://github.com/ccygod/evolving-profile",
-      "image_url": "https://repository-images.githubusercontent.com/1383680853/c3d63004-4da5-48d9-93f4-e312f9c3de72",
-      "score": 2,
-      "final_score": 4,
-      "comments": 0,
-      "posted_at": "2026-11-29T05:11:13Z",
-      "summary_ja": "Title: Evolving Profile – Local-First AI Memory OS for Claude Code and Codex\nArticle title: GitHub - ccygod/evolving-profile: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Research, Agent Process Memory \u0026 Live Trace Graph (94.6% PersonaMem-32K, 0 bytes to cloud, MIT). · GitHub\nDescription: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Research, Agent Process Memory \u0026 Live Trace Graph (94.6% PersonaMem-32K, 0 bytes to cloud, MIT). - ccygod/evolving-profile\n\nArticle text:\nGitHub - ccygod/evolving-profile: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Resear…"
     },
     {
       "rank": 3,
@@ -46,6 +46,20 @@
     },
     {
       "rank": 4,
+      "hn_id": 50685191,
+      "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+      "title_ja": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+      "hn_url": "https://news.ycombinator.com/item?id=50685191",
+      "source_url": "https://github.com/ccygod/evolving-profile",
+      "image_url": "https://repository-images.githubusercontent.com/1383680853/c3d63004-4da5-48d9-93f4-e312f9c3de72",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:11:13Z",
+      "summary_ja": "Title: Evolving Profile – Local-First AI Memory OS for Claude Code and Codex\nArticle title: GitHub - ccygod/evolving-profile: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Research, Agent Process Memory \u0026 Live Trace Graph (94.6% PersonaMem-32K, 0 bytes to cloud, MIT). · GitHub\nDescription: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Research, Agent Process Memory \u0026 Live Trace Graph (94.6% PersonaMem-32K, 0 bytes to cloud, MIT). - ccygod/evolving-profile\n\nArticle text:\nGitHub - ccygod/evolving-profile: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Resear…"
+    },
+    {
+      "rank": 5,
       "hn_id": 50685265,
       "title": "Show HN: Appstore for your AI (that also checks for malware)",
       "title_ja": "Show HN: Appstore for your AI (that also checks for malware)",
@@ -59,61 +73,7 @@
       "summary_ja": "Title: Show HN: Appstore for your AI (that also checks for malware)\nArticle title: Calyban: install Claude Code skills \u0026 MCP servers in 1 click\nDescription: Free for Windows and Linux. Install 12,000+ skills, MCP servers and plugins into Claude Code, Codex, Cursor, Copilot and Gemini CLI in one click, with Undo.\nHN text: few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\" So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills, plugins, subagents (that refreshes every 6 hours) and you can search in plai…"
     },
     {
-      "rank": 5,
-      "hn_id": 50688570,
-      "title": "Local LLMs on 12 GB of VRAM: what fits and how fast",
-      "title_ja": "Local LLMs on 12 GB of VRAM: what fits and how fast",
-      "hn_url": "https://news.ycombinator.com/item?id=50688570",
-      "source_url": "https://thestacksentinel.com/lab/12gb-vram/",
-      "image_url": "https://thestacksentinel.com/og-home.png",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-11-29T15:03:05Z",
-      "summary_ja": "Title: Local LLMs on 12 GB of VRAM: what fits and how fast\nArticle title: Local LLMs on 12 GB of VRAM: what fits and how fast — The Stack Sentinel\nDescription: What fits a 12 GB GPU and how fast it runs: Qwen3 1.7B, Gemma 4 12B and Qwen3 14B at up to 32,768 tokens of context with every KV cache type, measured with llama.cpp b12723 on our NVIDIA GeForce RTX 4070 SUPER.\n\nArticle text:\nLocal LLMs on 12 GB of VRAM: what fits and how fast — The Stack Sentinel Skip to content THE STACK SENTINEL . Lab Latest Topics AI Security Languages DevOps Web Databases Backend Developer Tools All topics AI Security Languages DevOps Web Databases Backend Developer Tools Node.js Formats About Saved Light theme Search articles / All Release breakdowns Releases Migration guides Migrations Comparisons Comparisons Explainers Explainers News News Security analyses Security Lab reports Lab Home / Lab / 12 GB VRAM…"
-    },
-    {
       "rank": 6,
-      "hn_id": 50688388,
-      "title": "How much should you let AI code for you in 2026?",
-      "title_ja": "How much should you let AI code for you in 2026?",
-      "hn_url": "https://news.ycombinator.com/item?id=50688388",
-      "source_url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-11-29T14:46:54Z",
-      "summary_ja": "Title: How much should you let AI code for you in 2026?\nArticle title: How much should you let AI code for you in 2026? [Dmitry Frank]\n\nArticle text:\nNerdlog: fast, remote-first, multi-host TUI log viewer with timeline histogram and no central server , or how I implemented a radically simple alternative to Graylog (Go)\nMontray: a tray icon and desktop alerts for systemd services and custom health checks (Go, Rust)\nMultiload-Qubes : System monitor charts right in XFCE panel for Qubes OS (Rust)\nGeekmarks : an Open-Source, API -driven, geeky bookmarking service (Go)\nConnect Four 3D : a virtual 3D board game (Rust)\nBot Terminal : a crossplatform utility that performs binary data exchange via serial port. It allows one to set up flexible rules about how to reply to various requests (C++, Qt)\nReliable, Secure and Universal Backup for U2F Token\nTreating Email More Like a Password Manager\nHow mu…"
-    },
-    {
-      "rank": 7,
-      "hn_id": 50685347,
-      "title": "Finish engineering – the half AI doesn't make cheap",
-      "title_ja": "Finish engineering – the half AI doesn't make cheap",
-      "hn_url": "https://news.ycombinator.com/item?id=50685347",
-      "source_url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
-      "image_url": "https://roderick.dev/og-image.png",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-11-29T05:46:39Z",
-      "summary_ja": "Title: Finish engineering – the half AI doesn't make cheap\nArticle title: Finish engineering -- the half AI doesn't make cheap -- Roderick.Dev\nDescription: AI made building cheap. Finishing is now most of the work.\n\nArticle text:\nSkip to main content roderick . dev Tom Roderick, PhD pages Home\nFinish engineering -- the half AI doesn't make cheap\nLike many, I’ve been amazed at how AI can be used to improve speed to delivery. Core to success in delivery is ensuring that quality doesn’t slip. The last thing someone wants to hear at a product launch is “well, it worked on my computer!”\nThere is a gap, somewhere between “it runs” and “other people can rely on it.” Certainly this gap isn’t new in software, but it has changed as agentic coding exposes it dramatically. AI tools have made “it runs” cheap in every sense. That makes crossing over to “other people can rely on it” both harder to see…"
-    },
-    {
-      "rank": 8,
-      "hn_id": 50685253,
-      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
-      "title_ja": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
-      "hn_url": "https://news.ycombinator.com/item?id=50685253",
-      "source_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-      "score": 2,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-11-29T05:24:19Z",
-      "summary_ja": "Title: DeepMind chief says recent leap in AI capabilities is from self-improvement"
-    },
-    {
-      "rank": 9,
       "hn_id": 50688654,
       "title": "Show HN: OpenTimeline – a shared timeline for people and AI agents",
       "title_ja": "Show HN: OpenTimeline – a shared timeline for people and AI agents",
@@ -127,7 +87,102 @@
       "summary_ja": "Title: Show HN: OpenTimeline – a shared timeline for people and AI agents\nArticle title: GitHub - mateonunez/opentimeline: Self-hosted timeline for people and AI agents. Share updates with evidence, find decisions later, and connect agents over MCP. MIT. · GitHub\nDescription: Self-hosted timeline for people and AI agents. Share updates with evidence, find decisions later, and connect agents over MCP. MIT. - mateonunez/opentimeline\n\nArticle text:\nGitHub - mateonunez/opentimeline: Self-hosted timeline for people and AI agents. Share updates with evidence, find decisions later, and connect agents over MCP. MIT. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement…"
     },
     {
+      "rank": 7,
+      "hn_id": 50688388,
+      "title": "How much should you let AI code for you in 2026?",
+      "title_ja": "How much should you let AI code for you in 2026?",
+      "hn_url": "https://news.ycombinator.com/item?id=50688388",
+      "source_url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T14:46:54Z",
+      "summary_ja": "Title: How much should you let AI code for you in 2026?\nArticle title: How much should you let AI code for you in 2026? [Dmitry Frank]\n\nArticle text:\nNerdlog: fast, remote-first, multi-host TUI log viewer with timeline histogram and no central server , or how I implemented a radically simple alternative to Graylog (Go)\nMontray: a tray icon and desktop alerts for systemd services and custom health checks (Go, Rust)\nMultiload-Qubes : System monitor charts right in XFCE panel for Qubes OS (Rust)\nGeekmarks : an Open-Source, API -driven, geeky bookmarking service (Go)\nConnect Four 3D : a virtual 3D board game (Rust)\nBot Terminal : a crossplatform utility that performs binary data exchange via serial port. It allows one to set up flexible rules about how to reply to various requests (C++, Qt)\nReliable, Secure and Universal Backup for U2F Token\nTreating Email More Like a Password Manager\nHow mu…"
+    },
+    {
+      "rank": 8,
+      "hn_id": 50692733,
+      "title": "A Portable Private Personal AI by Rust",
+      "title_ja": "A Portable Private Personal AI by Rust",
+      "hn_url": "https://news.ycombinator.com/item?id=50692733",
+      "source_url": "https://github.com/PooyaEimandar/PR3",
+      "image_url": "https://opengraph.githubassets.com/cceea4e52e1a41740dd2bced48a1752f2646b7facbd519c668e791a20d648ffe/PooyaEimandar/PR3",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T22:01:39Z",
+      "summary_ja": "Title: A Portable Private Personal AI by Rust\nArticle title: GitHub - PooyaEimandar/PR3: A Portable Private AI · GitHub\nDescription: A Portable Private AI. Contribute to PooyaEimandar/PR3 development by creating an account on GitHub.\n\nArticle text:\nGitHub - PooyaEimandar/PR3: A Portable Private AI · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusin…"
+    },
+    {
+      "rank": 9,
+      "hn_id": 50685347,
+      "title": "Finish engineering – the half AI doesn't make cheap",
+      "title_ja": "Finish engineering – the half AI doesn't make cheap",
+      "hn_url": "https://news.ycombinator.com/item?id=50685347",
+      "source_url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "image_url": "https://roderick.dev/og-image.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:46:39Z",
+      "summary_ja": "Title: Finish engineering – the half AI doesn't make cheap\nArticle title: Finish engineering -- the half AI doesn't make cheap -- Roderick.Dev\nDescription: AI made building cheap. Finishing is now most of the work.\n\nArticle text:\nSkip to main content roderick . dev Tom Roderick, PhD pages Home\nFinish engineering -- the half AI doesn't make cheap\nLike many, I’ve been amazed at how AI can be used to improve speed to delivery. Core to success in delivery is ensuring that quality doesn’t slip. The last thing someone wants to hear at a product launch is “well, it worked on my computer!”\nThere is a gap, somewhere between “it runs” and “other people can rely on it.” Certainly this gap isn’t new in software, but it has changed as agentic coding exposes it dramatically. AI tools have made “it runs” cheap in every sense. That makes crossing over to “other people can rely on it” both harder to see…"
+    },
+    {
       "rank": 10,
+      "hn_id": 50692814,
+      "title": "Aisin chip embeds AI weights and OS in integrated memory",
+      "title_ja": "Aisin chip embeds AI weights and OS in integrated memory",
+      "hn_url": "https://news.ycombinator.com/item?id=50692814",
+      "source_url": "https://www.gumtree.com/news/cars/aisin-chip-embeds-ai-weights-os-integrated-memory",
+      "image_url": "https://www.gumtree.com/guides/n/aisin-chip-embeds-ai-weights-os-integrated-memory-b3e6c4a5.jpg",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T22:10:01Z",
+      "summary_ja": "Title: Aisin chip embeds AI weights and OS in integrated memory\nArticle title: AISIN chip embeds AI weights and OS in integrated memory\nDescription: Toyota supplier AISIN has developed a chip that stores AI weights and OS in STT-MRAM, cutting boot time and shrinking weight data.\n\nArticle text:\nGumtree Sign up Login Post Ad Cars \u0026 Vehicles\nCameras, Camcorders \u0026 Studio Equipment\nClothes, Footwear \u0026 Accessories\nMusical Instruments \u0026 DJ Equipment\nPhones, Mobile Phones \u0026 Telecoms\nCustomer Service \u0026 Call Centre\nTransport, Logistics \u0026 Delivery\nAISIN chip embeds AI weights and OS in integrated memory\nAISIN chip embeds AI weights and OS in integrated memory\nToyota supplier AISIN has developed a chip that stores AI weights and OS in STT-MRAM, cutting boot time and shrinking weight data.\nToyota supplier AISIN and Tohoku University have developed a system-on-chip in which AI model weights and the op…"
+    },
+    {
+      "rank": 11,
+      "hn_id": 50688570,
+      "title": "Local LLMs on 12 GB of VRAM: what fits and how fast",
+      "title_ja": "Local LLMs on 12 GB of VRAM: what fits and how fast",
+      "hn_url": "https://news.ycombinator.com/item?id=50688570",
+      "source_url": "https://thestacksentinel.com/lab/12gb-vram/",
+      "image_url": "https://thestacksentinel.com/og-home.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T15:03:05Z",
+      "summary_ja": "Title: Local LLMs on 12 GB of VRAM: what fits and how fast\nArticle title: Local LLMs on 12 GB of VRAM: what fits and how fast — The Stack Sentinel\nDescription: What fits a 12 GB GPU and how fast it runs: Qwen3 1.7B, Gemma 4 12B and Qwen3 14B at up to 32,768 tokens of context with every KV cache type, measured with llama.cpp b12723 on our NVIDIA GeForce RTX 4070 SUPER.\n\nArticle text:\nLocal LLMs on 12 GB of VRAM: what fits and how fast — The Stack Sentinel Skip to content THE STACK SENTINEL . Lab Latest Topics AI Security Languages DevOps Web Databases Backend Developer Tools All topics AI Security Languages DevOps Web Databases Backend Developer Tools Node.js Formats About Saved Light theme Search articles / All Release breakdowns Releases Migration guides Migrations Comparisons Comparisons Explainers Explainers News News Security analyses Security Lab reports Lab Home / Lab / 12 GB VRAM…"
+    },
+    {
+      "rank": 12,
+      "hn_id": 50685253,
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "title_ja": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "hn_url": "https://news.ycombinator.com/item?id=50685253",
+      "source_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:24:19Z",
+      "summary_ja": "Title: DeepMind chief says recent leap in AI capabilities is from self-improvement"
+    },
+    {
+      "rank": 13,
+      "hn_id": 50692838,
+      "title": "New Chat-GPT AI FLEY Cool AI Web Free Groq API",
+      "title_ja": "New Chat-GPT AI FLEY Cool AI Web Free Groq API",
+      "hn_url": "https://news.ycombinator.com/item?id=50692838",
+      "source_url": "https://fleyaiweb.netlify.app",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T22:12:46Z",
+      "summary_ja": "Title: New Chat-GPT AI FLEY Cool AI Web Free Groq API\nArticle title: FLEY AI — кибер-помощник\nDescription: Голосовой ИИ-помощник для программистов, сисадминов и ИБ-специалистов: чат, терминал, Python, инструменты безопасности, база из 1500+ команд.\n\nArticle text:\nFLEY AI — кибер-помощник\nFLEY AI cyber/dev\nготов\nнет ключа\n🔊\n⤓\n◉ ЧАТ\n›_ DEV\n⚙ ИНСТР.\n☰ БАЗА\n⌖ КАРТА\n♫ МУЗЫКА\n✎ ПАМЯТЬ\n☼ НАСТР.\n📎\n🖥\n📷\n🎙\n▶\nТерминал\nРедактор кода\nfley@web:~$\nPython (в браузере) JavaScript (песочница)\n▶ Запустить\nИИ: объясни / исправь\nprint(\"Привет из FLEY!\")\nimport sys, platform\nprint(sys.version)\nВсе инструменты работают локально в вашем браузере — данные никуда не отправляются (кроме DNS и проверки пароля по k-анонимности, где это сказано).\nНайти\nГде я\nКарта © OpenStreetMap, поиск — Nominatim.\nИскать\n▶ YouTube\nНайти на YouTube ↗\nЗаметки и память ИИ ИИ видит их в каждом разговоре. «Запомни …» в чате добавляет сюд…"
+    },
+    {
+      "rank": 14,
       "hn_id": 50688262,
       "title": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
       "title_ja": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
@@ -141,7 +196,7 @@
       "summary_ja": "Title: Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents\nArticle title: GitHub - hkedia08/tradegate: Deterministic pre-trade execution firewall, tamper-evident audit log, and MCP server for AI trading agents. Paper/sandbox only — fail-closed gates, monotone sizing, OS writer lock, latching kill switch, SHA-256 hash-chained audit log. · GitHub\nDescription: Deterministic pre-trade execution firewall, tamper-evident audit log, and MCP server for AI trading agents. Paper/sandbox only — fail-closed gates, monotone sizing, OS writer lock, latching kill switch, SHA-256 hash-chained audit log. - hkedia08/tradegate\n\nArticle text:\nGitHub - hkedia08/tradegate: Deterministic pre-trade execution firewall, tamper-evident audit log, and MCP server for AI trading agents. Paper/sandbox only — fail-closed gates, monotone sizing, OS writer lock, latching kill switch, SHA-256 hash-…"
     },
     {
-      "rank": 11,
+      "rank": 15,
       "hn_id": 50688308,
       "title": "Understanding and Building an AI Agent",
       "title_ja": "Understanding and Building an AI Agent",
@@ -154,7 +209,20 @@
       "summary_ja": "Title: Understanding and Building an AI Agent"
     },
     {
-      "rank": 12,
+      "rank": 16,
+      "hn_id": 50692711,
+      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "title_ja": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "hn_url": "https://news.ycombinator.com/item?id=50692711",
+      "source_url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-11-29T22:00:00Z",
+      "summary_ja": "Title: Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists\nArticle title: Client Challenge\n\nArticle text:\nClient Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser."
+    },
+    {
+      "rank": 17,
       "hn_id": 50688258,
       "title": "Prism CSS – Client-side inspector for clean Tailwind, design tokens and AI specs",
       "title_ja": "Prism CSS – Client-side inspector for clean Tailwind, design tokens and AI specs",
@@ -167,7 +235,7 @@
       "summary_ja": "Title: Prism CSS – Client-side inspector for clean Tailwind, design tokens and AI specs\nArticle title: PRISM CSS - From Inspiration to Production-Ready Components\n\nArticle text:\nPRISM\nCSS\nHow It Works\nLive Sandbox\nFeatures\nInstall\nPricing\nLaunch Live Inspector (Alt+P)\nLocal-First Browser Engine\n·\nClean Tailwind + Cursor / v0 AI Specs in 1 Click\nStop inspecting.\nStart shipping components.\nTurn any live website into clean Tailwind CSS, extracted Design DNA tokens, and structured AI implementation prompts for Cursor, Claude Code, v0, and Lovable.\nLIVE WEBPAGE DOM\n60fps RAF Overlay\ndiv.deploy-card\n·\n436 × 196 px\n·\n16.4:1 AAA\nServerless Edge\n14 ms p95\nInstant Global Compute\nHover any element on any website to see exact spacing, fonts, colors, and clean utility classes.\nSample dark-glass SaaS card inside the Prism Sandbox — hover or click any element here to extract its exact Tailwind \u0026 AI spe…"
     },
     {
-      "rank": 13,
+      "rank": 18,
       "hn_id": 50688527,
       "title": "Snowflake agents bill three meters: tokens, AI Functions and warehouse SQL",
       "title_ja": "Snowflake agents bill three meters: tokens, AI Functions and warehouse SQL",

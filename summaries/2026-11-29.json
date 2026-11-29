@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T05:55:29Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50685152,
+      "title": "Beyond the AI Black Box (AnjouRan)",
+      "title_ja": "Beyond the AI Black Box (AnjouRan)",
+      "hn_url": "https://news.ycombinator.com/item?id=50685152",
+      "source_url": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001",
+      "image_url": "https://opengraph.githubassets.com/848e84214f741d2cf5bd5c9969e202f7ef195625d2672107395a5971227cce9e/anjou1975ran-gif/LIHUO-LOCALITY-001",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:02:30Z",
+      "summary_ja": "Title: Beyond the AI Black Box (AnjouRan)\nArticle title: GitHub - anjou1975ran-gif/LIHUO-LOCALITY-001 · GitHub\nDescription: Contribute to anjou1975ran-gif/LIHUO-LOCALITY-001 development by creating an account on GitHub.\n\nArticle text:\nGitHub - anjou1975ran-gif/LIHUO-LOCALITY-001 · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Ente…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50685191,
+      "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+      "title_ja": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+      "hn_url": "https://news.ycombinator.com/item?id=50685191",
+      "source_url": "https://github.com/ccygod/evolving-profile",
+      "image_url": "https://repository-images.githubusercontent.com/1383680853/c3d63004-4da5-48d9-93f4-e312f9c3de72",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:11:13Z",
+      "summary_ja": "Title: Evolving Profile – Local-First AI Memory OS for Claude Code and Codex\nArticle title: GitHub - ccygod/evolving-profile: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Research, Agent Process Memory \u0026 Live Trace Graph (94.6% PersonaMem-32K, 0 bytes to cloud, MIT). · GitHub\nDescription: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Research, Agent Process Memory \u0026 Live Trace Graph (94.6% PersonaMem-32K, 0 bytes to cloud, MIT). - ccygod/evolving-profile\n\nArticle text:\nGitHub - ccygod/evolving-profile: Local-First AI Memory OS built for hard battles — 7 combos: Master Router, 5D Conditional Preferences, 3-Layer Scenario Summaries, Entity Graph, Tiered Recall/Resear…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50685165,
+      "title": "Human tutors beat AI at difficult maths teaching",
+      "title_ja": "Human tutors beat AI at difficult maths teaching",
+      "hn_url": "https://news.ycombinator.com/item?id=50685165",
+      "source_url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+      "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/fdf2/live/ce78bcf0-e75d-11f1-99a1-253766e7ad8b.jpg",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:08:00Z",
+      "summary_ja": "Title: Human tutors beat AI at difficult maths teaching\nArticle title: Cambridge University study finds AI no match for maths teachers\nDescription: Students were less stressed and solved more problems with help from a human teacher, study shows.\n\nArticle text:\nSkip to content Watch Live British Broadcasting Corporation Home\nHome News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Weather Newsletters Watch Live Human tutors beat AI at difficult maths teaching\nShare Save Add as preferred on Google Katy Prickett Getty Images Sixth form students found the maths increasingly manageable if they were paired with a human teacher rather than an AI chatbox, experiment shows A human teacher was found to be better at helping students tackle difficult maths questions than an artificial intelligence (AI) tutor, according to research.\nResearchers from the Univ…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50685265,
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "title_ja": "Show HN: Appstore for your AI (that also checks for malware)",
+      "hn_url": "https://news.ycombinator.com/item?id=50685265",
+      "source_url": "https://calyban.com/",
+      "image_url": "https://calyban.com/og.png",
+      "score": 2,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-11-29T05:27:07Z",
+      "summary_ja": "Title: Show HN: Appstore for your AI (that also checks for malware)\nArticle title: Calyban: install Claude Code skills \u0026 MCP servers in 1 click\nDescription: Free for Windows and Linux. Install 12,000+ skills, MCP servers and plugins into Claude Code, Codex, Cursor, Copilot and Gemini CLI in one click, with Undo.\nHN text: few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\" So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills, plugins, subagents (that refreshes every 6 hours) and you can search in plai…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50685253,
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "title_ja": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "hn_url": "https://news.ycombinator.com/item?id=50685253",
+      "source_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:24:19Z",
+      "summary_ja": "Title: DeepMind chief says recent leap in AI capabilities is from self-improvement"
+    },
+    {
+      "rank": 6,
+      "hn_id": 50685347,
+      "title": "Finish engineering – the half AI doesn't make cheap",
+      "title_ja": "Finish engineering – the half AI doesn't make cheap",
+      "hn_url": "https://news.ycombinator.com/item?id=50685347",
+      "source_url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "image_url": "https://roderick.dev/og-image.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-29T05:46:39Z",
+      "summary_ja": "Title: Finish engineering – the half AI doesn't make cheap\nArticle title: Finish engineering -- the half AI doesn't make cheap -- Roderick.Dev\nDescription: AI made building cheap. Finishing is now most of the work.\n\nArticle text:\nSkip to main content roderick . dev Tom Roderick, PhD pages Home\nFinish engineering -- the half AI doesn't make cheap\nLike many, I’ve been amazed at how AI can be used to improve speed to delivery. Core to success in delivery is ensuring that quality doesn’t slip. The last thing someone wants to hear at a product launch is “well, it worked on my computer!”\nThere is a gap, somewhere between “it runs” and “other people can rely on it.” Certainly this gap isn’t new in software, but it has changed as agentic coding exposes it dramatically. AI tools have made “it runs” cheap in every sense. That makes crossing over to “other people can rely on it” both harder to see…"
+    }
+  ]
+}

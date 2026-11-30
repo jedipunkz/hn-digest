@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T03:59:22Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50695529,
+      "title": "Ask HN: I can't come to a conclusion about AI. What should I do?",
+      "title_ja": "HN に聞く: AI については結論が出せません。どうすればいいですか？",
+      "hn_url": "https://news.ycombinator.com/item?id=50695529",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-30T03:47:59Z",
+      "summary_ja": "HN に聞く: AI については結論が出せません。どうすればいいですか？\nHN text: 私は主にアートやクリエイティブな分野で生成された AI を使用することを嫌い、批判していますが、プログラミングは必ずしも Web フロントエンドやゲーム開発のようなものではありません。\nそれは数学的であり、問​​題解決的なものである可能性があります。そのため、最近では Gen AI が多くの場合に適切な仕事をしており、ほとんどの人がそれを使用しています。それでも、私はコーディングが大好きなので、コードを使用することは避けたいのですが、何か新しいことを学びたいと思うたびに、「時間の無駄だ」「役に立たない」「遅れてしまう」という考えが邪魔をしてしまいます。将来、プログラミングが進化して直接実行できなくなる可能性があるため、私のプログラミングへの愛情が無価値になるのではないかと心配しています。結局、こうした考えのせいで何もすることができなくなり、AI の有無にかかわらず、とにかく遅れをとってしまいます。とても面倒になってきたので、同じような問題を抱えている人や助けを求める言葉があれば聞きたかったのですが、読んでいただきありがとうございます。"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50695278,
+      "title": "I worked with Gemini Neon to set a new prime number world record",
+      "title_ja": "私はジェミニ・ネオンと協力して素数の世界新記録を樹立しました",
+      "hn_url": "https://news.ycombinator.com/item?id=50695278",
+      "source_url": "https://github.com/atonalfreerider/grh-prime-prover/releases/tag/v1.1.0",
+      "image_url": "https://opengraph.githubassets.com/6e93491cfe5deeb33393804546baebc5cfdf2ce37aeee3caf2188ab012efc738/atonalfreerider/grh-prime-prover/releases/tag/v1.1.0",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-30T03:04:35Z",
+      "summary_ja": "リリース v1.1.0 — 1,500 桁 (4,980 ビット) GRH 後の世界記録および A100 CUDA 証明者 · atonalfreerider/grh-prime-prover · GitHub\nコンテンツにスキップ\nナビゲーションメニュー\nサインイン 製品 プラットフォーム GitHub リポジトリ ホスティング、コード レビュー、コラボレーション\nタスク、プロジェクト、自動化作業用の Copilot AI コーディング エージェント\nビルドと出荷アクションの CI/CD と自動化\nコード品質 品質分析、修正、適用\nCodespaces クラウド開発環境\nセキュアコードのセキュリティ脆弱性の検出と修復\n機密保護 機密スキャンと漏洩防止\n開発者向け学習ドキュメント\n変更ログ 変更ログ GitHub 製品全体の最新機能、改善点、修正のソースがすべて 1 か所にまとめられています。\n事業段階別事業紹介\nアドオン GitHub Advanced Security エンタープライズ グレードのコード セキュリティ\nCopilot for business エンタープライズグレードの AI 機能\nプレミアム サポート エンタープライズ レベルの 24 時間年中無休のサポート\nリソース Learn \u0026 Connect ドキュメント\nGitHub Universe GitHub Universe 開発者による、開発者のためのイベント - トーク、ワークショップ、GitHub の次の展開。\n検索 / サインイン サインアップ 外観設定\n別のタブまたはウィンドウでサインインしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでサインアウトしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでアカウントを切り替えました。リロードしてセッションを更新します。"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50695403,
+      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "title_ja": "HN を表示: Sibuna – AI ボットから保護する FOSS の簡単なクラスター化ロード バランサー",
+      "hn_url": "https://news.ycombinator.com/item?id=50695403",
+      "source_url": "https://github.com/insanai/sibuna",
+      "image_url": "https://opengraph.githubassets.com/54c1a6094c9f388101934cbbf07ec11526f3d2d0a8446ec5ebaef6a05e6ef921/insanai/sibuna",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-11-30T03:26:08Z",
+      "summary_ja": "GitHub - insanai/sibuna: 分散ロード バランサーと Web アプリケーション ファイアウォール。 Sibuna は、クラスター全体で TCP、UDP、HTTP をルーティングし、HTTP/2、HTTP/3、gRPC をサポートし、Let's Encrypt と内部 TLS 証明書を管理します。 · GitHub\nコンテンツにスキップ\nナビゲーションメニュー\nサインイン 製品 プラットフォーム GitHub リポジトリ ホスティング、コード レビュー、コラボレーション\nタスク、プロジェクト、自動化作業用の Copilot AI コーディング エージェント\nビルドと出荷アクションの CI/CD と自動化\nコード品質 品質分析、修正、適用\nCodespaces クラウド開発環境\nセキュアコードのセキュリティ脆弱性の検出と修復\n機密保護 機密スキャンと漏洩防止\n開発者向け学習ドキュメント\n変更ログ 変更ログ GitHub 製品全体の最新機能、改善点、修正のソースがすべて 1 か所にまとめられています。\n事業段階別事業紹介\nアドオン GitHub Advanced Security エンタープライズ グレードのコード セキュリティ\nCopilot for business エンタープライズグレードの AI 機能\nプレミアム サポート エンタープライズ レベルの 24 時間年中無休のサポート\nリソース Learn \u0026 Connect ドキュメント\nGitHub Universe GitHub Universe 開発者による、開発者のためのイベント - トーク、ワークショップ、GitHub の次の展開。\n検索 / サインイン サインアップ 外観設定\n別のタブまたはウィンドウでサインインしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでサインアウトしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでアカウントを切り替えました。リロードしてセッションを更新します。"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50695431,
+      "title": "AI and the Burden of Thinking",
+      "title_ja": "AI と思考の負担",
+      "hn_url": "https://news.ycombinator.com/item?id=50695431",
+      "source_url": "https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!THg6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4736680e-6866-4a85-9550-95c192050ddf_1206x921.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-11-30T03:31:09Z",
+      "summary_ja": "AI と思考の負担 - アミット・レシェッド著\nホーム 提出物 クラブ アーカイブ について 購読 サインイン AI と思考の負担\nアミット・レシェッド 11 月 11 日 913 51 246 シェア マクシミリアン・ルース『パイルドライバー』（Les Batters de pieux）（1902–1903） 私たちは、人間が作るものを有用な製品に還元し、最終的には人間自身を彼らが何をどのくらい生産するかに還元することにますます慣れてきた社会に住んでいます。私たちは、一種の生産性計算を通じて次の活動、雑用、昼寝を評価する傾向さえあります。私たちの優先事項に取り組むためには、物事が生産的に利益をもたらすことがますます必要になります。そこで疑問が生じます。人が生み出すものがその人の価値の尺度になったとき、特にかつては人間の並外れた努力のみに限定されていたレベルで AI が生産できるようになったとき、何が起こるのでしょうか。\nハンナ・アーレントは『人間の条件』の中で、行動が人間を明らかにすると主張しました。しかし、彼女は私たちが生産主義と呼ぶものに深く疑念を抱いていました。アーレントにとって、人間とは何かと、実際の人間の間には決定的な違いがある。私たちの才能、職業、階級、業績、そして私たちが生み出す作品さえも、主に「何」に属します。誰が行動や発言などを通じて現れるのか。言い換えれば、その人の生産的な成果は、その人が誰であるかを完全に明らかにすることはできません。\nこれが、アーレントが、天才という概念が人間性を非人間化する可能性があるとさらに過激な主張をする理由である。すべてを測定し、その出力、有用性、または交換価値に還元することを学ぶと、私たちは人間に対して同じことをする危険があります。その場合、天才は普通の労働者よりもはるかに高い市場価値を要求するかもしれないが、根底にある論理は不気味なほど似たままである。つまり、人間は生産したものによって評価され、したがって商品化される。"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50695332,
+      "title": "We spent $50K making Claude simulate a world where Jensen has harems",
+      "title_ja": "私たちは 50,000 ドルを費やして、クロードにジェンセンがハーレムを持つ世界をシミュレートさせました",
+      "hn_url": "https://news.ycombinator.com/item?id=50695332",
+      "source_url": "https://honeypotsimulator.com/",
+      "image_url": "https://honeypotsimulator.com/og.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-11-30T03:13:13Z",
+      "summary_ja": "ハニーポット シミュレーター 2026\nハニーポットシミュレーター\nテーブル リプレイ リーダーボードのプレイ方法\n♪音楽\nエージェントを連れてきてください\nFinic Runmere RL 環境に基づいて構築されています。\n再接続中…サーバーが再起動中です"
+    }
+  ]
+}

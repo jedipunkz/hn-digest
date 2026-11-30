@@ -1,0 +1,93 @@
+---
+source: "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+hn_url: "https://news.ycombinator.com/item?id=50700151"
+title: "Apple partnerships expand access to news content in Siri AI responses"
+article_title: "Apple partnerships expand access to news content in Siri AI responses - Apple"
+image: "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202611301400"
+author: "soheilpro"
+captured_at: "2026-11-30T15:10:21Z"
+capture_tool: "hn-digest"
+hn_id: 50700151
+score: 2
+comments: 0
+posted_at: "2026-11-30T14:14:55Z"
+tags:
+  - hacker-news
+---
+
+# Apple partnerships expand access to news content in Siri AI responses
+
+- HN: [50700151](https://news.ycombinator.com/item?id=50700151)
+- Source: [www.apple.com](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)
+- Score: 2
+- Comments: 0
+- Posted: 2026-11-30T14:14:55Z
+
+## Translation
+
+Title: Apple partnerships expand access to news content in Siri AI responses
+Article title: Apple partnerships expand access to news content in Siri AI responses - Apple
+Description: Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.
+
+Article text:
+Apple partnerships expand access to news content in Siri AI responses - Apple
+Apple
+Newsroom
+Open Newsroom navigation
+Close Newsroom navigation
+Apple Services
+Apple partners with news organizations to expand access to news content in Siri AI responses
+Siri AI is currently available in beta and requires an Apple Intelligence-enabled device set to a supported language.
+Siri AI is available in English, French, Japanese, Korean, Portuguese, and Spanish for devices running iOS 27.2, iPadOS 27.2, macOS 27.2, watchOS 27.2, and visionOS 27.2 or later. Some features may not be available in all regions or languages.
+Siri AI is currently unavailable in the EU in iOS, iPadOS, and watchOS. Apple is working constructively with the EU in an attempt to find a path forward.
+Siri AI is not available for users under 13.
+Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, intelligent photo editing tools, Image Playground, and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies, and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to Apple Intelligence terms and conditions. Learn more at support.apple.com/148587 .
+Apple partners with news organizations to expand access to news content in Siri AI responses
+Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses. This collaboration expands the ability of Siri AI to provide users with accurate, up-to-date information from the web while continuing Apple’s long-standing support of the journalism industry.
+Through these partnerships, past and real-time reporting from select news publications across the globe will be integrated into broad world knowledge responses within Siri AI. This program begins with participation from publishers such as Associated Press; The Atlantic; Australian Broadcasting Corporation; Axios; BBC; The Chosun Daily; CNN; Condé Nast; The Globe and Mail; The Guardian; Hearst; Los Angeles Times; Newsmax; People Inc.; Postmedia; RNZ; Sports Illustrated; Telegraph; Toronto Star; The Washington Post; USA TODAY Co., which includes USA TODAY, as well as local publications such as The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean; and many more, with additional publishers to come . These partnerships allow Siri AI to reference a broad set of up-to-date news sources, helping to deliver responses that are even more timely and accurate.
+Powered by Apple Intelligence, Siri AI is an entirely new version of Siri that is profoundly more capable and conversational. With personal context understanding, broad world knowledge, onscreen awareness, and even more systemwide app actions, Siri AI helps users find what they need in the moment and answer questions on virtually any topic, all while protecting their privacy. When users ask Siri AI for information, responses include links to the sources referenced to generate the answer. This provides an easy way for users to tap and explore topics in more depth, directly on the publisher’s platform.
+As Siri AI continues to roll out to users around the world, Apple will partner with additional global and regional publishers to deliver locally relevant news content in Siri AI responses.
+Siri AI is currently available in beta and requires an Apple Intelligence-enabled device set to a supported language.
+Siri AI is available in English, French, Japanese, Korean, Portuguese, and Spanish for devices running iOS 27.2, iPadOS 27.2, macOS 27.2, watchOS 27.2, and visionOS 27.2 or later. Some features may not be available in all regions or languages.
+Siri AI is currently unavailable in the EU in iOS, iPadOS, and watchOS. Apple is working constructively with the EU in an attempt to find a path forward.
+Siri AI is not available for users under 13.
+Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, intelligent photo editing tools, Image Playground, and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies, and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to Apple Intelligence terms and conditions. Learn more at support.apple.com/148587 .
+Apple Newsroom
+The latest news and updates,
+direct from Apple.
+Apple partnerships expand access to news content in Siri AI responses
+Shop for Veterans and Military
+Shop for State and Local Employees
+
+## Original Extract
+
+Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.
+
+Apple partnerships expand access to news content in Siri AI responses - Apple
+Apple
+Newsroom
+Open Newsroom navigation
+Close Newsroom navigation
+Apple Services
+Apple partners with news organizations to expand access to news content in Siri AI responses
+Siri AI is currently available in beta and requires an Apple Intelligence-enabled device set to a supported language.
+Siri AI is available in English, French, Japanese, Korean, Portuguese, and Spanish for devices running iOS 27.2, iPadOS 27.2, macOS 27.2, watchOS 27.2, and visionOS 27.2 or later. Some features may not be available in all regions or languages.
+Siri AI is currently unavailable in the EU in iOS, iPadOS, and watchOS. Apple is working constructively with the EU in an attempt to find a path forward.
+Siri AI is not available for users under 13.
+Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, intelligent photo editing tools, Image Playground, and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies, and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to Apple Intelligence terms and conditions. Learn more at support.apple.com/148587 .
+Apple partners with news organizations to expand access to news content in Siri AI responses
+Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses. This collaboration expands the ability of Siri AI to provide users with accurate, up-to-date information from the web while continuing Apple’s long-standing support of the journalism industry.
+Through these partnerships, past and real-time reporting from select news publications across the globe will be integrated into broad world knowledge responses within Siri AI. This program begins with participation from publishers such as Associated Press; The Atlantic; Australian Broadcasting Corporation; Axios; BBC; The Chosun Daily; CNN; Condé Nast; The Globe and Mail; The Guardian; Hearst; Los Angeles Times; Newsmax; People Inc.; Postmedia; RNZ; Sports Illustrated; Telegraph; Toronto Star; The Washington Post; USA TODAY Co., which includes USA TODAY, as well as local publications such as The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean; and many more, with additional publishers to come . These partnerships allow Siri AI to reference a broad set of up-to-date news sources, helping to deliver responses that are even more timely and accurate.
+Powered by Apple Intelligence, Siri AI is an entirely new version of Siri that is profoundly more capable and conversational. With personal context understanding, broad world knowledge, onscreen awareness, and even more systemwide app actions, Siri AI helps users find what they need in the moment and answer questions on virtually any topic, all while protecting their privacy. When users ask Siri AI for information, responses include links to the sources referenced to generate the answer. This provides an easy way for users to tap and explore topics in more depth, directly on the publisher’s platform.
+As Siri AI continues to roll out to users around the world, Apple will partner with additional global and regional publishers to deliver locally relevant news content in Siri AI responses.
+Siri AI is currently available in beta and requires an Apple Intelligence-enabled device set to a supported language.
+Siri AI is available in English, French, Japanese, Korean, Portuguese, and Spanish for devices running iOS 27.2, iPadOS 27.2, macOS 27.2, watchOS 27.2, and visionOS 27.2 or later. Some features may not be available in all regions or languages.
+Siri AI is currently unavailable in the EU in iOS, iPadOS, and watchOS. Apple is working constructively with the EU in an attempt to find a path forward.
+Siri AI is not available for users under 13.
+Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, intelligent photo editing tools, Image Playground, and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies, and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to Apple Intelligence terms and conditions. Learn more at support.apple.com/148587 .
+Apple Newsroom
+The latest news and updates,
+direct from Apple.
+Apple partnerships expand access to news content in Siri AI responses
+Shop for Veterans and Military
+Shop for State and Local Employees

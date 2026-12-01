@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:31:00Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50711260,
+      "title": "OpenAI investor doubts grow over valuation and cash needs",
+      "title_ja": "OpenAI投資家は評価額と資金需要を巡って疑念が高まる",
+      "hn_url": "https://news.ycombinator.com/item?id=50711260",
+      "source_url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+      "score": 3,
+      "final_score": 3,
+      "comments": 2,
+      "posted_at": "2026-12-01T05:54:37Z",
+      "summary_ja": "OpenAI投資家、評価額と資金需要を巡って疑念が高まる"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50711426,
+      "title": "Ask HN: How do you keep up with AI?",
+      "title_ja": "HN に質問してください: AI についてどうやって追いついていますか?",
+      "hn_url": "https://news.ycombinator.com/item?id=50711426",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-01T06:27:27Z",
+      "summary_ja": "HN に聞く: AI についてどうやってついていますか?\nHN テキスト: こんにちは。AI 分野における新しい発見、ユースケース、戦略などに圧倒されています。どうやってこの話題についていくのですか？このトピックを扱うための良い情報源はありますか?"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50711336,
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "title_ja": "Claude Opus 4.8 (高速) は 2026 年 11 月 30 日に非推奨になりました",
+      "hn_url": "https://news.ycombinator.com/item?id=50711336",
+      "source_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+      "image_url": "https://github.blog/wp-content/uploads/2026/11/723711140-88c7c120-1ea5-460d-8e10-428faad757b1.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-01T06:10:29Z",
+      "summary_ja": "Claude Opus 4.8 (高速) は 2026 年 11 月 30 日に非推奨になりました - GitHub 変更ログ\nコンテンツにスキップ\nサイドバーにスキップ\n/\nブログ\n変更履歴\nGitHub Copilot アプリを試してみる\n新機能を見る\n検索\n変更履歴\n変更履歴に戻る\n退職した\n2026 年 11 月 30 日 •\n1 分で読めます\nClaude Opus 4.8 (高速) は 2026 年 11 月 30 日に非推奨になりました\n本日、2026 年 11 月 30 日の時点で、すべての GitHub Copilot エクスペリエンス (Copilot チャット、インライン編集、質問モードとエージェント モード、コード補完を含む) で Claude Opus 4.8 (高速) を非推奨にしました。\nこの変更は、モデルへのアクセスを終了するという Anthropic の決定に続くものです。 Claude Opus 4.8 (高速) は、Copilot モデル ピッカーでは使用できなくなりました。\nサポートされているモデルを使用するようにワークフローと統合を更新してください。デフォルトのモデル有効化では、管理者がグローバル デフォルトをオフにするかモデルを明示的に無効にしない限り、Copilot Enterprise および Copilot Business の顧客に対して提案された代替案が自動的に有効になります。グローバル デフォルトをオフにしている場合は、Copilot 設定のモデル ポリシーを通じて代替モデルへのアクセスを有効にすることができます。\n有効にすると、サポートされている GitHub Copilot エクスペリエンスの Copilot Chat モデル セレクターにモデルが表示されます。非推奨モデルを削除するために何もする必要はありません。\nGitHub Enterprise のお客様で質問や懸念がある場合は、アカウント マネージャーに問い合わせてサポートを受けることをお勧めします。"
+    }
+  ]
+}

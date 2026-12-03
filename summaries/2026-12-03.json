@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:39:04Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50740695,
+      "title": "Joint statement from Anthropic et al. on transition to post-quantum cryptography",
+      "title_ja": "Joint statement from Anthropic et al. on transition to post-quantum cryptography",
+      "hn_url": "https://news.ycombinator.com/item?id=50740695",
+      "source_url": "https://twitter.com/AnthropicAI/status/2128328091781226844",
+      "image_url": "https://pbs.twimg.com/card_img/2126866426648825856/ynWjAB0Z?format=jpg\u0026name=medium",
+      "score": 4,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2026-12-03T04:17:48Z",
+      "summary_ja": "Title: Joint statement from Anthropic et al. on transition to post-quantum cryptography\nArticle title: Anthropic on X: \"Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of S…\n[truncated]\nDescription: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Tech…\n\nArticle text:\nAnthropic on X: \"Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50740645,
+      "title": "AI Makes Individuals Faster but Teams Slower",
+      "title_ja": "AI Makes Individuals Faster but Teams Slower",
+      "hn_url": "https://news.ycombinator.com/item?id=50740645",
+      "source_url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+      "image_url": "https://hbr.org/resources/images/article_assets/2026/11/Nov26_25_1282596364.jpg",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-03T04:09:42Z",
+      "summary_ja": "Title: AI Makes Individuals Faster but Teams Slower\nDescription: AI can make individuals more productive while slowing down the teams they work with. By generating more material for colleagues to review, encouraging unnecessary tasks, and displacing conversations with coworkers, it can create work rather than eliminate it. A survey of 1,021 knowledge workers foun\n[truncated]\n\nArticle text:\nAI Makes Individuals Faster but Teams Slower SKIP TO CONTENT Harvard Business Review Logo Harvard Business Review Logo Collaboration and teams | AI Makes Individuals Faster but Teams Slower Subscribe Sign In Latest\nSearch hbr.org Subscribe Latest\nCollaboration and teams AI Makes Individuals Faster but Teams Slower\nFor all the fears about AI taking our jobs, a stranger possibility is emerging: It’s making us work more. Recent studies indicate that AI has already extended the work week by more than 3 hou…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50740545,
+      "title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+      "title_ja": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+      "hn_url": "https://news.ycombinator.com/item?id=50740545",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-03T03:56:54Z",
+      "summary_ja": "Title: Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent\nHN text: Hi HN, I'm Tanin. I posted an earlier version of Superintendent here in 2021 ( https://news.ycombinator.com/item?id=27871574 ). I've since rewritten it from scratch, and it's now free and open source (MIT). At Stripe, I reconciled millions of rows of CSV exports against our internal database. Spreadsheets choked on the file size. With scripts and DuckDB, I spent the first 20 minutes fixing column names and types, then read results 100 rows at a time in a terminal. The DuckDB UI helps, but I found it too rough for hours of digging through high-volume data every day. Superintendent is a desktop app that puts all of that in one window: - Import CSVs (up to 40GB). Column names and types are cleaned up automatically.\n- Connect to Postgres, MySQL, SQLite, ClickHouse, and Snowflake, and join them wi…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50740540,
+      "title": "We ship terabyte LLM models 50x faster",
+      "title_ja": "We ship terabyte LLM models 50x faster",
+      "hn_url": "https://news.ycombinator.com/item?id=50740540",
+      "source_url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "image_url": "https://www.databricks.com/sites/default/files/2026-08/databricks-og-universal.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-03T03:56:19Z",
+      "summary_ja": "Title: We ship terabyte LLM models 50x faster\nArticle title: How we ship terabyte LLM models 50x faster | Databricks Blog\nDescription: How Databricks made frontier-model upload and replication up to 50x faster by switching from HTTP/2 to HTTP/1.1 and copying files in parallel.\n\nArticle text:\nHow we ship terabyte LLM models 50x faster | Databricks Blog Skip to main content Login Why Databricks Discover For App Developers\nPartners Partner Overview Explore the Databricks partner ecosystem\nPartner Spotlight Featured partner announcements\nPartner Program Explore benefits, tiers and how to become a partner\nCloud Providers Databricks on AWS, Azure and GCP\nFind a Partner Discover Databricks partners for your needs\nPartner Solutions Find custom industry and migration solutions\nProduct Databricks Data + AI Platform Platform Overview A unified platform for data, analytics and AI\nData Engineering ET…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50740616,
+      "title": "Free Online AI Christmas Card Maker – Editable Templates",
+      "title_ja": "Free Online AI Christmas Card Maker – Editable Templates",
+      "hn_url": "https://news.ycombinator.com/item?id=50740616",
+      "source_url": "https://aichristmascards.org/",
+      "image_url": "https://img.aichristmascards.org/s_164r6g0s5b1w6g/share.458a251c99.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-03T04:05:40Z",
+      "summary_ja": "Title: Free Online AI Christmas Card Maker – Editable Templates\nArticle title: Free Online AI Christmas Card Maker | Editable Templates\nDescription: Make Christmas cards online for family, friends, business, or Christian greetings. Edit a free template and download a watermark-free PNG without signing in.\n\nArticle text:\nSkip to content ✦ AI Christmas Cards Cards Studio Card messages Advent With Friends Artworks Pricing Account\nCards Studio Messages Advent Artworks Account\nFree Online Christmas Card Maker\nPersonalize a ready-made Christmas card with your names, greeting, or Bible verse. Pick a look, edit the words, and download your card.\nNo sign-in required · Watermark-free PNG download\nGoogle sign-in · Standard 1 credit · HD Print 2 credits\nPick a design to make it yours.\nNativity Silent Night Nativity under the Star of Bethlehem\nWatercolor Winter Village Snowy village with warm windows…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 50740691,
+      "title": "Show HN: I built an AI website generator with 38 minutes of human input",
+      "title_ja": "Show HN: I built an AI website generator with 38 minutes of human input",
+      "hn_url": "https://news.ycombinator.com/item?id=50740691",
+      "source_url": "https://60devminutes.substack.com/p/can-ai-build-a-one-stop-shop-for",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-03T04:17:24Z",
+      "summary_ja": "Title: Show HN: I built an AI website generator with 38 minutes of human input"
+    }
+  ]
+}

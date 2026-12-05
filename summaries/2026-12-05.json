@@ -1,9 +1,22 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T14:02:22Z",
+  "generated_at": "2026-12-05T22:11:36Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 50777949,
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "title_ja": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "hn_url": "https://news.ycombinator.com/item?id=50777949",
+      "source_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "score": 32,
+      "final_score": 41,
+      "comments": 5,
+      "posted_at": "2026-12-05T21:20:56Z",
+      "summary_ja": "Title: Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
+    },
+    {
+      "rank": 2,
       "hn_id": 50769827,
       "title": "No One Should Trust AI to Write Their Code",
       "title_ja": "No One Should Trust AI to Write Their Code",
@@ -17,7 +30,35 @@
       "summary_ja": "Title: No One Should Trust AI to Write Their Code\nArticle title: AI Code Generation for Safety-Critical Software | GNAT… | AdaCore\nDescription: AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirements…\n\nArticle text:\nAI Code Generation for Safety-Critical Software | GNAT… | AdaCore\n0 }\"\nx-init=\"window.addEventListener('scroll', () =\u003e {\nscrolled = window.scrollY \u003e 0;\n})\"\n:class=\"{ 'shadow-md bg-lovelace': scrolled }\"\nclass=\"fixed top-0 left-0 w-full shrink-0 z-50 hover:bg-lovelace duration-300\"\nx-cloak\n\u003e this.desktopNav = '', 200);\n},\ncancelClear() {\nclearTimeout(this.clearTimeoutId);\nthis.clearTimeoutId = null;\n}\n}\"\n@mouseleave=\"scheduleClear()\"\n@mouseenter=\"cancelClear()\"\nclass=\"flex gap-4 w-full max-w-8xl justify-between items-stretch mx-auto px-6 md:px-16 relative\"\n\u003e\nOfferings\nLearn how NVIDIA Adopt…"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "hn_id": 50778122,
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "title_ja": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "hn_url": "https://news.ycombinator.com/item?id=50778122",
+      "source_url": "https://d20bench.com",
+      "image_url": "https://d20bench.com/images/share.jpg",
+      "score": 4,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2026-12-05T21:38:56Z",
+      "summary_ja": "Title: Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters\nArticle title: D20 Bench · Independent Analysis of AI Game Masters\nDescription: Compare LLMs running a real RPG game master engine and fantasy adventures across storytelling, combat, spellcasting, 5E rules, and knowing when to say no.\n\nArticle text:\nD20 Bench · Independent Analysis of AI Game Masters Light Dark D20 B ench Independent Analysis of\nAI Game Masters\nCompare LLMs running the real D20 Adventures 5E engine and adventures across storytelling, combat, spellcasting, 5E rules, and knowing when to say no. Graded in code, no LLM judge.\nShare of adventure runs finished cleanly and rulings right · Higher is better\n0 10 20 30 40 50 60 70 80 90 100 95 Grok 4.7 93 Gemini 4 Neon 92 Claude Opus 5.5 89 Claude Sonnet 5.5 86 Qwen4 Max 84 DeepSeek V4.1 Flash 78 Gemini 4 Hydrogen 76 GPT-6 Luna 69 Claude Haiku 5.5 Time p…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50777974,
+      "title": "The answer to AI is engineering",
+      "title_ja": "The answer to AI is engineering",
+      "hn_url": "https://news.ycombinator.com/item?id=50777974",
+      "source_url": "https://ghuntley.com/answer/",
+      "image_url": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/size/w1200/2026/11/Screenshot-2026-11-12-at-6.31.27---am.png",
+      "score": 3,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2026-12-05T21:23:31Z",
+      "summary_ja": "Title: The answer to AI is engineering\nArticle title: the answer to ai is engineering\nDescription: I gave a talk at AI DevCon New York about why security take-off is the new normal, why you don't need most open-source libraries anymore, and how a Nix overlay lets you patch the whole world, then a bonus round on loops, back pressure and property-based testing.\n\nArticle text:\nSign in\nSubscribe\nBy Geoffrey Huntley\nin\nAI\n—\n12 Nov 2026\nthe answer to ai is engineering\nI gave a talk at AI DevCon New York about why security take-off is the new normal, why you don't need most open-source libraries anymore, and how a Nix overlay lets you patch the whole world, then a bonus round on loops, back pressure and property-based testing.\nThe security take-off is here, and the answer isn't more AI. It's engineering. I gave a talk at AI DevCon New York about patching the planet with Nix and agents, how I go…"
+    },
+    {
+      "rank": 5,
       "hn_id": 50773105,
       "title": "OpenAI mcpfs: MCP Filesystem Tools",
       "title_ja": "OpenAI mcpfs: MCP Filesystem Tools",
@@ -31,7 +72,7 @@
       "summary_ja": "Title: OpenAI mcpfs: MCP Filesystem Tools\nArticle title: GitHub - openai/mcpfs: MCP Filesystem Tools · GitHub\nDescription: MCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.\n\nArticle text:\nGitHub - openai/mcpfs: MCP Filesystem Tools · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Enterpr…"
     },
     {
-      "rank": 3,
+      "rank": 6,
       "hn_id": 50769918,
       "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
       "title_ja": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
@@ -44,7 +85,20 @@
       "summary_ja": "Title: Texas Supreme Court says state law allows AI-generated deposition transcripts"
     },
     {
-      "rank": 4,
+      "rank": 7,
+      "hn_id": 50778255,
+      "title": "AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown",
+      "title_ja": "AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown",
+      "hn_url": "https://news.ycombinator.com/item?id=50778255",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-05T21:52:56Z",
+      "summary_ja": "Title: AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown"
+    },
+    {
+      "rank": 8,
       "hn_id": 50773644,
       "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
       "title_ja": "GTA VI PC port efforts are hitting a wall: Claude token costs",
@@ -57,7 +111,7 @@
       "summary_ja": "Title: GTA VI PC port efforts are hitting a wall: Claude token costs"
     },
     {
-      "rank": 5,
+      "rank": 9,
       "hn_id": 50773386,
       "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
       "title_ja": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
@@ -69,60 +123,6 @@
       "comments": 1,
       "posted_at": "2026-12-05T13:36:57Z",
       "summary_ja": "Title: Just know stuff. (Or, how to achieve success in a machine learning PhD)\nArticle title: Just know stuff. (Or, how to achieve success in a machine learning PhD.) · Patrick Kidger\nDescription: Introduction So I recently completed my PhD in Mathematics from the University of Oxford. (Hurrah! It was so much fun.)\nIn 2-and-a-bit years I wrote 12 papers, received 4139 GitHub stars, got 3271 Twitter followers, authored 1 textbook – doing double-duty as my thesis – and got the coveted big-tech\n[truncated]\n\nArticle text:\nJust know stuff. (Or, how to achieve success in a machine learning PhD.)\nSo I recently completed my PhD in Mathematics from the University of Oxford. (Hurrah! It was so much fun.)\nIn 2-and-a-bit years I wrote 12 papers, received 4139 GitHub stars, got 3271 Twitter followers, authored 1 textbook – doing double-duty as my thesis – and got the coveted big-tech job-offer.\nOn Ne…"
-    },
-    {
-      "rank": 6,
-      "hn_id": 50773110,
-      "title": "AI startups raise faster mostly because they're younger",
-      "title_ja": "AI startups raise faster mostly because they're younger",
-      "hn_url": "https://news.ycombinator.com/item?id=50773110",
-      "source_url": "https://datahyena.com/research/venture-now-runs-on-two-clocks/",
-      "image_url": "https://datahyena.com/og/research/venture-now-runs-on-two-clocks.png",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-05T13:07:11Z",
-      "summary_ja": "Title: AI startups raise faster mostly because they're younger\nArticle title: AI startups raise faster mostly because they are younger: time between funding rounds | Datahyena\nDescription: AI companies raised their next round 7 to 10 months sooner. Against companies founded in the same years, the gap is 1 to 4 months. 1,773 step-ups, December 2025 to November 2026.\n\nArticle text:\nAI startups raise faster mostly because they are younger: time between funding rounds | Datahyena Claim Datahyena Signals Integrations Resources Pricing Sign in Get API key Toggle menu Datahyena Research · No. 04 AI startups raise faster mostly because they are younger\nAI companies raised their next round 7 to 10 months sooner than everyone else. Most of that is age. Against companies founded in the same years, the gap is 1 month at Series A and 3 to 4 months after.\nSeed to Series A gap between AI and everyone e…"
-    },
-    {
-      "rank": 7,
-      "hn_id": 50770129,
-      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "title_ja": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "hn_url": "https://news.ycombinator.com/item?id=50770129",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-05T04:02:45Z",
-      "summary_ja": "Title: Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears"
-    },
-    {
-      "rank": 8,
-      "hn_id": 50773459,
-      "title": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
-      "title_ja": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
-      "hn_url": "https://news.ycombinator.com/item?id=50773459",
-      "source_url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-05T13:44:15Z",
-      "summary_ja": "Title: Chinese AI firms halt IPO plans after Shanghai party chief's downfall"
-    },
-    {
-      "rank": 9,
-      "hn_id": 50773507,
-      "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
-      "title_ja": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
-      "hn_url": "https://news.ycombinator.com/item?id=50773507",
-      "source_url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
-      "image_url": "https://prospect.org/wp-content/uploads/2026/12/Tkacik-Magnetar-AI-bubble-120426.jpg",
-      "score": 1,
-      "final_score": 1,
-      "comments": 1,
-      "posted_at": "2026-12-05T13:48:22Z",
-      "summary_ja": "Title: How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble\nArticle title: How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect\nDescription: Magnetar Capital has spent years building the AI financial house of cards that is now poised to topple.\n\nArticle text:\nHow the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect\nNo billionaires. No corporate sponsors. Just readers.\nYour gift is doubled through Sunday.\nNo billionaires. No corporate sponsors.\nJust readers.\nYour gift is doubled through Sunday.\nWhy We’re Removing Our Programmatic Ads\nWhy We’re Removing Our Programmatic Ads\nSearch for:\nSearch\nDonate\nMenu\nSign In\nElection 2026\nHow the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble\nShare on Make us preferred on Google (Opens in new window)\nMake us preferred on Google\nShar…"
     },
     {
       "rank": 10,
@@ -139,6 +139,47 @@
     },
     {
       "rank": 11,
+      "hn_id": 50770129,
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "title_ja": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "hn_url": "https://news.ycombinator.com/item?id=50770129",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-05T04:02:45Z",
+      "summary_ja": "Title: Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears"
+    },
+    {
+      "rank": 12,
+      "hn_id": 50773507,
+      "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
+      "title_ja": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
+      "hn_url": "https://news.ycombinator.com/item?id=50773507",
+      "source_url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+      "image_url": "https://prospect.org/wp-content/uploads/2026/12/Tkacik-Magnetar-AI-bubble-120426.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-05T13:48:22Z",
+      "summary_ja": "Title: How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble\nArticle title: How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect\nDescription: Magnetar Capital has spent years building the AI financial house of cards that is now poised to topple.\n\nArticle text:\nHow the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect\nNo billionaires. No corporate sponsors. Just readers.\nYour gift is doubled through Sunday.\nNo billionaires. No corporate sponsors.\nJust readers.\nYour gift is doubled through Sunday.\nWhy We’re Removing Our Programmatic Ads\nWhy We’re Removing Our Programmatic Ads\nSearch for:\nSearch\nDonate\nMenu\nSign In\nElection 2026\nHow the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble\nShare on Make us preferred on Google (Opens in new window)\nMake us preferred on Google\nShar…"
+    },
+    {
+      "rank": 13,
+      "hn_id": 50778152,
+      "title": "AI Agents help your investments never die",
+      "title_ja": "AI Agents help your investments never die",
+      "hn_url": "https://news.ycombinator.com/item?id=50778152",
+      "source_url": "https://arells.com",
+      "image_url": "https://arells.com/images/banners/ArellsGeneralBannerOfficial.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-05T21:41:39Z",
+      "summary_ja": "Title: AI Agents help your investments never die\nArticle title: Arells\nDescription: Investments never die. Powered by Vavity. Now in Phase One of the mission.\n\nArticle text:\nInvestments never die. Powered by Vavity. Now in Phase One of the mission."
+    },
+    {
+      "rank": 14,
       "hn_id": 50773087,
       "title": "Show HN: LookPose AI – Visual pose studio and Chrome side-panel virtual try-on",
       "title_ja": "Show HN: LookPose AI – Visual pose studio and Chrome side-panel virtual try-on",
@@ -150,6 +191,33 @@
       "comments": 0,
       "posted_at": "2026-12-05T13:03:23Z",
       "summary_ja": "Title: Show HN: LookPose AI – Visual pose studio and Chrome side-panel virtual try-on\nArticle title: AI Fashion Pose \u0026 Lookbook Generator | LookPose AI\nDescription: Generate consistent AI fashion lookbooks and virtual try-on photos. Combine 445+ multi-angle pose references, outfit catalogs, and studio models in one click.\n\nArticle text:\nProduct Hunt We're live on Product Hunt today! Come check out LookPose AI and share your feedback. Support us on Product Hunt ↗\nLookPose\nAI\nStudio Poses Outfits Models Library Guide Blog Pricing Tools AI Image Analyzer\nStyle, outfit, palette, scores \u0026 custom Q\u0026A\n16:9 study board \u0026 reverse prompts\nGPT-Image 2.5 \u0026 multi-ref editing\nEN English ● 简体中文 繁體中文 日本語 한국어 Sign In Signed in as\nAccess your saved looks, subscriptions, and AI studio credits.\nContinue with Google or continue with email Email address Send Magic Link Studio Poses Outfits Models Library Guid…"
+    },
+    {
+      "rank": 15,
+      "hn_id": 50773459,
+      "title": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
+      "title_ja": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall",
+      "hn_url": "https://news.ycombinator.com/item?id=50773459",
+      "source_url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-05T13:44:15Z",
+      "summary_ja": "Title: Chinese AI firms halt IPO plans after Shanghai party chief's downfall"
+    },
+    {
+      "rank": 16,
+      "hn_id": 50773110,
+      "title": "AI startups raise faster mostly because they're younger",
+      "title_ja": "AI startups raise faster mostly because they're younger",
+      "hn_url": "https://news.ycombinator.com/item?id=50773110",
+      "source_url": "https://datahyena.com/research/venture-now-runs-on-two-clocks/",
+      "image_url": "https://datahyena.com/og/research/venture-now-runs-on-two-clocks.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-05T13:07:11Z",
+      "summary_ja": "Title: AI startups raise faster mostly because they're younger\nArticle title: AI startups raise faster mostly because they are younger: time between funding rounds | Datahyena\nDescription: AI companies raised their next round 7 to 10 months sooner. Against companies founded in the same years, the gap is 1 to 4 months. 1,773 step-ups, December 2025 to November 2026.\n\nArticle text:\nAI startups raise faster mostly because they are younger: time between funding rounds | Datahyena Claim Datahyena Signals Integrations Resources Pricing Sign in Get API key Toggle menu Datahyena Research · No. 04 AI startups raise faster mostly because they are younger\nAI companies raised their next round 7 to 10 months sooner than everyone else. Most of that is age. Against companies founded in the same years, the gap is 1 month at Series A and 3 to 4 months after.\nSeed to Series A gap between AI and everyone e…"
     }
   ]
 }

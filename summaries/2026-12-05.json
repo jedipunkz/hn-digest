@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T04:06:19Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50769827,
+      "title": "No One Should Trust AI to Write Their Code",
+      "title_ja": "No One Should Trust AI to Write Their Code",
+      "hn_url": "https://news.ycombinator.com/item?id=50769827",
+      "source_url": "https://www.adacore.com/blog/no-one-should-trust-ai-to-write-their-code",
+      "image_url": "https://www.adacore.com/uploads/card-images/_1200x630_crop_center-center_82_none/iStock-867200466-1.jpg?mtime=1761579438",
+      "score": 3,
+      "final_score": 6,
+      "comments": 0,
+      "posted_at": "2026-12-05T03:12:30Z",
+      "summary_ja": "Title: No One Should Trust AI to Write Their Code\nArticle title: AI Code Generation for Safety-Critical Software | GNAT… | AdaCore\nDescription: AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirements…\n\nArticle text:\nAI Code Generation for Safety-Critical Software | GNAT… | AdaCore\n0 }\"\nx-init=\"window.addEventListener('scroll', () =\u003e {\nscrolled = window.scrollY \u003e 0;\n})\"\n:class=\"{ 'shadow-md bg-lovelace': scrolled }\"\nclass=\"fixed top-0 left-0 w-full shrink-0 z-50 hover:bg-lovelace duration-300\"\nx-cloak\n\u003e this.desktopNav = '', 200);\n},\ncancelClear() {\nclearTimeout(this.clearTimeoutId);\nthis.clearTimeoutId = null;\n}\n}\"\n@mouseleave=\"scheduleClear()\"\n@mouseenter=\"cancelClear()\"\nclass=\"flex gap-4 w-full max-w-8xl justify-between items-stretch mx-auto px-6 md:px-16 relative\"\n\u003e\nOfferings\nLearn how NVIDIA Adopt…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50769918,
+      "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
+      "title_ja": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
+      "hn_url": "https://news.ycombinator.com/item?id=50769918",
+      "source_url": "https://www.reuters.com/legal/litigation/texas-supreme-court-says-state-law-allows-ai-generated-deposition-transcripts-2026-12-04/",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-05T03:31:02Z",
+      "summary_ja": "Title: Texas Supreme Court says state law allows AI-generated deposition transcripts"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50770129,
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "title_ja": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "hn_url": "https://news.ycombinator.com/item?id=50770129",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-05T04:02:45Z",
+      "summary_ja": "Title: Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50770092,
+      "title": "Nameless.is an AI",
+      "title_ja": "Nameless.is an AI",
+      "hn_url": "https://news.ycombinator.com/item?id=50770092",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-05T03:57:11Z",
+      "summary_ja": "Title: Nameless.is an AI"
+    }
+  ]
+}

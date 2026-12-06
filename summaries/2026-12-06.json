@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T03:43:19Z",
+  "generated_at": "2026-12-06T12:56:02Z",
   "articles": [
     {
       "rank": 1,
@@ -74,6 +74,20 @@
     },
     {
       "rank": 6,
+      "hn_id": 50783296,
+      "title": "Show HN: Injectguard – offline prompt-injection scanner for text AI agents read",
+      "title_ja": "Show HN: Injectguard – offline prompt-injection scanner for text AI agents read",
+      "hn_url": "https://news.ycombinator.com/item?id=50783296",
+      "source_url": "https://github.com/engineer948/injectguard",
+      "image_url": "https://repository-images.githubusercontent.com/1485583862/ee34c7cf-daa0-4a61-a5a0-91b07bbb8815",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-06T12:30:09Z",
+      "summary_ja": "Title: Show HN: Injectguard – offline prompt-injection scanner for text AI agents read\nArticle title: GitHub - engineer948/injectguard: Fast prompt-injection detector and sanitizer for text that AI agents read (Rust library + CLI + agent hook) · GitHub\nDescription: Fast prompt-injection detector and sanitizer for text that AI agents read (Rust library + CLI + agent hook) - engineer948/injectguard\n\nArticle text:\nGitHub - engineer948/injectguard: Fast prompt-injection detector and sanitizer for text that AI agents read (Rust library + CLI + agent hook) · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Secu…"
+    },
+    {
+      "rank": 7,
       "hn_id": 50780541,
       "title": "How AI Is Changing the Value of Engineering, Sales, and Experience",
       "title_ja": "How AI Is Changing the Value of Engineering, Sales, and Experience",
@@ -86,7 +100,7 @@
       "summary_ja": "Title: How AI Is Changing the Value of Engineering, Sales, and Experience"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "hn_id": 50780642,
       "title": "LLM Regression Testing with Promptfoo Derived Metrics",
       "title_ja": "LLM Regression Testing with Promptfoo Derived Metrics",
@@ -98,6 +112,20 @@
       "comments": 0,
       "posted_at": "2026-12-06T03:33:32Z",
       "summary_ja": "Title: LLM Regression Testing with Promptfoo Derived Metrics\nArticle title: LLM Regression Testing With Promptfoo Derived Metrics\nDescription: Run LLM regression testing with Promptfoo on Linux. Catch JSON schema drift, fix a derived metric formula, and check exit codes without an API key.\n\nArticle text:\nLLM Regression Testing With Promptfoo Derived Metrics\nIn this blog post, we will see how to run LLM regression testing with Promptfoo using a support ticket classifier. I will start with a passing baseline, break one field in the response, and check what the failure looks like in the terminal. Then we will fix a derived metric formula that can stop an eval before it runs a single case.\nQuick answer: For LLM regression testing, run npx promptfoo eval --no-cache against fixed inputs and assert the response contract separately from the business rule. In my two-case fixture, a numeric priori…"
+    },
+    {
+      "rank": 9,
+      "hn_id": 50783265,
+      "title": "YouTube Is Cutting AI-Generated Music Out of Subscription Money It Pays Artists",
+      "title_ja": "YouTube Is Cutting AI-Generated Music Out of Subscription Money It Pays Artists",
+      "hn_url": "https://news.ycombinator.com/item?id=50783265",
+      "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-06T12:22:39Z",
+      "summary_ja": "Title: YouTube Is Cutting AI-Generated Music Out of Subscription Money It Pays Artists\nArticle title: How we're protecting and rewarding artists as AI changes music\n- YouTube Blog\nDescription: YouTube now detects AI-simulated singing voices and excludes fully AI tracks from subscription payouts. See how we protect human artists today.\n\nArticle text:\nSkip to Main Content\nNews \u0026 Events\nInside YouTube\nYouTube Kids \u0026 Teens\nSearch with AI\nSubscribe\nSuggested Searches\nWhat specific tools does YouTube offer creators?\nWhat are the latest AI features on YouTube?\nExecutives\nFrom the CEO: What’s coming to YouTube in 2026\nSearch with AI\nNews and Events\nHow we're protecting and rewarding artists as AI changes music\nDec 04, 2026\n[[read-time]] minute read\n“YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool will also help artists who o…"
     }
   ]
 }

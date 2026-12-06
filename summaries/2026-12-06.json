@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:43:19Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50780687,
+      "title": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
+      "title_ja": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
+      "hn_url": "https://news.ycombinator.com/item?id=50780687",
+      "source_url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "image_url": "https://i.guim.co.uk/img/media/8bc6323ce50cd4f0f889dd06738199072098a24d/530_0_5223_4180/master/5223.jpg?width=1200\u0026height=630\u0026quality=85\u0026auto=format\u0026fit=crop\u0026precrop=40:21,offset-x50,offset-y0\u0026overlay-align=bottom%2Cleft\u0026overlay-width=100p\u0026overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc\u0026enable=upscale\u0026s=e666c023ca802b8b858e41f60b911c52",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-06T03:41:01Z",
+      "summary_ja": "Title: I told it to never call me again:AI bots wreak havoc with UK restaurant bookings\nArticle title: ‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings | Hospitality industry | The Guardian\nDescription: Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue\n\nArticle text:\nSkip to main content Skip to navigation Close dialogue 1 / 3 Next image Previous image Toggle caption Print subscriptions Newsletters US US edition\nHide expanded menu News View all News\nSearch input google-search Search\nSearch input google-search Search Digital Archive\nDiners at Bouchon Racine, where co-owner Dave Strauss says he received a disturbing call from an AI bot. Photograph: Sarah Lee/The Guardian View image in fullscreen Diners at Bouchon Racine, where co-owner Dave Strauss says he received a disturbing call fro…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50780677,
+      "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+      "title_ja": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+      "hn_url": "https://news.ycombinator.com/item?id=50780677",
+      "source_url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
+      "image_url": "https://static.independent.co.uk/2026/11/17/16/2026-11-16T221244Z_635528930_RC2HCHA49C8J_RTRMADP_3_USA-PENTAGON-AUDIT.JPG?trim=0,79,0,79\u0026width=1200\u0026height=800\u0026crop=1200:800",
+      "score": 2,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-06T03:39:30Z",
+      "summary_ja": "Title: Chinese hackers used AI to breach US Government systems including FBI, CIA\nArticle title: Chinese hackers reportedly used AI to breach US government systems including FBI, CIA | The Independent\nDescription: It was not clear how significant any of the breaches were\n\nArticle text:\nPlease refresh the page or navigate to another page on the site to be automatically logged in Please refresh your browser to be logged in\nChinese hackers reportedly used AI to breach US government systems including FBI, CIA\nIt was not clear how significant any of the breaches were\nBecome an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nChinese-linked hackers were likely responsible for several recent intrusions into U.S. government computer networks, including sensitive CIA and FBI system…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50780558,
+      "title": "4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++",
+      "title_ja": "4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++",
+      "hn_url": "https://news.ycombinator.com/item?id=50780558",
+      "source_url": "https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md",
+      "image_url": "https://opengraph.githubassets.com/85033aa493670b76c959bca8e51af0175401dcce29fdbd5219be5e5c664e3c5b/IamLumae/IamLumae",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-06T03:17:09Z",
+      "summary_ja": "Title: 4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++\nArticle title: IamLumae/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md at main · IamLumae/IamLumae · GitHub\nDescription: Contribute to IamLumae/IamLumae development by creating an account on GitHub.\n\nArticle text:\nIamLumae/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md at main · IamLumae/IamLumae · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50780460,
+      "title": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
+      "title_ja": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
+      "hn_url": "https://news.ycombinator.com/item?id=50780460",
+      "source_url": "https://llcrawler.com/reports/2026-11",
+      "image_url": "https://llcrawler.com/icon.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-06T03:01:01Z",
+      "summary_ja": "Title: Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic\nArticle title: Real and Fake Crawler Traffic, November 2026 | LLCrawler\nDescription: November 2026: 5,543 requests claimed to be a known crawler. 1,443 came from the company named, 1,952 did not. From our own logs.\n\nArticle text:\nLog in\nSign up\n|\nEN\n/\nES\nMonthly report\nReal and fake crawler traffic: November 2026\nWe log every request to the sites we run. When a request says it is GPTBot, ClaudeBot, Googlebot or another known crawler, we check whether its address belongs to that company. This is what we saw.\n5,543 requests said they were a known crawler\nWe check each address against the ranges the company publishes, or with a reverse and forward DNS lookup. We record the answer at the time, because addresses change hands and this cannot be checked later.\nA separate signal, by behaviour: 3,274 of these requ…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50780547,
+      "title": "Formal Papers by DeepMind",
+      "title_ja": "Formal Papers by DeepMind",
+      "hn_url": "https://news.ycombinator.com/item?id=50780547",
+      "source_url": "https://github.com/google-deepmind/formal-papers",
+      "image_url": "https://opengraph.githubassets.com/2cbbe661a996e83b3c43182dd854d51dfb1b9b054e7139ce38e273866bf3ba79/google-deepmind/formal-papers",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-06T03:15:15Z",
+      "summary_ja": "Title: Formal Papers by DeepMind\nArticle title: GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 · GitHub\nDescription: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 - google-deepmind/formal-papers\n\nArticle text:\nGitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 50780541,
+      "title": "How AI Is Changing the Value of Engineering, Sales, and Experience",
+      "title_ja": "How AI Is Changing the Value of Engineering, Sales, and Experience",
+      "hn_url": "https://news.ycombinator.com/item?id=50780541",
+      "source_url": "https://www.forbes.com/sites/dianehamilton/2026/12/03/how-ai-is-changing-the-value-of-engineering-sales-and-experience/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-06T03:14:26Z",
+      "summary_ja": "Title: How AI Is Changing the Value of Engineering, Sales, and Experience"
+    },
+    {
+      "rank": 7,
+      "hn_id": 50780642,
+      "title": "LLM Regression Testing with Promptfoo Derived Metrics",
+      "title_ja": "LLM Regression Testing with Promptfoo Derived Metrics",
+      "hn_url": "https://news.ycombinator.com/item?id=50780642",
+      "source_url": "https://qainsights.com/llm-regression-testing/",
+      "image_url": "https://qainsights.com/wp-content/uploads/2026/12/llm-regression-testing-featured.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-06T03:33:32Z",
+      "summary_ja": "Title: LLM Regression Testing with Promptfoo Derived Metrics\nArticle title: LLM Regression Testing With Promptfoo Derived Metrics\nDescription: Run LLM regression testing with Promptfoo on Linux. Catch JSON schema drift, fix a derived metric formula, and check exit codes without an API key.\n\nArticle text:\nLLM Regression Testing With Promptfoo Derived Metrics\nIn this blog post, we will see how to run LLM regression testing with Promptfoo using a support ticket classifier. I will start with a passing baseline, break one field in the response, and check what the failure looks like in the terminal. Then we will fix a derived metric formula that can stop an eval before it runs a single case.\nQuick answer: For LLM regression testing, run npx promptfoo eval --no-cache against fixed inputs and assert the response contract separately from the business rule. In my two-case fixture, a numeric priori…"
+    }
+  ]
+}

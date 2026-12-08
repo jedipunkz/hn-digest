@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:01:10Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50803734,
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "title_ja": "Nvidia、Microsoft、OpenAI が連携して AI エージェントを接続",
+      "hn_url": "https://news.ycombinator.com/item?id=50803734",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90\u0026strip=all\u0026crop=0%2C10.732984293194%2C100%2C78.534031413613\u0026w=1200",
+      "score": 3,
+      "final_score": 6,
+      "comments": 1,
+      "posted_at": "2026-12-08T03:01:28Z",
+      "summary_ja": "Title: Nvidia, Microsoft, and OpenAI team up to connect AI agents\nArticle title: Nvidia, Microsoft, and OpenAI team up to connect AI agents | The Verge\nDescription: Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary.\n\nArticle text:\nNvidia, Microsoft, and OpenAI team up to connect AI agents | The Verge Skip to main content The homepage The Verge The Verge logo. The Verge The Verge logo. Tech\nNotifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nSearch Light System Dark Tech Expand Amazon\nReviews Expand Smart Home Reviews\nVerge Shopping Expand Buying Guides\nTransportation Expand Electric Cars\nNvidia, Microsoft, and OpenAI team up to connect AI agents Notifications Notifications Comments Drawer Notifications Comments Loading comments Getting the convers…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50804002,
+      "title": "Watch a Kubernetes cluster work, one event at a time",
+      "title_ja": "Kubernetes クラスターの動作を一度に 1 つのイベントごとに監視します",
+      "hn_url": "https://news.ycombinator.com/item?id=50804002",
+      "source_url": "https://kubelearn.joesabbagh.com/",
+      "image_url": "https://kubelearn.joesabbagh.com/og.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-08T03:47:44Z",
+      "summary_ja": "Title: Watch a Kubernetes cluster work, one event at a time\nArticle title: KubeLearn · See how Kubernetes works, packet to Pod\nDescription: Watch a Kubernetes cluster work, layer by layer: free interactive lessons that go from the packet on the wire to the Pod running your app.\n\nArticle text:\nKubeLearn · See how Kubernetes works, packet to Pod\nKube Learn / Lessons Source on GitHub Light mode Every layer, from packet to Pod\nWatch a Kubernetes cluster work, one event at a time\nInteractive lessons that play out what happens when you run kubectl apply , call a Service or lose a node: API calls, etcd writes, watch events, container runtime calls and real packets, each one decoded field by field. It all runs in your browser, no cluster needed.\nStart the first lesson Browse all 50 lessons cluster control plane Controller manager 10.0.0.10:10257 etcd etcd 10.0.0.10:2379 Scheduler 10.0.0.10:10259…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50804048,
+      "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+      "title_ja": "テスラが10％下落する中、エヌビディアや他のAI株がウォール街を下落させる",
+      "hn_url": "https://news.ycombinator.com/item?id=50804048",
+      "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-08T03:55:41Z",
+      "summary_ja": "Title: Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%"
+    }
+  ]
+}

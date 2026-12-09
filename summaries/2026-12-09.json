@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T01:43:09Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50816886,
+      "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "title_ja": "CIAは秘密の経済情報をAI企業トップと共有していると関係者が語る",
+      "hn_url": "https://news.ycombinator.com/item?id=50816886",
+      "source_url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "score": 10,
+      "final_score": 13,
+      "comments": 3,
+      "posted_at": "2026-12-09T00:45:55Z",
+      "summary_ja": "CIAはトップAI企業と秘密の経済情報を共有していると関係者が語る"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50816976,
+      "title": "Show HN: Aipager – Drive Claude Code from Telegram, with Team Roles",
+      "title_ja": "HN を表示: Aipager – チームの役割を使用して Telegram からクロード コードを駆動する",
+      "hn_url": "https://news.ycombinator.com/item?id=50816976",
+      "source_url": "https://github.com/dev-aly3n/aipager",
+      "image_url": "https://repository-images.githubusercontent.com/1180036901/9ede7edd-f9f1-4b94-a96b-6c85a2bd4635",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-09T00:59:29Z",
+      "summary_ja": "GitHub - dev-aly3n/aipager: Telegram 経由で携帯電話からクロード コードを制御します。自分のコンピュータ上で実行します。 · GitHub\nコンテンツにスキップ\nナビゲーションメニュー\nサインイン 製品 プラットフォーム GitHub リポジトリ ホスティング、コード レビュー、およびコラボレーション\nタスク、プロジェクト、自動化作業用の Copilot AI コーディング エージェント\nビルドと出荷アクションの CI/CD と自動化\nコード品質 品質分析、修正、適用\nCodespaces クラウド開発環境\nセキュアコードのセキュリティ脆弱性の検出と修復\n機密保護 機密スキャンと漏洩防止\n開発者向け学習ドキュメント\n変更ログ 変更ログ GitHub 製品全体の最新機能、改善点、修正のソースがすべて 1 か所にまとめられています。\n事業段階別事業紹介\nアドオン GitHub Advanced Security エンタープライズ グレードのコード セキュリティ\nCopilot for business エンタープライズグレードの AI 機能\nプレミアム サポート エンタープライズ レベルの 24 時間年中無休のサポート\nリソース Learn \u0026 Connect ドキュメント\nGitHub Universe GitHub Universe 開発者による、開発者のためのイベント - トーク、ワークショップ、GitHub の次の展開。\n検索 / サインイン サインアップ 外観設定\n別のタブまたはウィンドウでサインインしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでサインアウトしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでアカウントを切り替えました。リロードしてセッションを更新します。"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50817001,
+      "title": "Show HN: Perks Reminder – Credit card perks memory for AI agents (MCP and CLI)",
+      "title_ja": "HN の表示: 特典リマインダー – AI エージェント (MCP および CLI) のクレジット カード特典メモリ",
+      "hn_url": "https://news.ycombinator.com/item?id=50817001",
+      "source_url": "https://github.com/lifan-builds/perks-reminder",
+      "image_url": "https://opengraph.githubassets.com/46a765fb62babb0e645ff57d3752f10ee98e02ea633eb4b2054b5f5fbd6ba491/lifan-builds/perks-reminder",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-09T01:03:31Z",
+      "summary_ja": "GitHub - lifan-builds/perks-reminder: AI エージェント用のオープンソース クレジット カード特典メモリ — MCP サーバー、CLI、正規の 88 カード カタログ、およびエージェント スキル (ゼロ銀行ログイン)。 · GitHub\nコンテンツにスキップ\nナビゲーションメニュー\nサインイン 製品 プラットフォーム GitHub リポジトリ ホスティング、コード レビュー、およびコラボレーション\nタスク、プロジェクト、自動化作業用の Copilot AI コーディング エージェント\nビルドと出荷アクションの CI/CD と自動化\nコード品質 品質分析、修正、適用\nCodespaces クラウド開発環境\nセキュアコードのセキュリティ脆弱性の検出と修復\n機密保護 機密スキャンと漏洩防止\n開発者向け学習ドキュメント\n変更ログ 変更ログ GitHub 製品全体の最新機能、改善点、修正のソースがすべて 1 か所にまとめられています。\n事業段階別事業紹介\nアドオン GitHub Advanced Security エンタープライズ グレードのコード セキュリティ\nCopilot for business エンタープライズグレードの AI 機能\nプレミアム サポート エンタープライズ レベルの 24 時間年中無休のサポート\nリソース Learn \u0026 Connect ドキュメント\nGitHub Universe GitHub Universe 開発者による、開発者のためのイベント - トーク、ワークショップ、GitHub の次の展開。\n検索 / サインイン サインアップ 外観設定\n別のタブまたはウィンドウでサインインしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでサインアウトしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでアカウントを切り替えました。リロードしてセッションを更新します。"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50817021,
+      "title": "AI meets its match. The rising cost of money",
+      "title_ja": "AI がそれに適合します。金銭コストの上昇",
+      "hn_url": "https://news.ycombinator.com/item?id=50817021",
+      "source_url": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-09T01:05:56Z",
+      "summary_ja": "AI とその対戦相手の出会い。金銭コストの上昇"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50817244,
+      "title": "Generating Worlds with AI That Obey Physical Laws",
+      "title_ja": "AI による物理法則に従った世界の生成",
+      "hn_url": "https://news.ycombinator.com/item?id=50817244",
+      "source_url": "https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws",
+      "image_url": "https://caltech-prod.resources.caltech.edu/main/images/Gkioxari_Georgia-World-Models-V3-Caro.d3e99c4d.width-600.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-09T01:35:12Z",
+      "summary_ja": "について\n「バージョン情報」サブメニューを開く\n一目でわかる\n概要サブメニューを開く\n大学・カレッジランキング\nリーダーシップ\n「リーダーシップ」サブメニューを開く\n社長\n学術的および管理的リーダーシップ\n価値観\n「値」サブメニューを開く\n研究、教育、サービス\n言論と表現の自由\nレガシー\nレガシーサブメニューを開く\n歴史とマイルストーン\n出版物\n出版物のサブメニューを開く\nカリフォルニア工科大学科学交換\n訪問\n「訪問」サブメニューを開く\n行き方\n行政機関・部局\nメディア関係者向け\nメディア関係サブメニューを開く\nメディア向け地震情報\n研究\n研究サブメニューを開く\n研究への影響\n学術部門\n学術部門サブメニューを開く\n生物学と生物工学\n化学および化学工学\n地質・惑星科学\n人文社会科学\n物理学、数学、天文学\n技術移転と企業パートナーシップ\n学術\n学術サブメニューを開く\n学部研究\n教育、学習、支援\nリソース\n「リソース」サブメニューを開く\nレジストラ\n入学と援助\n入学と援助のサブメニューを開く\n学部入学\n学部入学サブメニューを開く\n申し込む\n大学院入学\n大学院入学サブメニューを開く\n申し込む\nキャンパスライフとイベント\nオープンキャンパスの生活とイベントのサブメニュー\n研究所カレンダー\n研究\n研究サブメニューを開く\n学術\n学術サブメニューを開く\n入学と援助\n入学と援助のサブメニューを開く\nキャンパスライフとイベント\nオープンキャンパスの生活とイベントのサブメニュー\n一目でわかる\n大学・カレッジランキング\n学術的および管理的リーダーシップ\n価値観\n研究、教育、サービス\n言論と表現の自由\n出版物\nカリフォルニア工科大学科学交換\n行政機関・部局\nメディア関係者向け\nメディア向け地震情報\n学術部門\n生物学と生物工学\n化学および化学工学\n地質と惑星\n\n科学\n人文社会科学\n物理学、数学、天文学\n技術移転と企業パートナーシップ\n教育、学習、支援\n学部入学\n申し込む\nAI による物理法則に従った世界の生成\n探査機が火星の表面を横切って移動したり、ロボットが危険な操縦を試みるように信頼されたりす…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 50817195,
+      "title": "Some AI may be too dangerous for private firms to possess, Microsoft says",
+      "title_ja": "一部のAIは危険すぎて民間企業が保有できない可能性があるとマイクロソフトが発表",
+      "hn_url": "https://news.ycombinator.com/item?id=50817195",
+      "source_url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 2,
+      "posted_at": "2026-12-09T01:29:52Z",
+      "summary_ja": "一部の AI は危険すぎて民間企業が保有できない可能性があるとマイクロソフトが発表"
+    },
+    {
+      "rank": 7,
+      "hn_id": 50816960,
+      "title": "The AMD Ryzen Halo AI 128GB Doesn't Suck",
+      "title_ja": "AMD Ryzen Halo AI 128GB はつまらない",
+      "hn_url": "https://news.ycombinator.com/item?id=50816960",
+      "source_url": "https://hyperkube.org/blog/the-amd-ryzen-halo-ai-128gb-doesn-t-suck",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-09T00:56:48Z",
+      "summary_ja": "AMD Ryzen Halo AI 128GB はダメです"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:28:33Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50874241,
+      "title": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+      "title_ja": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+      "hn_url": "https://news.ycombinator.com/item?id=50874241",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-13T09:16:59Z",
+      "summary_ja": "Title: Ask HN: How are you doing UI/UX with AI/LLMs?\nHN text: Put it simply, how are you doing UI/UX in this era (especially with LLMs)? There is a whole load of new frameworks now that I'm lost in this sea of slop and can't decide on something to even give a try And how do you prevent it from looking vibecoded slop?"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50874260,
+      "title": "EasyLLM – Pretrain LLMs easily using 3 YAML files",
+      "title_ja": "EasyLLM – Pretrain LLMs easily using 3 YAML files",
+      "hn_url": "https://news.ycombinator.com/item?id=50874260",
+      "source_url": "https://github.com/noahdeangelis/EasyLLM",
+      "image_url": "https://opengraph.githubassets.com/fdb000ba63db167b25e30f68d32ed420cd637f40d616a6b740d760696d6a1b54/noahdeangelis/EasyLLM",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-13T09:19:35Z",
+      "summary_ja": "Title: EasyLLM – Pretrain LLMs easily using 3 YAML files\nArticle title: GitHub - noahdeangelis/EasyLLM: A lightweight, YAML-configurable framework for pretraining LLMs from scratch. Configure your datasets, model architecture, training parameters and custom BPE tokenizer using just three simple YAML files. Then start pretraining, EasyLLM handles the rest. · GitHub\nDescription: A lightweight, YAML-configurable framework for pretraining LLMs from scratch. Configure your datasets, model architecture, training parameters and custom BPE tokenizer using just three simple YAML files. Then start pretraining, EasyLLM handles the rest. - noahdeangelis/EasyLLM\n\nArticle text:\nGitHub - noahdeangelis/EasyLLM: A lightweight, YAML-configurable framework for pretraining LLMs from scratch. Configure your datasets, model architecture, training parameters and custom BPE tokenizer using just three simple YAM…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50874278,
+      "title": "I'm still faster than AI (I think)",
+      "title_ja": "I'm still faster than AI (I think)",
+      "hn_url": "https://news.ycombinator.com/item?id=50874278",
+      "source_url": "https://j11g.com/im-still-faster-than-an-llm-i-think",
+      "image_url": "https://j11g.com/content/images/cern-resized.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-13T09:21:55Z",
+      "summary_ja": "Title: I'm still faster than AI (I think)\nArticle title: I'm still faster than AI (I think) - Jan van den Berg\n\nArticle text:\nI'm still faster than AI (I think)\nI have a bunch of small apps living in /apps . I decided it was time to move them to their own subdomain: apps.mydomain.com .\nCreating a vhost in Apache with a FQDN to point to this dir as a DocumentRoot\nRun certbot to generate a SSL certificate and Apache config\nThat is it. I love Apache and I love certbot .\nI could ask an AI agent to do this. Of course.\nBut how many words would I need to prompt it and give context? Or hook up the agent to my VPS?\nBut I think I know what I am doing. I could just do it myself?\n43509 2026-11-14 09:41:36 cd /etc/apache2/sites-available/\n43510 2026-11-14 09:41:36 ll\n43511 2026-11-14 09:41:48 cp books.j11g.com.conf apps.piks.nl.conf\n43512 2026-11-14 09:41:49 vi apps.piks.nl.conf\n43513 2026-11-14 09:4…"
+    }
+  ]
+}

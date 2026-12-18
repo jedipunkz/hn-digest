@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:15:20Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50945211,
+      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+      "title_ja": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+      "hn_url": "https://news.ycombinator.com/item?id=50945211",
+      "source_url": "https://github.com/12123124/0prompt",
+      "image_url": "https://opengraph.githubassets.com/aedaf1fa0c9c5345663d7ccaa6d171e04e8c496f726a6b8c31717b1df0a3091a/12123124/0prompt",
+      "score": 4,
+      "final_score": 8,
+      "comments": 1,
+      "posted_at": "2026-12-18T00:26:19Z",
+      "summary_ja": "Title: 0prompt – Automated red-teaming, prompt injection, for LLM endpoints\nArticle title: GitHub - 12123124/0prompt · GitHub\nDescription: Contribute to 12123124/0prompt development by creating an account on GitHub.\n\nArticle text:\nGitHub - 12123124/0prompt · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Enterprises\nAdd-ons GitHub…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50945460,
+      "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+      "title_ja": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+      "hn_url": "https://news.ycombinator.com/item?id=50945460",
+      "source_url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-18T00:57:01Z",
+      "summary_ja": "Title: I Spent the Weekend Cloning IRC to the Gemini Protocol\n\nArticle text:\nI Spent the Weekend Cloning IRC to the Gemini Protocol\nMy wife was away with her family for the weekend, so it was an ideal time to hack on a side project.\nAs any nerdy procrastinator will attest, there’s always a domain name lying around that was impulse-purchased for something, and then forgotten about. Say hello to:\n(It’s not geo-based, and it’s not a website. Let’s ignore those details for now.)\nThe gemini protocol is entirely stateless: every request is handled independently without the server remembering past connections. The pages are also plain text with no formatting and no javascript. So how did I do it?\nA little bit of cheating, mostly. Gemini supports TLS client certificates, which give each user a persistent identity without the need for cookies, passwords or sessions. The server keeps the chat hist…"
+    }
+  ]
+}

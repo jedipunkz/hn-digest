@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T01:15:20Z",
+  "generated_at": "2026-12-18T07:50:01Z",
   "articles": [
     {
       "rank": 1,
@@ -18,6 +18,33 @@
     },
     {
       "rank": 2,
+      "hn_id": 50948046,
+      "title": "AI Complexity Creep",
+      "title_ja": "AI Complexity Creep",
+      "hn_url": "https://news.ycombinator.com/item?id=50948046",
+      "source_url": "https://blog.fortrabbit.com/ai-complexity-creep",
+      "image_url": "https://blog.fortrabbit.com/_og/ai-complexity-creep.png",
+      "score": 3,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2026-12-18T07:23:37Z",
+      "summary_ja": "Title: AI Complexity Creep\nArticle title: AI complexity creep | fortrabbit blog\nDescription: AI makes features cheap to build. SaaS products grow fat.\n\nArticle text:\nPricing Docs Blog Log in Sign up AI complexity creep\nWe are building everything. AI makes every feature creep cheap to ship. Where will that wind take us?\nI logged into Cloudflare the other day. I wanted to test our new external domain checks and see whether Cloudflare lets our /.well-known/fortrabbit check through. Boy, was I lost. The interface is nothing like before. More options everywhere. Nice stuff. But. Good luck finding a specific feature.\nSame with PostHog. I was never really into it, and they advertise themselves as an operating system (hm). Product OS? Product SOS. How, what, where? Zawinski's law ↗ says every program expands until it can read mail. Give it time.\nEverything is becoming everything.\nLinear, our tic…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50947940,
+      "title": "Anthropic Is Way Further Ahead Than We Thought [video]",
+      "title_ja": "Anthropic Is Way Further Ahead Than We Thought [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=50947940",
+      "source_url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-18T07:08:19Z",
+      "summary_ja": "Title: Anthropic Is Way Further Ahead Than We Thought [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC"
+    },
+    {
+      "rank": 4,
       "hn_id": 50945460,
       "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
       "title_ja": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
@@ -28,6 +55,33 @@
       "comments": 0,
       "posted_at": "2026-12-18T00:57:01Z",
       "summary_ja": "Title: I Spent the Weekend Cloning IRC to the Gemini Protocol\n\nArticle text:\nI Spent the Weekend Cloning IRC to the Gemini Protocol\nMy wife was away with her family for the weekend, so it was an ideal time to hack on a side project.\nAs any nerdy procrastinator will attest, there’s always a domain name lying around that was impulse-purchased for something, and then forgotten about. Say hello to:\n(It’s not geo-based, and it’s not a website. Let’s ignore those details for now.)\nThe gemini protocol is entirely stateless: every request is handled independently without the server remembering past connections. The pages are also plain text with no formatting and no javascript. So how did I do it?\nA little bit of cheating, mostly. Gemini supports TLS client certificates, which give each user a persistent identity without the need for cookies, passwords or sessions. The server keeps the chat hist…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50947967,
+      "title": "Pcie16.com – Dual GPU AI Benchmarks",
+      "title_ja": "Pcie16.com – Dual GPU AI Benchmarks",
+      "hn_url": "https://news.ycombinator.com/item?id=50947967",
+      "source_url": "https://pcie16.com/",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-18T07:11:59Z",
+      "summary_ja": "Title: Pcie16.com – Dual GPU AI Benchmarks\nArticle title: Dual GPU AI Benchmarks · pcie16.com\n\nArticle text:\nLong-context local LLM benchmarks run on affordable multi-GPU builds (GPU pairs swapped across PCIe 3.0 and PCIe 4.0 boards). Suites are timed replays of coding-agent turns (edits and writing, checked with exact matches and executed unit tests) at 16k, 32k, 64k, 128k, and 196k context, weighted toward deeper context and ranked by context-adjusted Score . Follow updates on X (@pcie_16) .\nSpecdev — Dense 27B Software Dev (16k–196k)\nSoftware development turns (code edits + fresh code) on dense 27B. One living non-NVLink pick per active dual-GPU build, ranked by unified context-adjusted Score ( Speed × min(1, verified ctx / 256k) , agent-session depth weights 1,2,4,8,6 ). NVLink and speed alternates print as ↳ follow rows so the primary board compares PCIe setups on equal footing — se…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 50948047,
+      "title": "Show HN: Neon Brass – an open-source RTS where LLMs play through tool calls",
+      "title_ja": "Show HN: Neon Brass – an open-source RTS where LLMs play through tool calls",
+      "hn_url": "https://news.ycombinator.com/item?id=50948047",
+      "source_url": "https://github.com/statechangelabs/neon-brass",
+      "image_url": "https://opengraph.githubassets.com/528edbd24927d86aafb0440c78585bee6d65aff5d7a05ea73bad1f83300096b5/statechangelabs/neon-brass",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-18T07:23:57Z",
+      "summary_ja": "Title: Show HN: Neon Brass – an open-source RTS where LLMs play through tool calls\nArticle title: GitHub - statechangelabs/neon-brass: Steampunk-neon 1v1 RTS in Godot where any player can be a local LLM, with a high-speed data-collection harness for post-training · GitHub\nDescription: Steampunk-neon 1v1 RTS in Godot where any player can be a local LLM, with a high-speed data-collection harness for post-training - statechangelabs/neon-brass\n\nArticle text:\nGitHub - statechangelabs/neon-brass: Steampunk-neon 1v1 RTS in Godot where any player can be a local LLM, with a high-speed data-collection harness for post-training · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and en…"
     }
   ]
 }

@@ -1,9 +1,37 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T10:29:57Z",
+  "generated_at": "2026-12-19T15:42:55Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 50966103,
+      "title": "Forty AI agents took a food multinational apart and extracted 37GB of data",
+      "title_ja": "Forty AI agents took a food multinational apart and extracted 37GB of data",
+      "hn_url": "https://news.ycombinator.com/item?id=50966103",
+      "source_url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown",
+      "image_url": "https://cdn.prod.website-files.com/6a61ed4e13603cf2baa63e9f/6b269f39385c3a80dad7c1e2_6b269dfbfdab2014a6447539_swarm-ops-card.png",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-19T15:40:40Z",
+      "summary_ja": "Title: Forty AI agents took a food multinational apart and extracted 37GB of data\nArticle title: Lupovis - Blog | How forty AI agents took a food multinational apart: the method, the exploits and the evasion, from the operator's own files\nDescription: Forty AI agents, ten waves, six days: a teardown of a breach at a food multinational from the operator's own files, exploit by exploit, with hunting queries.\n\nArticle text:\nLupovis - Blog | How forty AI agents took a food multinational apart: the method, the exploits and the evasion, from the operator's own files\nSolution [ USE CASES ] Vulnerability intelligence\nHow forty AI agents took a food multinational apart: the method, the exploits and the evasion, from the operator's own files\nActive Campaign Detected Across the Sensor Fleet\nSee the activity for yourself Explore the attacker activity behind this research in the Lupovis Insights plat…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50965939,
+      "title": "Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk",
+      "title_ja": "Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk",
+      "hn_url": "https://news.ycombinator.com/item?id=50965939",
+      "source_url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-19T15:28:06Z",
+      "summary_ja": "Title: Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk\nArticle title: Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk : NPR\nDescription: A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.\n\nArticle text:\nAccessibility links\nSkip to main content\nKeyboard shortcuts for audio player\nNews\nExpand/collapse submenu for News\nNational\nCulture\nExpand/collapse submenu for Culture\nBooks\nMusic\nExpand/collapse submenu for Music\nThe Best Music of 2026\nPodcasts \u0026 Shows\nExpand/collapse submenu for Podcasts \u0026 Shows\nDaily\nMorning Edition\nWhistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk\nEmbed\nEmbed\n\"\u003e\n\u003c iframe src=\"https://www.npr.org/player/embed/nx-s1-6082261/nx-s1-100…"
+    },
+    {
+      "rank": 3,
       "hn_id": 50963546,
       "title": "'Late stage': Anthropic hunger striker is down 28 pounds, and weaker",
       "title_ja": "'Late stage': Anthropic hunger striker is down 28 pounds, and weaker",
@@ -17,44 +45,18 @@
       "summary_ja": "Title: 'Late stage': Anthropic hunger striker is down 28 pounds, and weaker\nArticle title: ‘Late stage’: Anthropic hunger striker at times struggles to sit up\nDescription: Down 28 pounds, 22-year-old Elliot Callender aims to go for 40 days without eating until Anthropic meets his demands.\n\nArticle text:\n‘Late stage’: Anthropic hunger striker at times struggles to sit up\nClose\nDonate\nClose\nWays to Give to Mission Local\nNews by Topic\nSearch for:\nSearch\nDonate\nMenu\nSign In\nPosted in Tech\n‘Late stage’: Anthropic hunger striker is down 28 pounds, and weaker\nShare on Facebook (Opens in new window)\nFacebook\nShare on Reddit (Opens in new window)\nReddit\nShare on X (Opens in new window)\nX\nShare on WhatsApp (Opens in new window)\nWhatsApp\nShare on Bluesky (Opens in new window)\nBluesky\nPrint (Opens in new window)\nPrint\nEmail a link to a friend (Opens in new window)\nEmail\nTen days ago, 29-year-old Mic…"
     },
     {
-      "rank": 2,
-      "hn_id": 50963566,
-      "title": "A 3D engine faster than Blender at modeling written in Anthropic's Rattle",
-      "title_ja": "A 3D engine faster than Blender at modeling written in Anthropic's Rattle",
-      "hn_url": "https://news.ycombinator.com/item?id=50963566",
-      "source_url": "https://twitter.com/bndrw88/status/2134160684900602063",
-      "score": 2,
-      "final_score": 2,
-      "comments": 1,
-      "posted_at": "2026-12-19T10:12:10Z",
-      "summary_ja": "Title: A 3D engine faster than Blender at modeling written in Anthropic's Rattle\nArticle title: X\n\nArticle text:\nX"
-    },
-    {
-      "rank": 3,
-      "hn_id": 50963547,
-      "title": "Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?",
-      "title_ja": "Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?",
-      "hn_url": "https://news.ycombinator.com/item?id=50963547",
-      "source_url": "",
-      "score": 2,
-      "final_score": 2,
-      "comments": 1,
-      "posted_at": "2026-12-19T10:07:59Z",
-      "summary_ja": "Title: Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?\nHN text: I give another try on codex after pause for half a year and hit credits limit. The ChatGPT's way of presenting usage is really confusing to me. Here is how ChatGPT dashboard look like 5-hour limit\n#################--- 83% left\nWeekly limit\n-------------------- 0% left\nOn Claude the dashboard for the same information will look like this. which is much more natural to me 5-hour limit\n####---------------- 17%\nWeekly limit\n#################### 100%\nI'm curious what do you think of ChatGPT's vs. Claude's approach to presenting usage limits. Which one is more intuitive and transparent?"
-    },
-    {
       "rank": 4,
-      "hn_id": 50963539,
-      "title": "Eternego – an AI that learns how you work and works that way",
-      "title_ja": "Eternego – an AI that learns how you work and works that way",
-      "hn_url": "https://news.ycombinator.com/item?id=50963539",
-      "source_url": "https://eternego.ai",
-      "image_url": "https://eternego.ai/assets/figure-by-water.jpg",
-      "score": 1,
-      "final_score": 2,
-      "comments": 1,
-      "posted_at": "2026-12-19T10:06:16Z",
-      "summary_ja": "Title: Eternego – an AI that learns how you work and works that way\nArticle title: Eternego: every AI does things its own way. She learns yours.\nDescription: Every AI does things its own way. Eternego learns yours: an ego who lives on your computer, pays attention to how you think and work, and comes to do things the way you would. Open source and free.\n\nArticle text:\neternego\n.ai\nHome\nDocs\nBlog\nDiscord\nSource\nlight\nAn ego · not an agent\nEvery AI does things\nits own way.\nShe learns yours.\nShe lives on your computer, pays attention to how you think and work, and in time does things the way you would. What she remembers, what goes on her schedule and when she stops are hers to decide.\nmacOS\n.dmg · apple silicon\nWindows\n.exe · 10 and 11\nLinux\n.AppImage · x86_64\ndetecting your platform…\n·\nopen source, MIT\n·\nbrowse source\nPrimus worked a whole desktop task, from opening Firefox to importing a…"
+      "hn_id": 50965561,
+      "title": "EFF Just the Links: Giving You Control over AI Overviews",
+      "title_ja": "EFF Just the Links: Giving You Control over AI Overviews",
+      "hn_url": "https://news.ycombinator.com/item?id=50965561",
+      "source_url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+      "image_url": "https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-19T14:56:12Z",
+      "summary_ja": "Title: EFF Just the Links: Giving You Control over AI Overviews\nArticle title: Just the Links: Giving You Control Over AI Overviews | Electronic Frontier Foundation\nDescription: You deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews.\n\nArticle text:\nJust the Links: Giving You Control Over AI Overviews | Electronic Frontier Foundation\nSkip to main content\nAbout Contact\nJust the Links: Giving You Control Over AI Overviews\nJust the Links: Giving You Control Over AI Overviews\nYou deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews on Google and Bing.\nTake back control of Your search\nAI search summaries aren’t for everyone. Yes, you might kn…"
     },
     {
       "rank": 5,
@@ -72,19 +74,72 @@
     },
     {
       "rank": 6,
-      "hn_id": 50963535,
-      "title": "Ask HN: Position of AI use disclosure text",
-      "title_ja": "Ask HN: Position of AI use disclosure text",
-      "hn_url": "https://news.ycombinator.com/item?id=50963535",
+      "hn_id": 50966033,
+      "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
+      "title_ja": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
+      "hn_url": "https://news.ycombinator.com/item?id=50966033",
       "source_url": "",
-      "score": 1,
-      "final_score": 1,
+      "score": 2,
+      "final_score": 2,
       "comments": 0,
-      "posted_at": "2026-12-19T10:05:20Z",
-      "summary_ja": "Title: Ask HN: Position of AI use disclosure text\nHN text: Hello! (This post was made without AI.) Isn't common sense to disclose the use of AI at the start of a post, not at the end?!"
+      "posted_at": "2026-12-19T15:35:35Z",
+      "summary_ja": "Title: Ask HN: Are LLMs \"street smart\", not just \"book smart\"?\nHN text: I do have an \"AI-first\" approach (try AI first when I get a new kind of task). But I keep getting disappointed by even the most recent LLMs when it comes to certain tasks. It is hard to put into words, I am talking about tasks that require creative thinking or thinking outside the box. For instance I would request/prompt a short product demo video, give the AI access to our company's second-brain, provide loops and verifications, multi-model reviews, etc. ...but after several rounds it often comes back with a 9.5/10 and the result still feels naively stupid. Last week, a newer model (in my case Astra 6.3 vs Neon and Fable) looked at the same video and instead of providing another rating it questioned my review setup itself. It pointed out that the AI reviewers would study static stills, whereas a human viewer has onl…"
     },
     {
       "rank": 7,
+      "hn_id": 50963547,
+      "title": "Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?",
+      "title_ja": "Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?",
+      "hn_url": "https://news.ycombinator.com/item?id=50963547",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-19T10:07:59Z",
+      "summary_ja": "Title: Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?\nHN text: I give another try on codex after pause for half a year and hit credits limit. The ChatGPT's way of presenting usage is really confusing to me. Here is how ChatGPT dashboard look like 5-hour limit\n#################--- 83% left\nWeekly limit\n-------------------- 0% left\nOn Claude the dashboard for the same information will look like this. which is much more natural to me 5-hour limit\n####---------------- 17%\nWeekly limit\n#################### 100%\nI'm curious what do you think of ChatGPT's vs. Claude's approach to presenting usage limits. Which one is more intuitive and transparent?"
+    },
+    {
+      "rank": 8,
+      "hn_id": 50963566,
+      "title": "A 3D engine faster than Blender at modeling written in Anthropic's Rattle",
+      "title_ja": "A 3D engine faster than Blender at modeling written in Anthropic's Rattle",
+      "hn_url": "https://news.ycombinator.com/item?id=50963566",
+      "source_url": "https://twitter.com/bndrw88/status/2134160684900602063",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-19T10:12:10Z",
+      "summary_ja": "Title: A 3D engine faster than Blender at modeling written in Anthropic's Rattle\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 9,
+      "hn_id": 50963539,
+      "title": "Eternego – an AI that learns how you work and works that way",
+      "title_ja": "Eternego – an AI that learns how you work and works that way",
+      "hn_url": "https://news.ycombinator.com/item?id=50963539",
+      "source_url": "https://eternego.ai",
+      "image_url": "https://eternego.ai/assets/figure-by-water.jpg",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-19T10:06:16Z",
+      "summary_ja": "Title: Eternego – an AI that learns how you work and works that way\nArticle title: Eternego: every AI does things its own way. She learns yours.\nDescription: Every AI does things its own way. Eternego learns yours: an ego who lives on your computer, pays attention to how you think and work, and comes to do things the way you would. Open source and free.\n\nArticle text:\neternego\n.ai\nHome\nDocs\nBlog\nDiscord\nSource\nlight\nAn ego · not an agent\nEvery AI does things\nits own way.\nShe learns yours.\nShe lives on your computer, pays attention to how you think and work, and in time does things the way you would. What she remembers, what goes on her schedule and when she stops are hers to decide.\nmacOS\n.dmg · apple silicon\nWindows\n.exe · 10 and 11\nLinux\n.AppImage · x86_64\ndetecting your platform…\n·\nopen source, MIT\n·\nbrowse source\nPrimus worked a whole desktop task, from opening Firefox to importing a…"
+    },
+    {
+      "rank": 10,
+      "hn_id": 50963509,
+      "title": "I banned emdashes in Claude's replies. It resorted to bold labels",
+      "title_ja": "I banned emdashes in Claude's replies. It resorted to bold labels",
+      "hn_url": "https://news.ycombinator.com/item?id=50963509",
+      "source_url": "https://ajaychavda.com/blog/banned-em-dash-claude-found-other-habits",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-19T09:59:18Z",
+      "summary_ja": "Title: I banned emdashes in Claude's replies. It resorted to bold labels\nArticle title: I banned em dashes in Claude's replies. It resorted to bold labels. | Ajay Chavda\nDescription: A no-em-dash rule cut Claude's em dashes from 30% of replies to 1%. Bold-label lists rose fivefold, and banning them barely helped. 145,064 replies counted.\n\nArticle text:\n--\u003e\nSkip to content\nAjay Chavda .\nAbout Me\nI banned em dashes in Claude's replies. It resorted to bold labels.\nI don't like emdashes. I told claude that they were banned and never to use them. It followed directions but only if it knew I was reading. More on that below.\nClaude then used Bold labels five fold.\nOne other thing changed in the same week which is I moved from Claude Opus 4.8 and Sonnet 5 to Opus 5.5 and Sonnet 5.5.\nThe newer models write about three times as many words and use far more bold labels on their own, so most of the j…"
+    },
+    {
+      "rank": 11,
       "hn_id": 50963391,
       "title": "Elad GIL: AI 10x in 2027",
       "title_ja": "Elad GIL: AI 10x in 2027",
@@ -98,20 +153,7 @@
       "summary_ja": "Title: Elad GIL: AI 10x in 2027\nArticle title: AI 10X in 2027 - by Elad Gil - Elad Blog\nDescription: So much is happening. Some random musings, many probably wrong\n\nArticle text:\nAI 10X in 2027 - by Elad Gil - Elad Blog\nElad Blog\nSubscribe Sign in AI 10X in 2027\nSo much is happening. Some random musings, many probably wrong\nElad Gil Dec 17, 2026 130 31 Share Everything continues to accelerate in AI. We are in a period of deep turbulence in tech where nothing seems certain. Each week brings huge changes, and each year feels like 2 or 3 years in a normal cycle . Events or capabilities from a year ago ( Claude Opus 4.5 was 1 year ago!) feel like a different era. Companies are adding a billion in revenue from nothing in two years and most of the world has not really felt any impact from AI. Math underwent its own inflection . Biology is shifting (but will take longer due to regulation and th…"
     },
     {
-      "rank": 8,
-      "hn_id": 50963509,
-      "title": "I banned emdashes in Claude's replies. It resorted to bold labels",
-      "title_ja": "I banned emdashes in Claude's replies. It resorted to bold labels",
-      "hn_url": "https://news.ycombinator.com/item?id=50963509",
-      "source_url": "https://ajaychavda.com/blog/banned-em-dash-claude-found-other-habits",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-19T09:59:18Z",
-      "summary_ja": "Title: I banned emdashes in Claude's replies. It resorted to bold labels\nArticle title: I banned em dashes in Claude's replies. It resorted to bold labels. | Ajay Chavda\nDescription: A no-em-dash rule cut Claude's em dashes from 30% of replies to 1%. Bold-label lists rose fivefold, and banning them barely helped. 145,064 replies counted.\n\nArticle text:\n--\u003e\nSkip to content\nAjay Chavda .\nAbout Me\nI banned em dashes in Claude's replies. It resorted to bold labels.\nI don't like emdashes. I told claude that they were banned and never to use them. It followed directions but only if it knew I was reading. More on that below.\nClaude then used Bold labels five fold.\nOne other thing changed in the same week which is I moved from Claude Opus 4.8 and Sonnet 5 to Opus 5.5 and Sonnet 5.5.\nThe newer models write about three times as many words and use far more bold labels on their own, so most of the j…"
-    },
-    {
-      "rank": 9,
+      "rank": 12,
       "hn_id": 50963622,
       "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
       "title_ja": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
@@ -124,7 +166,33 @@
       "summary_ja": "Title: In a future where content could be \"perfectly\" AI generated, how would we cope?\nHN text: We are not quite there yet. But AI is coming for everything digital. For some stuff, in a sense it matter s little. Code written by AI can still be judged on its fitness for purpose. But how would we cope if every image, video, writing, online comment, music, etc. could plausibly be AI generated, and it was virtually impossible to tell those from human generated content? Would we kind of revert to an oral sub-culture, where live talks, performances, etc become much more valued? Would remote work take a hit? This future bears thinking about and maybe preparing for."
     },
     {
-      "rank": 10,
+      "rank": 13,
+      "hn_id": 50965875,
+      "title": "La Gioconda – AI Assisted Landscape Studies",
+      "title_ja": "La Gioconda – AI Assisted Landscape Studies",
+      "hn_url": "https://news.ycombinator.com/item?id=50965875",
+      "source_url": "https://www.emre.computer/gioconda",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-19T15:23:25Z",
+      "summary_ja": "Title: La Gioconda – AI Assisted Landscape Studies\nArticle title: La Gioconda · Landscape Studies\nDescription: Where is the Mona Lisa’s landscape? Five studies, a 43-page findings report and a paper testing how often mountain outlines fit the painting, and whether one observer could have seen the proposed features together.\n\nArticle text:\nLa Gioconda Landscape Studies\nAtlas\nSummary\nStudies\nPlaces\nMethods\nPaper\nFilm\nSources\n19 Dec 2026 · 5 studies · 43 pp · paper v3.2\n− 100% + Close ✕\nAtlas Executive summary Studies Lecco Bobbio Laterina Controls Methods Paper The four-pixel test Film Sources The verdict\nEmre Çolakoğlu · La Gioconda / Landscape Studies , 16 December 2026; paper, summary and methods revised 19 December 2026 (manuscript v3.2). doi:10.5281/zenodo.25418018 Analyses use modern relief and approximate marks. A successful overlay shows compatibility with selected features; a fail…"
+    },
+    {
+      "rank": 14,
+      "hn_id": 50963535,
+      "title": "Ask HN: Position of AI use disclosure text",
+      "title_ja": "Ask HN: Position of AI use disclosure text",
+      "hn_url": "https://news.ycombinator.com/item?id=50963535",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-19T10:05:20Z",
+      "summary_ja": "Title: Ask HN: Position of AI use disclosure text\nHN text: Hello! (This post was made without AI.) Isn't common sense to disclose the use of AI at the start of a post, not at the end?!"
+    },
+    {
+      "rank": 15,
       "hn_id": 50963479,
       "title": "Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it",
       "title_ja": "Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it",
@@ -138,7 +206,7 @@
       "summary_ja": "Title: Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it\nArticle title: Ctrl+Why: why is this code here?\nDescription: Ctrl+Z undoes. Ctrl+Y redoes. Ctrl+Why tells you why. The decision behind every line of code, in your team\n\nArticle text:\nCtrl + Why\nInstall for VS Code\nCtrl+Z undoes. Ctrl+Y redoes. Ctrl+Why tells you why.\nPut the cursor on any line and see the decision behind it: the reason in your team's exact words from commits, pull requests and reviews, what was rejected, and who decided. Before you or your coding agent undo it.\nLocal and free. No account, no API key, no telemetry.\nThe decision behind any line, in the words of whoever made it.\nThe decision shows at the end of the line you are on. Hover for the reasons, what was rejected and what it asks of later changes. Formatting and move commits are skipped, so you see the change that mattered.\nUndo…"
     },
     {
-      "rank": 11,
+      "rank": 16,
       "hn_id": 50963481,
       "title": "Show HN: Synapse-1 - 28B LLM in 96MB flat O(1) working memory",
       "title_ja": "Show HN: Synapse-1 - 28B LLM in 96MB flat O(1) working memory",
@@ -152,7 +220,33 @@
       "summary_ja": "Title: Show HN: Synapse-1 - 28B LLM in 96MB flat O(1) working memory\nArticle title: SYEDSHAAZ/Synapse-1-28B · Hugging Face\nDescription: Text Generation model. Download, explore files and run it on Hugging Face.\n\nArticle text:\nSYEDSHAAZ/Synapse-1-28B · Hugging Face\nHugging Face Search models, datasets, users... Ctrl K Models\nSYEDSHAAZ / Synapse-1-28B Like 1\nText Generation Safetensors synapse-1 zero-kv constant-memory edge-ai long-context silent-reasoning License: apache-2.0 Model card Files Files and versions Xet Community More actions Copy to bucket 96.01 MB\u003c/code\u003e Constant \u003ccode\u003eO(1)\u003c/code\u003e Working Memory, \u003ccode\u003e0\u003c/code\u003e Growing KV-Cache)\",\"children\":[{\"id\":\"core-breakthroughs\",\"label\":\"Core Breakthroughs\",\"children\":[],\"isValid\":true,\"title\":\"Core Breakthroughs\"},{\"id\":\"1-head-to-head-edge-memory-scaling-vs-standard-qwen38-27b\",\"label\":\"1. Head-to-Head Edge Memory Scaling vs. Standard…"
     },
     {
-      "rank": 12,
+      "rank": 17,
+      "hn_id": 50966063,
+      "title": "AI threat to privacy attracts scrutiny in Senate",
+      "title_ja": "AI threat to privacy attracts scrutiny in Senate",
+      "hn_url": "https://news.ycombinator.com/item?id=50966063",
+      "source_url": "https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-19T15:37:20Z",
+      "summary_ja": "Title: AI threat to privacy attracts scrutiny in Senate"
+    },
+    {
+      "rank": 18,
+      "hn_id": 50965949,
+      "title": "The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)",
+      "title_ja": "The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)",
+      "hn_url": "https://news.ycombinator.com/item?id=50965949",
+      "source_url": "https://www.youtube.com/watch?v=4dxwk9834IU",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-19T15:28:39Z",
+      "summary_ja": "Title: The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC"
+    },
+    {
+      "rank": 19,
       "hn_id": 50963578,
       "title": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
       "title_ja": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
@@ -163,6 +257,19 @@
       "comments": 0,
       "posted_at": "2026-12-19T10:13:56Z",
       "summary_ja": "Title: The flow, not the headline: point-in-time LLM sentiment and crypto returns"
+    },
+    {
+      "rank": 20,
+      "hn_id": 50965788,
+      "title": "A college student used AI to reassemble shredded Epstei [video]",
+      "title_ja": "A college student used AI to reassemble shredded Epstei [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=50965788",
+      "source_url": "https://www.youtube.com/watch?v=-10cRlg4pSk",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-19T15:16:13Z",
+      "summary_ja": "Title: A college student used AI to reassemble shredded Epstei [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T14:07:43Z",
+  "generated_at": "2026-12-20T19:06:40Z",
   "articles": [
     {
       "rank": 1,
@@ -45,6 +45,20 @@
     },
     {
       "rank": 4,
+      "hn_id": 50980189,
+      "title": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
+      "title_ja": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
+      "hn_url": "https://news.ycombinator.com/item?id=50980189",
+      "source_url": "https://decipher.sc/2026/12/20/a-very-serious-fact-check-of-timothee-chalamets-ai-speech/",
+      "image_url": "https://decipher.sc/og/story/a-very-serious-fact-check-of-timothee-chalamets-ai-speech.jpg",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-20T18:47:34Z",
+      "summary_ja": "Title: A Serious Fact Check of Timothee Chalamet's AI Speech on SNL\nArticle title: A Very Serious Fact Check of Timothee Chalamet's AI Speech\nDescription: As the end credits rolled on the Dec. 19 episode of Saturday Night Live, which he hosted, Chalamet took the opportunity to give the worldwide audience his…\n\nArticle text:\nA Very Serious Fact Check of Timothee Chalamet's AI Speech Skip to content THE WIRE 12:23 A Very Serious Fact Check of Timothee Chalamet's AI Speech DEC 18 The Internet Was Already Broken DEC 16 Cisco Discloses Actively Exploited Critical VPN Flaw DEC 15 HashiCorp Restores Terraform Access DEC 15 Who Pays for Unsafe Software? | Bob Lord \u0026 Lauren Zabierek DEC 11 HashiCorp Breach Leaves Many in Limbo 12:23 A Very Serious Fact Check of Timothee Chalamet's AI Speech DEC 18 The Internet Was Already Broken DEC 16 Cisco Discloses Actively Exploited Critical VPN Flaw DEC 15 H…"
+    },
+    {
+      "rank": 5,
       "hn_id": 50976545,
       "title": "The Case Against Banning AI Chips to China",
       "title_ja": "The Case Against Banning AI Chips to China",
@@ -57,7 +71,7 @@
       "summary_ja": "Title: The Case Against Banning AI Chips to China"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "hn_id": 50972380,
       "title": "AI observability vs. evals: Why you need both (with real examples)",
       "title_ja": "AI observability vs. evals: Why you need both (with real examples)",
@@ -71,7 +85,7 @@
       "summary_ja": "Title: AI observability vs. evals: Why you need both (with real examples)\nArticle title: AI observability vs evals: What's the difference?\nDescription: AI observability shows what your AI did. Evals show whether it did it well. Here's how to use both, with real examples from PostHog's own AI agents.\n\nArticle text:\nAI observability vs evals: What's the difference? Products Pricing Docs Community Company More Get started – free Home\nBlog Copy page AI observability vs evals: Why you need both (with real examples)\nYour AI support chatbot has great uptime, fast responses, and zero errors. It also just told someone their package is in Ohio when it's actually on their doorstep. Yikes.\nThat's the awkward thing about AI features. Knowing your AI-powered feature or agent is working doesn't mean that it’s working well. Your dashboards can look healthy while its responses are confidently wrong. And…"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "hn_id": 50977005,
       "title": "Is Anthropic OK?",
       "title_ja": "Is Anthropic OK?",
@@ -84,62 +98,33 @@
       "summary_ja": "Title: Is Anthropic OK?\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 7,
-      "hn_id": 50976579,
-      "title": "Show HN: HN Wrapped 2026 – an LLM reviews your year on HN",
-      "title_ja": "Show HN: HN Wrapped 2026 – an LLM reviews your year on HN",
-      "hn_url": "https://news.ycombinator.com/item?id=50976579",
-      "source_url": "https://hn-wrapped.kadoa.com",
-      "image_url": "https://hn-wrapped.kadoa.com/opengraph-image?89192041d5dbdd78",
+      "rank": 8,
+      "hn_id": 50976529,
+      "title": "Progress reports in de-slopification efforts for AI-generated proofs",
+      "title_ja": "Progress reports in de-slopification efforts for AI-generated proofs",
+      "hn_url": "https://news.ycombinator.com/item?id=50976529",
+      "source_url": "https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs",
       "score": 2,
       "final_score": 2,
       "comments": 0,
-      "posted_at": "2026-12-20T13:15:27Z",
-      "summary_ja": "Title: Show HN: HN Wrapped 2026 – an LLM reviews your year on HN\nArticle title: HN Wrapped\nDescription: Your Hacker News year in review - by Kadoa\nHN text: I launched this for fun last year[0] and gave it a major update this year. On my HumorBench©, Opus 5.5 is ahead of Gemini Hydrogen and Astra 6.3 when it comes to writing funny jokes.\nNano Banana 3 takes the lead in drawing xkcd-style comics. Enter your username and get: - Roasts and stats based on your HN activity 2026 - An xkcd-style comic of your HN persona - Your personalized HN front page from 2036 Give it a try and share yours :) Happy holidays! [0] https://news.ycombinator.com/item?id=46336104\n\nArticle text:\nHN Wrapped"
-    },
-    {
-      "rank": 8,
-      "hn_id": 50972393,
-      "title": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
-      "title_ja": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
-      "hn_url": "https://news.ycombinator.com/item?id=50972393",
-      "source_url": "https://github.com/anthropics/claude-ai-mcp/issues/451",
-      "image_url": "https://opengraph.githubassets.com/35fc5484e82eba2fbf8c04b46a06776429de34f63fe592d49e51740e56817ece/anthropics/claude-ai-mcp/issues/451",
-      "score": 1,
-      "final_score": 2,
-      "comments": 1,
-      "posted_at": "2026-12-20T01:27:57Z",
-      "summary_ja": "Title: 187 days after a bug report, Claude still leaves MCP tokens valid on disconnect\nArticle title: Access token not revoked on disconnect · Issue #451 · anthropics/claude-ai-mcp · GitHub\nDescription: MCP server URL https://private.mcp.yet.in.dev/ Where does the issue occur? Other Transport used streamable-http Client registration type OpenID Connect Discovery (OIDC) SSE only: Does your server return the expected status code for POST ...\n\nArticle text:\nAccess token not revoked on disconnect · Issue #451 · anthropics/claude-ai-mcp · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability…"
+      "posted_at": "2026-12-20T13:10:50Z",
+      "summary_ja": "Title: Progress reports in de-slopification efforts for AI-generated proofs"
     },
     {
       "rank": 9,
-      "hn_id": 50972253,
-      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
-      "title_ja": "His exam results sparked suspicions of AI cheating then he was found dead",
-      "hn_url": "https://news.ycombinator.com/item?id=50972253",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "hn_id": 50976785,
+      "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+      "title_ja": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+      "hn_url": "https://news.ycombinator.com/item?id=50976785",
+      "source_url": "https://prune-agents.vercel.app/case-studies",
       "score": 2,
       "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-20T01:07:34Z",
-      "summary_ja": "Title: His exam results sparked suspicions of AI cheating then he was found dead\nArticle title: South Korea: Study guru Lee Jin-woo's stunning exam results sparked suspicions of AI cheating - then he was found dead - BBC News\nDescription: Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.\n\nArticle text:\nMore menu More menu Search BBC Home\nHis stunning exam results sparked suspicions of AI cheating - then he was found dead\nImage source, Lee Jin-woo/Instagram Image caption, Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips\nLee Jin-woo sold himself as a man who'd unlocked the code to genius.\nIn 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University.\nTwo years later he did it again, answering correctly on all but…"
+      "comments": 1,
+      "posted_at": "2026-12-20T13:36:13Z",
+      "summary_ja": "Title: Show HN: Prune – ablation testing for multi-agent LLM systems\nArticle title: Prune case studies: every verdict on three public agent templates\nDescription: Prune audited LangGraph\n\nArticle text:\nSkip to content\nPrune\nHow it works\nResults\nCase studies\nDocs\nGet started\nCase studies · Prune 0.1.1 · December 2026\nWe audited three public agent templates. Here is every verdict.\nPrune removes one agent at a time from a multi-agent team, reruns the same tasks, and\nkeeps a cut only when paired statistics show quality holds. We ran it on gpt-4o-mini against\nLangGraph's supervisor quickstart, two of CrewAI's own example crews, and Prune's four example\nteams. All seven audits together cost $0.35.\nEvery number comes from public GitHub Actions runs, linked under the table. Intervals are 90%.\nRuns: public templates ,\nexample teams , and the reruns with stricter\nscoring for the game builder and t…"
     },
     {
       "rank": 10,
-      "hn_id": 50974082,
-      "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
-      "title_ja": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
-      "hn_url": "https://news.ycombinator.com/item?id=50974082",
-      "source_url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
-      "score": 2,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-20T06:41:54Z",
-      "summary_ja": "Title: The day mathematics changed: the AI crisis – Alain Goriely [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC"
-    },
-    {
-      "rank": 11,
       "hn_id": 50972232,
       "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
       "title_ja": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
@@ -153,20 +138,61 @@
       "summary_ja": "Title: Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft\nArticle title: Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership — residents protest proposed sites as developer says projects are ‘solely for that local community’ | Tom's Hardware\nDescription: Company CEO says that these relatively tiny developments have big differences compared to massive data center projects.\n\nArticle text:\nSkip to main content\nBecome a member for free\nJoin for quick access. Enter your email below and we'll send confirmation plus sign you up to our newsletter.\nBy submitting your information you agree to the\nTerms \u0026 Conditions\nand\nPrivacy Policy\nand are aged 16 or over.\nChoose how you want to join Tom’s Hardware\nMEMBER\nGet started with free access to reviews, badges and discussions.\nUnlock exclusive tools and insights for enthusiasts who…"
     },
     {
-      "rank": 12,
-      "hn_id": 50976527,
-      "title": "Let Us Decide If AI Bots Can Read Our ArXiv Papers",
-      "title_ja": "Let Us Decide If AI Bots Can Read Our ArXiv Papers",
-      "hn_url": "https://news.ycombinator.com/item?id=50976527",
-      "source_url": "https://math.mit.edu/~elmos/petition.html",
+      "rank": 11,
+      "hn_id": 50974082,
+      "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
+      "title_ja": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=50974082",
+      "source_url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
       "score": 2,
       "final_score": 2,
-      "comments": 5,
-      "posted_at": "2026-12-20T13:10:41Z",
-      "summary_ja": "Title: Let Us Decide If AI Bots Can Read Our ArXiv Papers\nArticle title: Give Authors Control — A Petition to arXiv\n\nArticle text:\nA petition to arXiv Leadership and Scientific Advisory Board — open for signatures\nGive Authors Control: Let Us Decide If AI Bots Can Read Our arXiv Papers\nWe call on arXiv to implement a simple permission toggle allowing authors to decide what automated scrapers can access.\nFor decades, arXiv has been the cornerstone of open scientific communication. But today, open access for humans has become a free pass for commercial AI models to harvest our research for training data without consent or attribution.\nCurrently, authors posting to arXiv have no control over whether bots scrape their full-text PDFs and LaTeX source files.\nWe are calling on arXiv to implement a simple permission toggle during submission, allowing authors to decide what automated scrapers can…"
+      "comments": 0,
+      "posted_at": "2026-12-20T06:41:54Z",
+      "summary_ja": "Title: The day mathematics changed: the AI crisis – Alain Goriely [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC"
+    },
+    {
+      "rank": 12,
+      "hn_id": 50980050,
+      "title": "Hala AI",
+      "title_ja": "Hala AI",
+      "hn_url": "https://news.ycombinator.com/item?id=50980050",
+      "source_url": "https://tryhala.ai/",
+      "image_url": "https://tryhala.ai/og-image.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-20T18:35:50Z",
+      "summary_ja": "Title: Hala AI\nArticle title: Hala AI - AI Assistant \u0026 Voice Agent for Business\nDescription: Hala AI answers your calls, WhatsApp, Instagram and website chats 24/7 in Arabic dialects, English and French. Built in Lebanon for Middle East businesses.\n\nArticle text:\nHala AI - AI Assistant \u0026 Voice Agent for Business Skip to content Hala AI Product Solutions Messaging Voice Integrations Industries Service industries\nHealthcare \u0026 Clinics Hospitality Beauty \u0026 Personal Care Other industries\nTravel Agencies Ecommerce \u0026 Retail Real Estate All industries Pricing Compare Compare Hala Compare with a platform\nAI agent vs. chatbot Voice AI vs. chatbots Hala vs. a call center Hala vs. hiring a receptionist Company About Hala Markets We Serve Press \u0026 Media Partner Program Contact \u0026 Support عربي Book a 15-Minute Demo Product Solutions Messaging Voice Integrations Industries Service industries\nHealthcare \u0026…"
     },
     {
       "rank": 13,
+      "hn_id": 50972253,
+      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
+      "title_ja": "His exam results sparked suspicions of AI cheating then he was found dead",
+      "hn_url": "https://news.ycombinator.com/item?id=50972253",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-20T01:07:34Z",
+      "summary_ja": "Title: His exam results sparked suspicions of AI cheating then he was found dead\nArticle title: South Korea: Study guru Lee Jin-woo's stunning exam results sparked suspicions of AI cheating - then he was found dead - BBC News\nDescription: Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.\n\nArticle text:\nMore menu More menu Search BBC Home\nHis stunning exam results sparked suspicions of AI cheating - then he was found dead\nImage source, Lee Jin-woo/Instagram Image caption, Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips\nLee Jin-woo sold himself as a man who'd unlocked the code to genius.\nIn 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University.\nTwo years later he did it again, answering correctly on all but…"
+    },
+    {
+      "rank": 14,
+      "hn_id": 50980105,
+      "title": "The Future Anthropic Wants",
+      "title_ja": "The Future Anthropic Wants",
+      "hn_url": "https://news.ycombinator.com/item?id=50980105",
+      "source_url": "https://twitter.com/marksoares/status/2134413233960157263",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-20T18:40:18Z",
+      "summary_ja": "Title: The Future Anthropic Wants\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 15,
       "hn_id": 50976553,
       "title": "AI Search Engine Optimization",
       "title_ja": "AI Search Engine Optimization",
@@ -180,47 +206,48 @@
       "summary_ja": "Title: AI Search Engine Optimization\nArticle title: AI Search Engine Optimization: A Practical Guide | Shoden Global\nDescription: A step-by-step guide to AI search engine optimization: how AI search picks sources, which techniques to prioritise, and how to measure results.\n\nArticle text:\nAI Search Engine Optimization: A Practical Guide | Shoden Global\nAI Visibility, LLM SEO \u0026 Digital PR\nServices\nDigital PR \u0026 Citation Engineering\nGenerative Engine Optimization (GEO)\nOnline Reputation Management Services\nEnterprise SEO for B2B, B2C and Public Companies\nLLM SEO \u0026 SEO Services\nSEO for Agriculture \u0026 Agricultural PR\nSaaS SEO \u0026 AI Visibility Services\nFintech SEO, PR \u0026 AI Visibility Services\nExpert Content Creation Services \u0026 Strategy\nListicle Service\nComparison Content for AI Answers\nGuest Posting and Outreach Services\nResults\nEnterprise SEO Case Study\nCybersecurity Lead Generation Case Study\nB…"
     },
     {
-      "rank": 14,
-      "hn_id": 50976785,
-      "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
-      "title_ja": "Show HN: Prune – ablation testing for multi-agent LLM systems",
-      "hn_url": "https://news.ycombinator.com/item?id=50976785",
-      "source_url": "https://prune-agents.vercel.app/case-studies",
-      "score": 2,
-      "final_score": 2,
-      "comments": 1,
-      "posted_at": "2026-12-20T13:36:13Z",
-      "summary_ja": "Title: Show HN: Prune – ablation testing for multi-agent LLM systems\nArticle title: Prune case studies: every verdict on three public agent templates\nDescription: Prune audited LangGraph\n\nArticle text:\nSkip to content\nPrune\nHow it works\nResults\nCase studies\nDocs\nGet started\nCase studies · Prune 0.1.1 · December 2026\nWe audited three public agent templates. Here is every verdict.\nPrune removes one agent at a time from a multi-agent team, reruns the same tasks, and\nkeeps a cut only when paired statistics show quality holds. We ran it on gpt-4o-mini against\nLangGraph's supervisor quickstart, two of CrewAI's own example crews, and Prune's four example\nteams. All seven audits together cost $0.35.\nEvery number comes from public GitHub Actions runs, linked under the table. Intervals are 90%.\nRuns: public templates ,\nexample teams , and the reruns with stricter\nscoring for the game builder and t…"
-    },
-    {
-      "rank": 15,
-      "hn_id": 50976529,
-      "title": "Progress reports in de-slopification efforts for AI-generated proofs",
-      "title_ja": "Progress reports in de-slopification efforts for AI-generated proofs",
-      "hn_url": "https://news.ycombinator.com/item?id=50976529",
-      "source_url": "https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs",
-      "score": 2,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-20T13:10:50Z",
-      "summary_ja": "Title: Progress reports in de-slopification efforts for AI-generated proofs"
-    },
-    {
       "rank": 16,
-      "hn_id": 50976531,
-      "title": "Charts of the Break: Fresh Data on Paid Consumer AI",
-      "title_ja": "Charts of the Break: Fresh Data on Paid Consumer AI",
-      "hn_url": "https://news.ycombinator.com/item?id=50976531",
-      "source_url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!nFVl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8ec9b27-b5bf-4a08-9e5e-867d66ad0c25_2844x1600.png",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-20T13:11:22Z",
-      "summary_ja": "Title: Charts of the Break: Fresh Data on Paid Consumer AI\nArticle title: Charts of the Break: Peering Into The Data Behind Paid Consumer AI\nDescription: Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins\n\nArticle text:\nCharts of the Break: Peering Into The Data Behind Paid Consumer AI\nSubscribe Sign in Charts of the Break: Fresh Data On Paid Consumer AI\nForecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He Who Dies With The Most Toys, Wins\nMoses Sternstein Dec 18, 2026 203 12 4 Share Please enjoy our last Charts of the Week of 2026. Happy holidays and see everyone in the 2027!\nFresh New Data On Paid Consumer AI Adoption\nCharts has variously riffed on the possibility of agents as the killer AI consumer app, whether shopping agents , furry friend agents , mobile game agents , or some other kind of a…"
+      "hn_id": 50976527,
+      "title": "Let Us Decide If AI Bots Can Read Our ArXiv Papers",
+      "title_ja": "Let Us Decide If AI Bots Can Read Our ArXiv Papers",
+      "hn_url": "https://news.ycombinator.com/item?id=50976527",
+      "source_url": "https://math.mit.edu/~elmos/petition.html",
+      "score": 2,
+      "final_score": 2,
+      "comments": 5,
+      "posted_at": "2026-12-20T13:10:41Z",
+      "summary_ja": "Title: Let Us Decide If AI Bots Can Read Our ArXiv Papers\nArticle title: Give Authors Control — A Petition to arXiv\n\nArticle text:\nA petition to arXiv Leadership and Scientific Advisory Board — open for signatures\nGive Authors Control: Let Us Decide If AI Bots Can Read Our arXiv Papers\nWe call on arXiv to implement a simple permission toggle allowing authors to decide what automated scrapers can access.\nFor decades, arXiv has been the cornerstone of open scientific communication. But today, open access for humans has become a free pass for commercial AI models to harvest our research for training data without consent or attribution.\nCurrently, authors posting to arXiv have no control over whether bots scrape their full-text PDFs and LaTeX source files.\nWe are calling on arXiv to implement a simple permission toggle during submission, allowing authors to decide what automated scrapers can…"
     },
     {
       "rank": 17,
+      "hn_id": 50976579,
+      "title": "Show HN: HN Wrapped 2026 – an LLM reviews your year on HN",
+      "title_ja": "Show HN: HN Wrapped 2026 – an LLM reviews your year on HN",
+      "hn_url": "https://news.ycombinator.com/item?id=50976579",
+      "source_url": "https://hn-wrapped.kadoa.com",
+      "image_url": "https://hn-wrapped.kadoa.com/opengraph-image?89192041d5dbdd78",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-20T13:15:27Z",
+      "summary_ja": "Title: Show HN: HN Wrapped 2026 – an LLM reviews your year on HN\nArticle title: HN Wrapped\nDescription: Your Hacker News year in review - by Kadoa\nHN text: I launched this for fun last year[0] and gave it a major update this year. On my HumorBench©, Opus 5.5 is ahead of Gemini Hydrogen and Astra 6.3 when it comes to writing funny jokes.\nNano Banana 3 takes the lead in drawing xkcd-style comics. Enter your username and get: - Roasts and stats based on your HN activity 2026 - An xkcd-style comic of your HN persona - Your personalized HN front page from 2036 Give it a try and share yours :) Happy holidays! [0] https://news.ycombinator.com/item?id=46336104\n\nArticle text:\nHN Wrapped"
+    },
+    {
+      "rank": 18,
+      "hn_id": 50972393,
+      "title": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
+      "title_ja": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
+      "hn_url": "https://news.ycombinator.com/item?id=50972393",
+      "source_url": "https://github.com/anthropics/claude-ai-mcp/issues/451",
+      "image_url": "https://opengraph.githubassets.com/35fc5484e82eba2fbf8c04b46a06776429de34f63fe592d49e51740e56817ece/anthropics/claude-ai-mcp/issues/451",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-20T01:27:57Z",
+      "summary_ja": "Title: 187 days after a bug report, Claude still leaves MCP tokens valid on disconnect\nArticle title: Access token not revoked on disconnect · Issue #451 · anthropics/claude-ai-mcp · GitHub\nDescription: MCP server URL https://private.mcp.yet.in.dev/ Where does the issue occur? Other Transport used streamable-http Client registration type OpenID Connect Discovery (OIDC) SSE only: Does your server return the expected status code for POST ...\n\nArticle text:\nAccess token not revoked on disconnect · Issue #451 · anthropics/claude-ai-mcp · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability…"
+    },
+    {
+      "rank": 19,
       "hn_id": 50972396,
       "title": "Alibaba's HappyWan model drives AI revenue past growth target",
       "title_ja": "Alibaba's HappyWan model drives AI revenue past growth target",
@@ -233,20 +260,7 @@
       "summary_ja": "Title: Alibaba's HappyWan model drives AI revenue past growth target"
     },
     {
-      "rank": 18,
-      "hn_id": 50974161,
-      "title": "SiteShield: Free 19-point website security and AI visibility scanner",
-      "title_ja": "SiteShield: Free 19-point website security and AI visibility scanner",
-      "hn_url": "https://news.ycombinator.com/item?id=50974161",
-      "source_url": "https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-20T06:59:10Z",
-      "summary_ja": "Title: SiteShield: Free 19-point website security and AI visibility scanner\nArticle title: SiteShield Check — security + AI visibility for vibe-coded apps\nDescription: Free passive security + AI-search (GEO/AEO) checker for AI-built websites. Test HSTS, CSP, CORS, secrets, llms.txt, JSON-LD. No signup. Unlock a full AI-ready fix report with USDT - no KYC.\n\nArticle text:\nIs your vibe-coded app leaking data — or invisible to AI?\nOne click runs 20+ passive checks across security (HSTS, CSP, CORS, exposed secrets) and AI-search readiness (llms.txt, JSON-LD, AI crawler access). No signup. Scan domains you own.\nSee exactly what was exposed, where it appeared, and why it matters.\nCopy the fix prompt into Lovable, Cursor, Claude Code or your editor. You approve every change.\nRe-scan and watch each finding clear. No finding is proof of security — it's a next step.\nShare your score — embed the bad…"
-    },
-    {
-      "rank": 19,
+      "rank": 20,
       "hn_id": 50976706,
       "title": "Lost in Ghost Trails: Seasonal Architecture After AI Software Factories",
       "title_ja": "Lost in Ghost Trails: Seasonal Architecture After AI Software Factories",
@@ -260,7 +274,7 @@
       "summary_ja": "Title: Lost in Ghost Trails: Seasonal Architecture After AI Software Factories\nArticle title: Seasonal Architecture: Beyond AI Software Factories | Grupa VII\nDescription: Why AI software factories leave abandoned code behind, and a 4-state lifecycle model (Trails, Outposts, Bases, Seed Packs) matching rigor to maturity.\n\nArticle text:\nSeasonal Architecture: Beyond AI Software Factories | Grupa VII\nGRUPA VII\nWork\nBack to the Trail\nDecember 17, 2026 11 min read Beyond AI Software Factories · Part 2 of 2 Lost in Ghost Trails: Seasonal Architecture After AI Software Factories\nWhen code generation gets cheap, flat AI software factories produce code faster than teams can verify, own, or retire it. Here is a four-state lifecycle model (Trails, Outposts, Bases, and Seed Packs) matching governance rigor, data isolation, and retirement to maturity.\n(Note: this is an architectural working note rath…"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "hn_id": 50974365,
       "title": "Claude, go public, make no mistakes",
       "title_ja": "Claude, go public, make no mistakes",
@@ -272,6 +286,59 @@
       "comments": 0,
       "posted_at": "2026-12-20T07:33:57Z",
       "summary_ja": "Title: Claude, go public, make no mistakes\nArticle title: Claude, go public, make no mistakes!\nDescription: Plus: How state politics drove alcohol results this quarter\n\nArticle text:\nClaude, go public, make no mistakes!\nThe Daily Brief by Zerodha\nSubscribe Sign in Claude, go public, make no mistakes!\nPlus: How state politics drove alcohol results this quarter\nZerodha Nov 03, 2026 63 3 7 Share Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about.\nYou can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube. You can also watch The Daily Brief in Hindi .\nIn today’s edition of The Daily B…"
+    },
+    {
+      "rank": 22,
+      "hn_id": 50974161,
+      "title": "SiteShield: Free 19-point website security and AI visibility scanner",
+      "title_ja": "SiteShield: Free 19-point website security and AI visibility scanner",
+      "hn_url": "https://news.ycombinator.com/item?id=50974161",
+      "source_url": "https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-20T06:59:10Z",
+      "summary_ja": "Title: SiteShield: Free 19-point website security and AI visibility scanner\nArticle title: SiteShield Check — security + AI visibility for vibe-coded apps\nDescription: Free passive security + AI-search (GEO/AEO) checker for AI-built websites. Test HSTS, CSP, CORS, secrets, llms.txt, JSON-LD. No signup. Unlock a full AI-ready fix report with USDT - no KYC.\n\nArticle text:\nIs your vibe-coded app leaking data — or invisible to AI?\nOne click runs 20+ passive checks across security (HSTS, CSP, CORS, exposed secrets) and AI-search readiness (llms.txt, JSON-LD, AI crawler access). No signup. Scan domains you own.\nSee exactly what was exposed, where it appeared, and why it matters.\nCopy the fix prompt into Lovable, Cursor, Claude Code or your editor. You approve every change.\nRe-scan and watch each finding clear. No finding is proof of security — it's a next step.\nShare your score — embed the bad…"
+    },
+    {
+      "rank": 23,
+      "hn_id": 50980343,
+      "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
+      "title_ja": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
+      "hn_url": "https://news.ycombinator.com/item?id=50980343",
+      "source_url": "https://simonwillison.net/2026/Mar/18/llm-in-a-flash/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-20T19:02:05Z",
+      "summary_ja": "Title: Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally\nDescription: Here's a fascinating piece of research by Dan Woods, who managed to get a custom version of Qwen3.5-397B-A17B running at 5.5+ tokens/second on a 48GB MacBook Pro M3 Max despite …\n\nArticle text:\nAutoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally\nSimon Willison’s Weblog\nAutoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally . Here's a fascinating piece of research by Dan Woods, who managed to get a custom version of Qwen3.5-397B-A17B running at 5.5+ tokens/second on a 48GB MacBook Pro M3 Max despite that model taking up 209GB (120GB quantized) on disk.\nQwen3.5-397B-A17B is a Mixture-of-Experts (MoE) model, which means that each token only needs to run against a subset of the overall model weights. These expert weights can be streamed into memory from SSD, saving them from all nee…"
+    },
+    {
+      "rank": 24,
+      "hn_id": 50976531,
+      "title": "Charts of the Break: Fresh Data on Paid Consumer AI",
+      "title_ja": "Charts of the Break: Fresh Data on Paid Consumer AI",
+      "hn_url": "https://news.ycombinator.com/item?id=50976531",
+      "source_url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!nFVl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8ec9b27-b5bf-4a08-9e5e-867d66ad0c25_2844x1600.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-20T13:11:22Z",
+      "summary_ja": "Title: Charts of the Break: Fresh Data on Paid Consumer AI\nArticle title: Charts of the Break: Peering Into The Data Behind Paid Consumer AI\nDescription: Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins\n\nArticle text:\nCharts of the Break: Peering Into The Data Behind Paid Consumer AI\nSubscribe Sign in Charts of the Break: Fresh Data On Paid Consumer AI\nForecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He Who Dies With The Most Toys, Wins\nMoses Sternstein Dec 18, 2026 203 12 4 Share Please enjoy our last Charts of the Week of 2026. Happy holidays and see everyone in the 2027!\nFresh New Data On Paid Consumer AI Adoption\nCharts has variously riffed on the possibility of agents as the killer AI consumer app, whether shopping agents , furry friend agents , mobile game agents , or some other kind of a…"
+    },
+    {
+      "rank": 25,
+      "hn_id": 50980344,
+      "title": "Global environmental burdens of AI token activity",
+      "title_ja": "Global environmental burdens of AI token activity",
+      "hn_url": "https://news.ycombinator.com/item?id=50980344",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652626027095",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-20T19:02:11Z",
+      "summary_ja": "Title: Global environmental burdens of AI token activity"
     }
   ]
 }

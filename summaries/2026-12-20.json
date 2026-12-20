@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:43:21Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50972351,
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "title_ja": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "hn_url": "https://news.ycombinator.com/item?id=50972351",
+      "source_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "image_url": "https://opengraph.githubassets.com/a2d41f9d3954599e1777060a2bdc5fb6620c08963a8fe4ad1b6dc70d73705df4/openai/math",
+      "score": 18,
+      "final_score": 37,
+      "comments": 2,
+      "posted_at": "2026-12-20T01:22:26Z",
+      "summary_ja": "Title: OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ\nArticle title: math/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math · GitHub\nDescription: Contribute to openai/math development by creating an account on GitHub.\n\nArticle text:\nmath/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerab…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50972380,
+      "title": "AI observability vs. evals: Why you need both (with real examples)",
+      "title_ja": "AI observability vs. evals: Why you need both (with real examples)",
+      "hn_url": "https://news.ycombinator.com/item?id=50972380",
+      "source_url": "https://posthog.com/blog/ai-observability-vs-ai-evals",
+      "image_url": "https://d36j3rcgc2qfsv.cloudfront.net/blogai-observability-vs-ai-evals.jpeg",
+      "score": 2,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-20T01:26:10Z",
+      "summary_ja": "Title: AI observability vs. evals: Why you need both (with real examples)\nArticle title: AI observability vs evals: What's the difference?\nDescription: AI observability shows what your AI did. Evals show whether it did it well. Here's how to use both, with real examples from PostHog's own AI agents.\n\nArticle text:\nAI observability vs evals: What's the difference? Products Pricing Docs Community Company More Get started – free Home\nBlog Copy page AI observability vs evals: Why you need both (with real examples)\nYour AI support chatbot has great uptime, fast responses, and zero errors. It also just told someone their package is in Ohio when it's actually on their doorstep. Yikes.\nThat's the awkward thing about AI features. Knowing your AI-powered feature or agent is working doesn't mean that it’s working well. Your dashboards can look healthy while its responses are confidently wrong. And…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50972393,
+      "title": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
+      "title_ja": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
+      "hn_url": "https://news.ycombinator.com/item?id=50972393",
+      "source_url": "https://github.com/anthropics/claude-ai-mcp/issues/451",
+      "image_url": "https://opengraph.githubassets.com/35fc5484e82eba2fbf8c04b46a06776429de34f63fe592d49e51740e56817ece/anthropics/claude-ai-mcp/issues/451",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-20T01:27:57Z",
+      "summary_ja": "Title: 187 days after a bug report, Claude still leaves MCP tokens valid on disconnect\nArticle title: Access token not revoked on disconnect · Issue #451 · anthropics/claude-ai-mcp · GitHub\nDescription: MCP server URL https://private.mcp.yet.in.dev/ Where does the issue occur? Other Transport used streamable-http Client registration type OpenID Connect Discovery (OIDC) SSE only: Does your server return the expected status code for POST ...\n\nArticle text:\nAccess token not revoked on disconnect · Issue #451 · anthropics/claude-ai-mcp · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50972232,
+      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "title_ja": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "hn_url": "https://news.ycombinator.com/item?id=50972232",
+      "source_url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/NCKtQyLs79qmMgEAzANqp3-1920-80.png",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-20T01:03:22Z",
+      "summary_ja": "Title: Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft\nArticle title: Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership — residents protest proposed sites as developer says projects are ‘solely for that local community’ | Tom's Hardware\nDescription: Company CEO says that these relatively tiny developments have big differences compared to massive data center projects.\n\nArticle text:\nSkip to main content\nBecome a member for free\nJoin for quick access. Enter your email below and we'll send confirmation plus sign you up to our newsletter.\nBy submitting your information you agree to the\nTerms \u0026 Conditions\nand\nPrivacy Policy\nand are aged 16 or over.\nChoose how you want to join Tom’s Hardware\nMEMBER\nGet started with free access to reviews, badges and discussions.\nUnlock exclusive tools and insights for enthusiasts who…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50972253,
+      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
+      "title_ja": "His exam results sparked suspicions of AI cheating then he was found dead",
+      "hn_url": "https://news.ycombinator.com/item?id=50972253",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-20T01:07:34Z",
+      "summary_ja": "Title: His exam results sparked suspicions of AI cheating then he was found dead\nArticle title: South Korea: Study guru Lee Jin-woo's stunning exam results sparked suspicions of AI cheating - then he was found dead - BBC News\nDescription: Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.\n\nArticle text:\nMore menu More menu Search BBC Home\nHis stunning exam results sparked suspicions of AI cheating - then he was found dead\nImage source, Lee Jin-woo/Instagram Image caption, Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips\nLee Jin-woo sold himself as a man who'd unlocked the code to genius.\nIn 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University.\nTwo years later he did it again, answering correctly on all but…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 50972396,
+      "title": "Alibaba's HappyWan model drives AI revenue past growth target",
+      "title_ja": "Alibaba's HappyWan model drives AI revenue past growth target",
+      "hn_url": "https://news.ycombinator.com/item?id=50972396",
+      "source_url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-20T01:28:24Z",
+      "summary_ja": "Title: Alibaba's HappyWan model drives AI revenue past growth target"
+    }
+  ]
+}

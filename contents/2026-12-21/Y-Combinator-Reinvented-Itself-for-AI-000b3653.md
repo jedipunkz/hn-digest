@@ -1,0 +1,127 @@
+---
+source: "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
+hn_url: "https://news.ycombinator.com/item?id=50997271"
+title: "Y Combinator Reinvented Itself for AI"
+article_title: "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator"
+image: "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/e7609ba5-adef-4f81-b7d7-b37209bea551/Jared-Friedman-YC.jpg?t=1797880969"
+author: "aarghh"
+captured_at: "2026-12-21T21:28:42Z"
+capture_tool: "hn-digest"
+hn_id: 50997271
+score: 3
+comments: 1
+posted_at: "2026-12-21T20:57:35Z"
+tags:
+  - hacker-news
+---
+
+# Y Combinator Reinvented Itself for AI
+
+- HN: [50997271](https://news.ycombinator.com/item?id=50997271)
+- Source: [lspace.beehiiv.com](https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator)
+- Score: 3
+- Comments: 1
+- Posted: 2026-12-21T20:57:35Z
+
+## Translation
+
+Title: Y Combinator Reinvented Itself for AI
+Article title: How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
+Description: How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans
+
+Article text:
+How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator Search Subscribe Sign In Home Podcast X Discord & Meetups Write for us! AI News: Weekday Roundups Archive About How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
+How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans
+Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software.
+YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies.
+A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth.
+Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats.
+LATENT SPACE: THE AI ENGINEER PODCAST
+How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed
+00:00 00:00 The 4-million-line chart the internet made fun of
+A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by AI. The better question is why a startup accelerator needs that much code at all.
+The answer is that YC has quietly been a software company for most of its history. Paul Graham wrote Hacker News in 2007 and built the first tool for reviewing applications in Lisp. Garry Tan later built Bookface, the private social network that most YC founders use every day. Then came Work at a Startup, Startup School and cofounder matching. Jared compares YC to Google. Funding companies like Airbnb, Coinbase and Stripe pays for everything else, so YC can give useful software away for free.
+The limit was always how much a small team could build. YC’s software team grew by about one person a year, to roughly a dozen people by late 2025. Then everyone spent Christmas break building with Claude Code. When they came back in January, the same team could build a whole lot more.
+Jump to the YC software discussion →
+The AI tools YC built for its founders
+Most of what YC has built since early 2025 is still private, which is part of why the chart confused people. The big project is to make Bookface the place YC founders go to run their companies, with tools for sales, marketing, customer research, fundraising, hiring and legal paperwork. For each tool, YC tracks what percentage of companies in the latest batch rely on it to get that job done. Over the next year, it plans to build public versions.
+One of the newest tools is a sales CRM just for YC founders. YC has funded companies that compete with Salesforce, so Jared is careful about who the CRM is for. Very early startups make bad customers for software vendors, so nobody serves them well. YC’s CRM is meant to get them started. As they grow, they’ll move on to bigger CRMs.
+A big chunk of those 4 million lines of code goes toward automating YC’s legal and financial back office. Every batch brings about 250 companies that need to incorporate, issue founder stock, open bank accounts and sign their investment documents. Partner Pete Koomen, who cofounded Optimizely, leads that work, and Jared thinks it’s now the most automated back office of any venture firm.
+Jump to the founder tools discussion →
+Why YC partners are writing code again
+Every YC partner was once a YC founder, and most wrote a lot of code in the early days of their companies. As those companies grew, they hired engineering teams and stepped away from the keyboard. With Claude Code, most of them are coding again. Garry Tan has shipped millions of lines himself this year, and Jared, Pete and Diana Hu are building too.
+Jared says that has made YC better at its job. Paul Graham once told him that working on Hacker News at night gave him empathy for founders, because he was dealing with the same outages and full disks they were. Now partners spend the day in office hours with founders who are building with coding agents, then go home and do the same thing. It also makes YC, now effectively a midsize software company, an ideal early customer for its own startups. Garry got hooked on Conductor, an interface for Claude Code and Codex. Jared found cmux when he went looking for a terminal built for coding agents.
+Jump to the partners coding discussion →
+An AI YC partner on an open model
+YC started its AI work the way most companies did, with prompts and agents on top of models from OpenAI, Anthropic and Google. Over the last few months, YC has started post-training open models and running its own inference. The first public result is the Office Hours Simulator, which lets you talk to an AI avatar of a YC partner as if you were on a Zoom call.
+Five YC companies helped Jared put it together. LemonSlice makes the talking face. Wafer runs the model that decides what the avatar says, and Jared couldn’t find anyone else who could make it fast enough. Deepgram handles speech-to-text, even in a noisy room. Ploy helped him build a 3D loading screen, even though he had never written 3D graphics code. And Corgi, the insurance company, is putting the simulators in the roughly 100 cafes it’s opening.
+The simulator runs on GLM, an open model, and Jared thinks post-training is about to take off again. Basil brings up Harvey, which spent heavily on training its own legal models a few years ago, only to watch general-purpose models improve faster. Jared agrees the field basically collapsed after that. Now open models like GLM and DeepSeek are close enough to the best models from the labs that a little post-training can give them the edge on a specific task. It’s cheap, and Claude Code and Codex can now do it for you. So if you’re building a fan-fiction app, you can train a model that’s better at storytelling than anything the labs make.
+Jump to the open models discussion →
+Models got better at code and worse at writing
+Jared thinks LLMs were better at writing a year or two ago. The labs want to build models that can improve themselves, so they’ve focused on teaching them to write code and do AI research.
+That focus has made selling data to the labs one of the best businesses around. Ever since Scale AI took off around 2020, Jared’s been wondering how long the demand could last. Every time he’s thought it was about to dry up, he’s been wrong. In the last two years, about a dozen YC companies have gone from zero to tens of millions of dollars a year selling data and reinforcement learning environments to the labs. They’re some of the fastest-growing companies YC has ever funded. Some of that data will be synthetic, like environments where models learn to code by trying things and seeing what works. But Jared thinks good writing and humor come down to what people prefer, so the labs will keep needing humans to judge them.
+Jump to the writing and RL discussion →
+Why would a consumer agent company like Instinct raise a billion dollars? Jared’s guess is to pay for inference. For decades, it cost software companies next to nothing to serve another customer. Serving users cost a few percent of revenue, and Dropbox resold storage at more than ten times what it paid. B2B AI companies like Legora tend to have healthy unit economics early. But consumer apps have to cover the cost of all those people using them for free. So do tools like OpenCode, a coding agent that works with any model.
+Compute is also getting hard to buy at any price. YC worked with Together AI and other partners to set up a GPU cluster for its companies, hoping to eventually open it to startups more broadly. The whole cluster was booked almost immediately, so for now it’s only for YC companies. Jared sees bottlenecks everywhere in the data center build-out, from TSMC and ASML to grid power, transformers and political opposition to new data centers.
+Jet engines for data centers, and data centers in space
+Two YC companies have very different ideas about how to get more data centers built. Boom Supersonic had to build its own jet engine for its supersonic plane. A natural gas power plant is essentially a jet engine with the front fan swapped for a generator, so Boom now sells a version called Superpower to data centers. The profits help pay for the plane. As Basil points out, Boom is effectively getting paid to test its engines, and a turbine failing at a data center is far less dangerous than one failing on a passenger jet.
+Jared was skeptical of Starcloud, which is putting GPUs in orbit. Launches are expensive, and there’s plenty of empty land on Earth. What he hadn’t counted on was how unpopular data centers would become. Almost anywhere you want to build one, a government can make it very hard to do so. He now thinks space may soon be one of the only places you can build an AI data center, even if it costs more. Starcloud has already launched test GPUs and solved the two hardest problems, dealing with radiation and getting rid of heat when there’s no air to carry it away.
+Jump to the Boom Supersonic discussion →
+$2 million in ARR during the batch
+Before AI, if you went from zero to $1 million in revenue within about two years of YC, you were doing great. Maybe 15 to 20% of companies pulled that off. Now it’s routine for companies to go from zero to $2 million in ARR during the three-month batch. Plenty did it in Summer 2026. Jared sees two reasons. Founders can build much faster, so most arrive with a first version already working. And AI products do more, so AI agent companies are signing contracts worth ten times what startups used to get. Founders can also try many more ideas and pivot several times within a single batch.
+Teams are staying small. Some YC companies have reached $10 million in ARR and raised a big Series A with just four people on the team. Engineering teams are shrinking, but companies that sell to enterprises still hire lots of salespeople. Jared now sees early teams with two salespeople for every engineer, the reverse of the old ratio. Jared says an engineer using coding agents today would’ve been a 100x engineer three years ago, but buyers still want to hear from a human.
+It’s even getting harder to say who counts as a “technical” founder. So far, the founders who build best with AI tools tend to fall into two groups. Some are young founders who were competitive programmers in high school. Others are experienced engineers and engineering managers in the Garry Tan mold, like Peter Steinberger, who created OpenClaw, and Boris Cherny, who created Claude Code.
+Jump to the $2M ARR discussion →
+YC’s motto is “Make something people want.” These days, more and more YC companies are building things agent
+
+[truncated]
+
+## Original Extract
+
+How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans
+
+How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator Search Subscribe Sign In Home Podcast X Discord & Meetups Write for us! AI News: Weekday Roundups Archive About How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
+How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans
+Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software.
+YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies.
+A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth.
+Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats.
+LATENT SPACE: THE AI ENGINEER PODCAST
+How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed
+00:00 00:00 The 4-million-line chart the internet made fun of
+A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by AI. The better question is why a startup accelerator needs that much code at all.
+The answer is that YC has quietly been a software company for most of its history. Paul Graham wrote Hacker News in 2007 and built the first tool for reviewing applications in Lisp. Garry Tan later built Bookface, the private social network that most YC founders use every day. Then came Work at a Startup, Startup School and cofounder matching. Jared compares YC to Google. Funding companies like Airbnb, Coinbase and Stripe pays for everything else, so YC can give useful software away for free.
+The limit was always how much a small team could build. YC’s software team grew by about one person a year, to roughly a dozen people by late 2025. Then everyone spent Christmas break building with Claude Code. When they came back in January, the same team could build a whole lot more.
+Jump to the YC software discussion →
+The AI tools YC built for its founders
+Most of what YC has built since early 2025 is still private, which is part of why the chart confused people. The big project is to make Bookface the place YC founders go to run their companies, with tools for sales, marketing, customer research, fundraising, hiring and legal paperwork. For each tool, YC tracks what percentage of companies in the latest batch rely on it to get that job done. Over the next year, it plans to build public versions.
+One of the newest tools is a sales CRM just for YC founders. YC has funded companies that compete with Salesforce, so Jared is careful about who the CRM is for. Very early startups make bad customers for software vendors, so nobody serves them well. YC’s CRM is meant to get them started. As they grow, they’ll move on to bigger CRMs.
+A big chunk of those 4 million lines of code goes toward automating YC’s legal and financial back office. Every batch brings about 250 companies that need to incorporate, issue founder stock, open bank accounts and sign their investment documents. Partner Pete Koomen, who cofounded Optimizely, leads that work, and Jared thinks it’s now the most automated back office of any venture firm.
+Jump to the founder tools discussion →
+Why YC partners are writing code again
+Every YC partner was once a YC founder, and most wrote a lot of code in the early days of their companies. As those companies grew, they hired engineering teams and stepped away from the keyboard. With Claude Code, most of them are coding again. Garry Tan has shipped millions of lines himself this year, and Jared, Pete and Diana Hu are building too.
+Jared says that has made YC better at its job. Paul Graham once told him that working on Hacker News at night gave him empathy for founders, because he was dealing with the same outages and full disks they were. Now partners spend the day in office hours with founders who are building with coding agents, then go home and do the same thing. It also makes YC, now effectively a midsize software company, an ideal early customer for its own startups. Garry got hooked on Conductor, an interface for Claude Code and Codex. Jared found cmux when he went looking for a terminal built for coding agents.
+Jump to the partners coding discussion →
+An AI YC partner on an open model
+YC started its AI work the way most companies did, with prompts and agents on top of models from OpenAI, Anthropic and Google. Over the last few months, YC has started post-training open models and running its own inference. The first public result is the Office Hours Simulator, which lets you talk to an AI avatar of a YC partner as if you were on a Zoom call.
+Five YC companies helped Jared put it together. LemonSlice makes the talking face. Wafer runs the model that decides what the avatar says, and Jared couldn’t find anyone else who could make it fast enough. Deepgram handles speech-to-text, even in a noisy room. Ploy helped him build a 3D loading screen, even though he had never written 3D graphics code. And Corgi, the insurance company, is putting the simulators in the roughly 100 cafes it’s opening.
+The simulator runs on GLM, an open model, and Jared thinks post-training is about to take off again. Basil brings up Harvey, which spent heavily on training its own legal models a few years ago, only to watch general-purpose models improve faster. Jared agrees the field basically collapsed after that. Now open models like GLM and DeepSeek are close enough to the best models from the labs that a little post-training can give them the edge on a specific task. It’s cheap, and Claude Code and Codex can now do it for you. So if you’re building a fan-fiction app, you can train a model that’s better at storytelling than anything the labs make.
+Jump to the open models discussion →
+Models got better at code and worse at writing
+Jared thinks LLMs were better at writing a year or two ago. The labs want to build models that can improve themselves, so they’ve focused on teaching them to write code and do AI research.
+That focus has made selling data to the labs one of the best businesses around. Ever since Scale AI took off around 2020, Jared’s been wondering how long the demand could last. Every time he’s thought it was about to dry up, he’s been wrong. In the last two years, about a dozen YC companies have gone from zero to tens of millions of dollars a year selling data and reinforcement learning environments to the labs. They’re some of the fastest-growing companies YC has ever funded. Some of that data will be synthetic, like environments where models learn to code by trying things and seeing what works. But Jared thinks good writing and humor come down to what people prefer, so the labs will keep needing humans to judge them.
+Jump to the writing and RL discussion →
+Why would a consumer agent company like Instinct raise a billion dollars? Jared’s guess is to pay for inference. For decades, it cost software companies next to nothing to serve another customer. Serving users cost a few percent of revenue, and Dropbox resold storage at more than ten times what it paid. B2B AI companies like Legora tend to have healthy unit economics early. But consumer apps have to cover the cost of all those people using them for free. So do tools like OpenCode, a coding agent that works with any model.
+Compute is also getting hard to buy at any price. YC worked with Together AI and other partners to set up a GPU cluster for its companies, hoping to eventually open it to startups more broadly. The whole cluster was booked almost immediately, so for now it’s only for YC companies. Jared sees bottlenecks everywhere in the data center build-out, from TSMC and ASML to grid power, transformers and political opposition to new data centers.
+Jet engines for data centers, and data centers in space
+Two YC companies have very different ideas about how to get more data centers built. Boom Supersonic had to build its own jet engine for its supersonic plane. A natural gas power plant is essentially a jet engine with the front fan swapped for a generator, so Boom now sells a version called Superpower to data centers. The profits help pay for the plane. As Basil points out, Boom is effectively getting paid to test its engines, and a turbine failing at a data center is far less dangerous than one failing on a passenger jet.
+Jared was skeptical of Starcloud, which is putting GPUs in orbit. Launches are expensive, and there’s plenty of empty land on Earth. What he hadn’t counted on was how unpopular data centers would become. Almost anywhere you want to build one, a government can make it very hard to do so. He now thinks space may soon be one of the only places you can build an AI data center, even if it costs more. Starcloud has already launched test GPUs and solved the two hardest problems, dealing with radiation and getting rid of heat when there’s no air to carry it away.
+Jump to the Boom Supersonic discussion →
+$2 million in ARR during the batch
+Before AI, if you went from zero to $1 million in revenue within about two years of YC, you were doing great. Maybe 15 to 20% of companies pulled that off. Now it’s routine for companies to go from zero to $2 million in ARR during the three-month batch. Plenty did it in Summer 2026. Jared sees two reasons. Founders can build much faster, so most arrive with a first version already working. And AI products do more, so AI agent companies are signing contracts worth ten times what startups used to get. Founders can also try many more ideas and pivot several times within a single batch.
+Teams are staying small. Some YC companies have reached $10 million in ARR and raised a big Series A with just four people on the team. Engineering teams are shrinking, but companies that sell to enterprises still hire lots of salespeople. Jared now sees early teams with two salespeople for every engineer, the reverse of the old ratio. Jared says an engineer using coding agents today would’ve been a 100x engineer three years ago, but buyers still want to hear from a human.
+It’s even getting harder to say who counts as a “technical” founder. So far, the founders who build best with AI tools tend to fall into two groups. Some are young founders who were competitive programmers in high school. Others are experienced engineers and engineering managers in the Garry Tan mold, like Peter Steinberger, who created OpenClaw, and Boris Cherny, who created Claude Code.
+Jump to the $2M ARR discussion →
+YC’s motto is “Make something people want.” These days, more and more YC companies are building things agent
+
+[truncated]

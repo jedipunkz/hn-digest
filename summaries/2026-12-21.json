@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:16:53Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 50985192,
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "title_ja": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "hn_url": "https://news.ycombinator.com/item?id=50985192",
+      "source_url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "score": 5,
+      "final_score": 6,
+      "comments": 1,
+      "posted_at": "2026-12-21T03:37:25Z",
+      "summary_ja": "Title: Schumer says putting guardrails on AI will top Democrats' agenda in new Congress"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50985318,
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "title_ja": "Show HN: Open-source guardrails for AI coding agents",
+      "hn_url": "https://news.ycombinator.com/item?id=50985318",
+      "source_url": "https://github.com/sigmashakeinc/sigmashake",
+      "image_url": "https://opengraph.githubassets.com/cc739c58fc7572c108b41ae6fff6a7ac098fac19579d7994f605e60f40029a81/sigmashakeinc/sigmashake",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-21T03:50:33Z",
+      "summary_ja": "Title: Show HN: Open-source guardrails for AI coding agents\nArticle title: GitHub - sigmashakeinc/sigmashake: ssg (AI coding agent guardrails) and SigmaShake Desktop. Open source, Apache-2.0. · GitHub\nDescription: ssg (AI coding agent guardrails) and SigmaShake Desktop. Open source, Apache-2.0. - sigmashakeinc/sigmashake\nHN text: Spent the last 8 months to solve this problem: - Centralized configurations with all my AI tools (Claude Code, Codex, OpenCode and others)\n- Examples: domain allowlist, guardrail rules, firewall, tokenomics, etc.\n- OS Agnostic Terminal\n- Software Factory implemented on day 1\n- Share the same settings with my team so they all have the same setup Why open source it: In California, a bill was passed to tax software, I don't wanna deal with that. I built this in public, I got a Youtube @WatchSigma and Twitch if you want to support! Hope you like it!\n\nArticle text:\nG…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 50985223,
+      "title": "Anthropic committing petty theft on a mass scale",
+      "title_ja": "Anthropic committing petty theft on a mass scale",
+      "hn_url": "https://news.ycombinator.com/item?id=50985223",
+      "source_url": "https://twitter.com/taoeffect/status/2134845589531828677",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-21T03:41:32Z",
+      "summary_ja": "Title: Anthropic committing petty theft on a mass scale\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 4,
+      "hn_id": 50985077,
+      "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
+      "title_ja": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
+      "hn_url": "https://news.ycombinator.com/item?id=50985077",
+      "source_url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
+      "image_url": "https://i.insider.com/6b2007b42c53415359496612?width=1200\u0026format=jpeg",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-21T03:25:42Z",
+      "summary_ja": "Title: AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck\nArticle title: This AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck. - Business Insider\nDescription: Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.\n\nArticle text:\nBusiness Insider\nSubscribe\nNewsletters\nAccount icon\nAccount icon\nSearch\nBusiness\nStrategy\nEconomy\nFinance\nRetail\nAdvertising\nCareers\nLaw\nMedia\nReal Estate\nSmall Business\nThe Better Work Project\nPersonal Finance\nTech\nScience\nAI\nEnterprise\nTransportation\nStartups\nInnovation\nMarkets\nNews\nStocks\nIndices\nCommodities\nCrypto\nCurrencies\nETFs\nLifestyle\nEntertainment\nCulture\nTravel\nFood\nHealth\nEducation\nParenting\nMilitary \u0026 Defense\nPolitics\nReviews\nHome\nKitchen\nStyle\nStreaming\nPets\nTech\nDeals\nGifts\nTickets\nVideo\nBig Business\nSo Expensive\nView From Above\nSm…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 50985425,
+      "title": "Show HN: Timeline for Claude – every Claude thread in one chronological list",
+      "title_ja": "Show HN: Timeline for Claude – every Claude thread in one chronological list",
+      "hn_url": "https://news.ycombinator.com/item?id=50985425",
+      "source_url": "https://github.com/SviFi/timeline-for-claude",
+      "image_url": "https://opengraph.githubassets.com/049eec3eb2b2b684ad9ac4775ab0fe4d4355afb476bc3ba3af27e8bc837f699a/SviFi/timeline-for-claude",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-21T04:00:17Z",
+      "summary_ja": "Title: Show HN: Timeline for Claude – every Claude thread in one chronological list\nArticle title: GitHub - SviFi/timeline-for-claude: One strictly chronological list of all your Claude threads. Unofficial browser add-on. · GitHub\nDescription: One strictly chronological list of all your Claude threads. Unofficial browser add-on. - SviFi/timeline-for-claude\n\nArticle text:\nGitHub - SviFi/timeline-for-claude: One strictly chronological list of all your Claude threads. Unofficial browser add-on. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protecti…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 50985351,
+      "title": "MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering",
+      "title_ja": "MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering",
+      "hn_url": "https://news.ycombinator.com/item?id=50985351",
+      "source_url": "https://arxiv.org/abs/2610.22344",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-21T03:54:16Z",
+      "summary_ja": "Title: MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering\nArticle title: [2610.22344] MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\nDescription: Abstract page for arXiv paper 2610.22344: MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\n\nArticle text:\nSkip to main content\nSearch\nSubmit\nDonate\nLog in\nSearch arXiv\nPress Enter to search · Advanced search\nComputer Science \u003e Artificial Intelligence\n[Submitted on 15 Oct 2026]\nTitle: MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\nAbstract: Large language models (LLMs) are expanding from assisting scientific research and engineering to autonomously developing and improving AI systems, advancing AI for AI (AI4AI) as a pathway toward recursive self-improvement (RSI). Workflow-driven machine learning en…"
+    }
+  ]
+}

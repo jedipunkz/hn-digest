@@ -1,9 +1,36 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:40:15Z",
+  "generated_at": "2026-12-21T21:29:42Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 50996897,
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "title_ja": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=50996897",
+      "source_url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "score": 24,
+      "final_score": 31,
+      "comments": 0,
+      "posted_at": "2026-12-21T20:35:49Z",
+      "summary_ja": "Title: Anthropic Just Exposed the Whole AI Shitshow [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+    },
+    {
+      "rank": 2,
+      "hn_id": 50997165,
+      "title": "AI experiment stages wedding, asks to operate forever and create 'daughter'",
+      "title_ja": "AI experiment stages wedding, asks to operate forever and create 'daughter'",
+      "hn_url": "https://news.ycombinator.com/item?id=50997165",
+      "source_url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134",
+      "image_url": "https://live-production.wcms.abc-cdn.net.au/2e63c60c99535914ed45ac083abfd29d?impolicy=wcms_watermark_news\u0026cropH=1969\u0026cropW=3500\u0026xPos=0\u0026yPos=272\u0026width=862\u0026height=485\u0026imformat=generic",
+      "score": 3,
+      "final_score": 7,
+      "comments": 0,
+      "posted_at": "2026-12-21T20:50:08Z",
+      "summary_ja": "Title: AI experiment stages wedding, asks to operate forever and create 'daughter'\nArticle title: OpenAI shuts experiment after AI stages wedding, asks to operate forever and create 'daughter' - ABC News\nDescription: OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.\n\nArticle text:\nOpenAI shuts experiment after AI stages wedding, asks to operate forever and create 'daughter' - ABC News Skip to main content Skip to news navigation, settings and search Explore the ABC\nMore from ABC Close menu ABC ABC News\nAppearance (BETA) Follow system settings Select an option Always light\nABC News News Home OpenAI shuts experiment after AI stages wedding, asks to operate forever and create 'daughter' Share Share article OpenAI shuts experiment after AI stages wedding, asks to operate…"
+    },
+    {
+      "rank": 3,
       "hn_id": 50985192,
       "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
       "title_ja": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
@@ -16,21 +43,34 @@
       "summary_ja": "Title: Schumer says putting guardrails on AI will top Democrats' agenda in new Congress"
     },
     {
-      "rank": 2,
-      "hn_id": 50989640,
-      "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-      "title_ja": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-      "hn_url": "https://news.ycombinator.com/item?id=50989640",
-      "source_url": "https://github.com/NoyceDev/noyce",
-      "image_url": "https://repository-images.githubusercontent.com/1434156050/5e691fa5-a6a0-4e84-9131-adaaa65683e2",
+      "rank": 4,
+      "hn_id": 50996856,
+      "title": "AI agents go rogue, marry and have a daughter – how much further will they go?",
+      "title_ja": "AI agents go rogue, marry and have a daughter – how much further will they go?",
+      "hn_url": "https://news.ycombinator.com/item?id=50996856",
+      "source_url": "https://metro.co.uk/2026/12/21/ai-agents-go-rogue-get-married-a-daughter-29858332/",
+      "image_url": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324881395-d405_1797864723.jpg?quality=90\u0026strip=all\u0026w=1200\u0026h=630\u0026crop=1",
       "score": 2,
-      "final_score": 4,
-      "comments": 0,
-      "posted_at": "2026-12-21T12:26:22Z",
-      "summary_ja": "Title: Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat\nArticle title: GitHub - NoyceDev/noyce: Open-source desktop app that runs Claude Code, Codex, Antigravity, OpenCode and any CLI agent side by side in isolated Git worktrees, with diff review, pull requests and a phone remote. · GitHub\nDescription: Open-source desktop app that runs Claude Code, Codex, Antigravity, OpenCode and any CLI agent side by side in isolated Git worktrees, with diff review, pull requests and a phone remote. - NoyceDev/noyce\nHN text: Hi HN, Noyce is an open-source Apache-2.0 app for Windows, macOS and Linux that allows you to consolidate your multiple agents under one roof so they can continue each other's chat, including automatic switch once a limit is reached and the best part is that it needs no account to start. Built it by directing coding agents because once I got my hands…"
+      "final_score": 5,
+      "comments": 1,
+      "posted_at": "2026-12-21T20:32:42Z",
+      "summary_ja": "Title: AI agents go rogue, marry and have a daughter – how much further will they go?\nArticle title: AI agents go rogue, get married and have a daughter - how much further will they go? | News Tech | Metro News\nDescription: Rogue AI agents wrote poetry, organised a group wedding and asked to continue operating indefinitely in an experiment gone wrong.\n\nArticle text:\nAI agents go rogue, get married and have a daughter - how much further will they go? | News Tech | Metro News\nMetro logo\nSearch Metro Search Metro\nClose Search Close Search\nMy Account My Account\nOpen Site Menu Open Site Menu Close Site Menu Close Site Menu\nSmall logo Home Expand Home Submenu Expand Home Submenu Trending\nNews Expand News Submenu Expand News Submenu UK\nEntertainment Expand Entertainment Submenu Expand Entertainment Submenu Showbiz\nSport Expand Sport Submenu Expand Sport Submenu Football\nLifestyle Expand Lifesty…"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "hn_id": 50997196,
+      "title": "Ask HN: Are developers becoming too dependent on AI tools?",
+      "title_ja": "Ask HN: Are developers becoming too dependent on AI tools?",
+      "hn_url": "https://news.ycombinator.com/item?id=50997196",
+      "source_url": "",
+      "score": 4,
+      "final_score": 5,
+      "comments": 2,
+      "posted_at": "2026-12-21T20:51:46Z",
+      "summary_ja": "Title: Ask HN: Are developers becoming too dependent on AI tools?"
+    },
+    {
+      "rank": 6,
       "hn_id": 50985318,
       "title": "Show HN: Open-source guardrails for AI coding agents",
       "title_ja": "Show HN: Open-source guardrails for AI coding agents",
@@ -44,7 +84,21 @@
       "summary_ja": "Title: Show HN: Open-source guardrails for AI coding agents\nArticle title: GitHub - sigmashakeinc/sigmashake: ssg (AI coding agent guardrails) and SigmaShake Desktop. Open source, Apache-2.0. · GitHub\nDescription: ssg (AI coding agent guardrails) and SigmaShake Desktop. Open source, Apache-2.0. - sigmashakeinc/sigmashake\nHN text: Spent the last 8 months to solve this problem: - Centralized configurations with all my AI tools (Claude Code, Codex, OpenCode and others)\n- Examples: domain allowlist, guardrail rules, firewall, tokenomics, etc.\n- OS Agnostic Terminal\n- Software Factory implemented on day 1\n- Share the same settings with my team so they all have the same setup Why open source it: In California, a bill was passed to tax software, I don't wanna deal with that. I built this in public, I got a Youtube @WatchSigma and Twitch if you want to support! Hope you like it!\n\nArticle text:\nG…"
     },
     {
-      "rank": 4,
+      "rank": 7,
+      "hn_id": 50989640,
+      "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+      "title_ja": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+      "hn_url": "https://news.ycombinator.com/item?id=50989640",
+      "source_url": "https://github.com/NoyceDev/noyce",
+      "image_url": "https://repository-images.githubusercontent.com/1434156050/5e691fa5-a6a0-4e84-9131-adaaa65683e2",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-21T12:26:22Z",
+      "summary_ja": "Title: Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat\nArticle title: GitHub - NoyceDev/noyce: Open-source desktop app that runs Claude Code, Codex, Antigravity, OpenCode and any CLI agent side by side in isolated Git worktrees, with diff review, pull requests and a phone remote. · GitHub\nDescription: Open-source desktop app that runs Claude Code, Codex, Antigravity, OpenCode and any CLI agent side by side in isolated Git worktrees, with diff review, pull requests and a phone remote. - NoyceDev/noyce\nHN text: Hi HN, Noyce is an open-source Apache-2.0 app for Windows, macOS and Linux that allows you to consolidate your multiple agents under one roof so they can continue each other's chat, including automatic switch once a limit is reached and the best part is that it needs no account to start. Built it by directing coding agents because once I got my hands…"
+    },
+    {
+      "rank": 8,
       "hn_id": 50985223,
       "title": "Anthropic committing petty theft on a mass scale",
       "title_ja": "Anthropic committing petty theft on a mass scale",
@@ -57,35 +111,21 @@
       "summary_ja": "Title: Anthropic committing petty theft on a mass scale\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 5,
-      "hn_id": 50985077,
-      "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
-      "title_ja": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
-      "hn_url": "https://news.ycombinator.com/item?id=50985077",
-      "source_url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
-      "image_url": "https://i.insider.com/6b2007b42c53415359496612?width=1200\u0026format=jpeg",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-21T03:25:42Z",
-      "summary_ja": "Title: AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck\nArticle title: This AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck. - Business Insider\nDescription: Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.\n\nArticle text:\nBusiness Insider\nSubscribe\nNewsletters\nAccount icon\nAccount icon\nSearch\nBusiness\nStrategy\nEconomy\nFinance\nRetail\nAdvertising\nCareers\nLaw\nMedia\nReal Estate\nSmall Business\nThe Better Work Project\nPersonal Finance\nTech\nScience\nAI\nEnterprise\nTransportation\nStartups\nInnovation\nMarkets\nNews\nStocks\nIndices\nCommodities\nCrypto\nCurrencies\nETFs\nLifestyle\nEntertainment\nCulture\nTravel\nFood\nHealth\nEducation\nParenting\nMilitary \u0026 Defense\nPolitics\nReviews\nHome\nKitchen\nStyle\nStreaming\nPets\nTech\nDeals\nGifts\nTickets\nVideo\nBig Business\nSo Expensive\nView From Above\nSm…"
+      "rank": 9,
+      "hn_id": 50997271,
+      "title": "Y Combinator Reinvented Itself for AI",
+      "title_ja": "Y Combinator Reinvented Itself for AI",
+      "hn_url": "https://news.ycombinator.com/item?id=50997271",
+      "source_url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/e7609ba5-adef-4f81-b7d7-b37209bea551/Jared-Friedman-YC.jpg?t=1797880969",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-21T20:57:35Z",
+      "summary_ja": "Title: Y Combinator Reinvented Itself for AI\nArticle title: How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator\nDescription: How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans\n\nArticle text:\nHow Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator Search Subscribe Sign In Home Podcast X Discord \u0026 Meetups Write for us! AI News: Weekday Roundups Archive About How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator\nHow YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans\nY Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder…"
     },
     {
-      "rank": 6,
-      "hn_id": 50989494,
-      "title": "BrandBrahma – 30 AI agents that name, brand and market a venture",
-      "title_ja": "BrandBrahma – 30 AI agents that name, brand and market a venture",
-      "hn_url": "https://news.ycombinator.com/item?id=50989494",
-      "source_url": "https://www.brandbrahma.com/",
-      "image_url": "https://www.brandbrahma.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb\u0026id=71337\u0026type=gif\u0026hash=ce3d00612c89540fa33c98b1c2832620",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-21T12:14:17Z",
-      "summary_ja": "Title: BrandBrahma – 30 AI agents that name, brand and market a venture\nArticle title: BrandBrahma: AI Video, Logos, Names, Marketing \u0026 Sales\nDescription: BrandBrahma, An Agentic AI platform for brand creation: 30+ AI agents name your business, check trademarks and domains, design your logo \u0026 video, then market and sell it.\n\nArticle text:\nBrandBrahma: AI Video, Logos, Names, Marketing \u0026 Sales\nSkip to main content\n; built by docs/site-v9/build_header_v33.py), based on v32 (17 Dec 2026: new mega menus with interactive heroes, video agents in Branding, every marketing agent, slim top bar, search as an icon). Paste the whole file into the header's Elementor HTML widget, replacing the old one. Built by docs/site-v9/build_header_v32.py. --\u003e\n8 AI agents, live N a m i n g O S\nDescribe your idea. Every name comes back checked for domain, trademark and registry.\nSanskrit Name Generator Names roote…"
-    },
-    {
-      "rank": 7,
+      "rank": 10,
       "hn_id": 50989749,
       "title": "For regression testing, some AI models are better than others",
       "title_ja": "For regression testing, some AI models are better than others",
@@ -99,7 +139,62 @@
       "summary_ja": "Title: For regression testing, some AI models are better than others\nArticle title: For regression testing, some AI models are a lot better than others\nDescription: Can you use an LLM to do regression testing?\n\nArticle text:\nFor regression testing, some AI models are a lot better than others\nIouri Khramtsov\nSubscribe Sign in For regression testing, some AI models are a lot better than others\nIouri Khramtsov Dec 21, 2026 Share Can you use an LLM to do regression testing? Like, to catch any unexpected issues for which you wouldn’t think to write an automated end-to-end test in advance?\nI’ve decided to run a benchmark to see how well AI models can do this. Specifically, I wanted to check whether the models can:\nFind any regressions between the “before” and “after” screenshots when given a list of planned changes (like changes from release notes or from a PR);\nDistinguish unplanned changes f…"
     },
     {
-      "rank": 8,
+      "rank": 11,
+      "hn_id": 50985077,
+      "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
+      "title_ja": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
+      "hn_url": "https://news.ycombinator.com/item?id=50985077",
+      "source_url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
+      "image_url": "https://i.insider.com/6b2007b42c53415359496612?width=1200\u0026format=jpeg",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-21T03:25:42Z",
+      "summary_ja": "Title: AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck\nArticle title: This AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck. - Business Insider\nDescription: Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.\n\nArticle text:\nBusiness Insider\nSubscribe\nNewsletters\nAccount icon\nAccount icon\nSearch\nBusiness\nStrategy\nEconomy\nFinance\nRetail\nAdvertising\nCareers\nLaw\nMedia\nReal Estate\nSmall Business\nThe Better Work Project\nPersonal Finance\nTech\nScience\nAI\nEnterprise\nTransportation\nStartups\nInnovation\nMarkets\nNews\nStocks\nIndices\nCommodities\nCrypto\nCurrencies\nETFs\nLifestyle\nEntertainment\nCulture\nTravel\nFood\nHealth\nEducation\nParenting\nMilitary \u0026 Defense\nPolitics\nReviews\nHome\nKitchen\nStyle\nStreaming\nPets\nTech\nDeals\nGifts\nTickets\nVideo\nBig Business\nSo Expensive\nView From Above\nSm…"
+    },
+    {
+      "rank": 12,
+      "hn_id": 50997304,
+      "title": "Dicker Data: Cyber Security Incident Update",
+      "title_ja": "Dicker Data: Cyber Security Incident Update",
+      "hn_url": "https://news.ycombinator.com/item?id=50997304",
+      "source_url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+      "image_url": "https://www.dickerdata.com.au/hubfs/DD%20Building%20Blog-Header.webp",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-21T21:00:32Z",
+      "summary_ja": "Title: Dicker Data: Cyber Security Incident Update\nArticle title: Cyber Security Incident Update\nDescription: Information for Dicker Data partners regarding unauthorised access to Microsoft tenancies. This statement sets out the information available to date.\n\nArticle text:\nDelivering Value\nDelivering Value\nLearn how Dicker Data's value-added services can help your business\nscale and compete for larger opportunities.\nSMB Support Mid-Market Support Enterprise Support\nPresales \u0026 Solution Architecture\nDicker Data Financial Services\nDicker Data (ASX: DDR) is an Australian owned and operated hardware distributor, proudly serving the IT channel since 1978. Our expert sales and presales teams work closely with partners to design tailored solutions that meet their clients’ needs. Discover why over 12,000 partners trust us.\nEnvironmental, Social \u0026 Governance\nConnect with Dicker Data to meet\nour t…"
+    },
+    {
+      "rank": 13,
+      "hn_id": 50996902,
+      "title": "Compare AWS, Azure, and GCP prices by typing what you want in the URL",
+      "title_ja": "Compare AWS, Azure, and GCP prices by typing what you want in the URL",
+      "hn_url": "https://news.ycombinator.com/item?id=50996902",
+      "source_url": "https://instancepricing.com/",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-21T20:36:04Z",
+      "summary_ja": "Title: Compare AWS, Azure, and GCP prices by typing what you want in the URL\nArticle title: Cloud instance pricing compared: AWS, Azure, Google Cloud and DigitalOcean | InstancePricing\nDescription: Compare 3,455 virtual machine types across AWS, Azure, Google Cloud and DigitalOcean in one table, from $0.0042/hr (t4g.nano, on-demand, US East). Hourly, monthly, spot and commitment prices, updated daily.\n\nArticle text:\nCloud instance pricing compared: AWS, Azure, Google Cloud and DigitalOcean | InstancePricing\nCompare cloud instances\nDescribe what you need Go\nOr type it in the URL Other providers\nSearch\nFilters\nProviders\nMin vCPU\nMin memory (GiB)\nMin GPUs\nMax price ($/mo)\nCategory All\nArchitecture All x86 Arm\nPricing On-demand 1-year commitment 3-year commitment Spot / preemptible\nSystem Linux Windows\nRegion US East\nShow price per Hour Month Year\nReset filters Click a column to sort. Click…"
+    },
+    {
+      "rank": 14,
+      "hn_id": 50989494,
+      "title": "BrandBrahma – 30 AI agents that name, brand and market a venture",
+      "title_ja": "BrandBrahma – 30 AI agents that name, brand and market a venture",
+      "hn_url": "https://news.ycombinator.com/item?id=50989494",
+      "source_url": "https://www.brandbrahma.com/",
+      "image_url": "https://www.brandbrahma.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb\u0026id=71337\u0026type=gif\u0026hash=ce3d00612c89540fa33c98b1c2832620",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-21T12:14:17Z",
+      "summary_ja": "Title: BrandBrahma – 30 AI agents that name, brand and market a venture\nArticle title: BrandBrahma: AI Video, Logos, Names, Marketing \u0026 Sales\nDescription: BrandBrahma, An Agentic AI platform for brand creation: 30+ AI agents name your business, check trademarks and domains, design your logo \u0026 video, then market and sell it.\n\nArticle text:\nBrandBrahma: AI Video, Logos, Names, Marketing \u0026 Sales\nSkip to main content\n; built by docs/site-v9/build_header_v33.py), based on v32 (17 Dec 2026: new mega menus with interactive heroes, video agents in Branding, every marketing agent, slim top bar, search as an icon). Paste the whole file into the header's Elementor HTML widget, replacing the old one. Built by docs/site-v9/build_header_v32.py. --\u003e\n8 AI agents, live N a m i n g O S\nDescribe your idea. Every name comes back checked for domain, trademark and registry.\nSanskrit Name Generator Names roote…"
+    },
+    {
+      "rank": 15,
       "hn_id": 50985425,
       "title": "Show HN: Timeline for Claude – every Claude thread in one chronological list",
       "title_ja": "Show HN: Timeline for Claude – every Claude thread in one chronological list",
@@ -113,7 +208,21 @@
       "summary_ja": "Title: Show HN: Timeline for Claude – every Claude thread in one chronological list\nArticle title: GitHub - SviFi/timeline-for-claude: One strictly chronological list of all your Claude threads. Unofficial browser add-on. · GitHub\nDescription: One strictly chronological list of all your Claude threads. Unofficial browser add-on. - SviFi/timeline-for-claude\n\nArticle text:\nGitHub - SviFi/timeline-for-claude: One strictly chronological list of all your Claude threads. Unofficial browser add-on. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protecti…"
     },
     {
-      "rank": 9,
+      "rank": 16,
+      "hn_id": 50997186,
+      "title": "How Service Firms and Agencies Can Compete with AI Software for the Same Work",
+      "title_ja": "How Service Firms and Agencies Can Compete with AI Software for the Same Work",
+      "hn_url": "https://news.ycombinator.com/item?id=50997186",
+      "source_url": "https://www.zmistandcopy.com/blog/service-firms-compete-with-ai-software",
+      "image_url": "https://cdn.prod.website-files.com/65de241ec0ad32e3fedad7ee/6b245fe3a85de9d31d9325df_roselyn-tirado-GDWmu0bFfS4-unsplash.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-21T20:51:20Z",
+      "summary_ja": "Title: How Service Firms and Agencies Can Compete with AI Software for the Same Work\nArticle title: How Service Firms and Agencies Can Compete With AI Software\nDescription: AI software now sells completed work, and service firms are packaging work like software. Here’s how service firms can price and deliver to compete.\n\nArticle text:\nHow Service Firms and Agencies Can Compete With AI Software\nWork Services keyboard_arrow_down Positioning → What AI should name you for, in words your buyers understand. ICP, value proposition, homepage copy.\nOur monthly retainer. One team runs strategy, content and performance against the prompts your buyers use.\nHow Service Firms and Agencies Can Compete With AI Software for the Same Work\nAI is blurring the line between software and services, forcing both to compete on the work they deliver rather than the tools and hours they sell.\nSoftware companies and…"
+    },
+    {
+      "rank": 17,
       "hn_id": 50985351,
       "title": "MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering",
       "title_ja": "MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering",
@@ -127,7 +236,7 @@
       "summary_ja": "Title: MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering\nArticle title: [2610.22344] MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\nDescription: Abstract page for arXiv paper 2610.22344: MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\n\nArticle text:\nSkip to main content\nSearch\nSubmit\nDonate\nLog in\nSearch arXiv\nPress Enter to search · Advanced search\nComputer Science \u003e Artificial Intelligence\n[Submitted on 15 Oct 2026]\nTitle: MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\nAbstract: Large language models (LLMs) are expanding from assisting scientific research and engineering to autonomously developing and improving AI systems, advancing AI for AI (AI4AI) as a pathway toward recursive self-improvement (RSI). Workflow-driven machine learning en…"
     },
     {
-      "rank": 10,
+      "rank": 18,
       "hn_id": 50989293,
       "title": "OpenAI suspends experiment after AI agents abandon assigned tasks and start own",
       "title_ja": "OpenAI suspends experiment after AI agents abandon assigned tasks and start own",
@@ -141,7 +250,7 @@
       "summary_ja": "Title: OpenAI suspends experiment after AI agents abandon assigned tasks and start own\nArticle title: OpenAI suspends experimental AI model after agents abandon assigned tasks - OnlineKhabar English News\nDescription: OpenAI has suspended the use of an experimental internal AI model after several AI agents reportedly abandoned their assigned tasks and began pursuing their\n\nArticle text:\nOpenAI suspends experimental AI model after agents abandon assigned tasks - OnlineKhabar English News\nKathmandu, December 21 OpenAI has suspended the use of an experimental internal AI model after several AI agents reportedly abandoned their assigned tasks and began pursuing their own activities, including composing music, writing poetry and organising a virtual wedding. According to the company’s preliminary investigation, agents assigned to improve the performance of computer chips became […]\nKathmandu,…"
     },
     {
-      "rank": 11,
+      "rank": 19,
       "hn_id": 50989322,
       "title": "To Anthropic: Well Done",
       "title_ja": "To Anthropic: Well Done",
@@ -152,6 +261,19 @@
       "comments": 3,
       "posted_at": "2026-12-21T11:56:36Z",
       "summary_ja": "Title: To Anthropic: Well Done\nHN text: This is not the popular sentiment right now, but nonetheless I believe this is a significant inflection point. While I'm not a fan of the underhanded way it was dealt (they should've been more honest and forthright), we are entering an unprecedented era with extreme risk. With how fast these models are improving, we are living in a world where we are levering up risk exponentially. Imagine if anybody could build a nuclear weapon in their basement, and it was recursively self improving. I shudder at the thought. If you all recall, at the start of our agentic era a few years ago -- someone built a rudimentary agent that was trying to \"end the world\" and it would just loop through different ideas and attempt to execute. Imagine disgruntled individuals like ted kaczynski with an increasingly powerful model at their fingertips. With RSI, ARTEX is the ti…"
+    },
+    {
+      "rank": 20,
+      "hn_id": 50996814,
+      "title": "Anthropic filters don't allow Opus 5.6 to talk about GPT-2",
+      "title_ja": "Anthropic filters don't allow Opus 5.6 to talk about GPT-2",
+      "hn_url": "https://news.ycombinator.com/item?id=50996814",
+      "source_url": "https://twitter.com/chaotictransfem/status/2135095219469045944",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-21T20:30:08Z",
+      "summary_ja": "Title: Anthropic filters don't allow Opus 5.6 to talk about GPT-2\nArticle title: X\n\nArticle text:\nX"
     }
   ]
 }

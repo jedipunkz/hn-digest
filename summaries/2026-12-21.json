@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T04:16:53Z",
+  "generated_at": "2026-12-21T12:40:15Z",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,20 @@
     },
     {
       "rank": 2,
+      "hn_id": 50989640,
+      "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+      "title_ja": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+      "hn_url": "https://news.ycombinator.com/item?id=50989640",
+      "source_url": "https://github.com/NoyceDev/noyce",
+      "image_url": "https://repository-images.githubusercontent.com/1434156050/5e691fa5-a6a0-4e84-9131-adaaa65683e2",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-21T12:26:22Z",
+      "summary_ja": "Title: Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat\nArticle title: GitHub - NoyceDev/noyce: Open-source desktop app that runs Claude Code, Codex, Antigravity, OpenCode and any CLI agent side by side in isolated Git worktrees, with diff review, pull requests and a phone remote. · GitHub\nDescription: Open-source desktop app that runs Claude Code, Codex, Antigravity, OpenCode and any CLI agent side by side in isolated Git worktrees, with diff review, pull requests and a phone remote. - NoyceDev/noyce\nHN text: Hi HN, Noyce is an open-source Apache-2.0 app for Windows, macOS and Linux that allows you to consolidate your multiple agents under one roof so they can continue each other's chat, including automatic switch once a limit is reached and the best part is that it needs no account to start. Built it by directing coding agents because once I got my hands…"
+    },
+    {
+      "rank": 3,
       "hn_id": 50985318,
       "title": "Show HN: Open-source guardrails for AI coding agents",
       "title_ja": "Show HN: Open-source guardrails for AI coding agents",
@@ -30,7 +44,7 @@
       "summary_ja": "Title: Show HN: Open-source guardrails for AI coding agents\nArticle title: GitHub - sigmashakeinc/sigmashake: ssg (AI coding agent guardrails) and SigmaShake Desktop. Open source, Apache-2.0. · GitHub\nDescription: ssg (AI coding agent guardrails) and SigmaShake Desktop. Open source, Apache-2.0. - sigmashakeinc/sigmashake\nHN text: Spent the last 8 months to solve this problem: - Centralized configurations with all my AI tools (Claude Code, Codex, OpenCode and others)\n- Examples: domain allowlist, guardrail rules, firewall, tokenomics, etc.\n- OS Agnostic Terminal\n- Software Factory implemented on day 1\n- Share the same settings with my team so they all have the same setup Why open source it: In California, a bill was passed to tax software, I don't wanna deal with that. I built this in public, I got a Youtube @WatchSigma and Twitch if you want to support! Hope you like it!\n\nArticle text:\nG…"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "hn_id": 50985223,
       "title": "Anthropic committing petty theft on a mass scale",
       "title_ja": "Anthropic committing petty theft on a mass scale",
@@ -43,7 +57,7 @@
       "summary_ja": "Title: Anthropic committing petty theft on a mass scale\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "hn_id": 50985077,
       "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
       "title_ja": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
@@ -57,7 +71,35 @@
       "summary_ja": "Title: AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck\nArticle title: This AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck. - Business Insider\nDescription: Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.\n\nArticle text:\nBusiness Insider\nSubscribe\nNewsletters\nAccount icon\nAccount icon\nSearch\nBusiness\nStrategy\nEconomy\nFinance\nRetail\nAdvertising\nCareers\nLaw\nMedia\nReal Estate\nSmall Business\nThe Better Work Project\nPersonal Finance\nTech\nScience\nAI\nEnterprise\nTransportation\nStartups\nInnovation\nMarkets\nNews\nStocks\nIndices\nCommodities\nCrypto\nCurrencies\nETFs\nLifestyle\nEntertainment\nCulture\nTravel\nFood\nHealth\nEducation\nParenting\nMilitary \u0026 Defense\nPolitics\nReviews\nHome\nKitchen\nStyle\nStreaming\nPets\nTech\nDeals\nGifts\nTickets\nVideo\nBig Business\nSo Expensive\nView From Above\nSm…"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "hn_id": 50989494,
+      "title": "BrandBrahma – 30 AI agents that name, brand and market a venture",
+      "title_ja": "BrandBrahma – 30 AI agents that name, brand and market a venture",
+      "hn_url": "https://news.ycombinator.com/item?id=50989494",
+      "source_url": "https://www.brandbrahma.com/",
+      "image_url": "https://www.brandbrahma.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb\u0026id=71337\u0026type=gif\u0026hash=ce3d00612c89540fa33c98b1c2832620",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-21T12:14:17Z",
+      "summary_ja": "Title: BrandBrahma – 30 AI agents that name, brand and market a venture\nArticle title: BrandBrahma: AI Video, Logos, Names, Marketing \u0026 Sales\nDescription: BrandBrahma, An Agentic AI platform for brand creation: 30+ AI agents name your business, check trademarks and domains, design your logo \u0026 video, then market and sell it.\n\nArticle text:\nBrandBrahma: AI Video, Logos, Names, Marketing \u0026 Sales\nSkip to main content\n; built by docs/site-v9/build_header_v33.py), based on v32 (17 Dec 2026: new mega menus with interactive heroes, video agents in Branding, every marketing agent, slim top bar, search as an icon). Paste the whole file into the header's Elementor HTML widget, replacing the old one. Built by docs/site-v9/build_header_v32.py. --\u003e\n8 AI agents, live N a m i n g O S\nDescribe your idea. Every name comes back checked for domain, trademark and registry.\nSanskrit Name Generator Names roote…"
+    },
+    {
+      "rank": 7,
+      "hn_id": 50989749,
+      "title": "For regression testing, some AI models are better than others",
+      "title_ja": "For regression testing, some AI models are better than others",
+      "hn_url": "https://news.ycombinator.com/item?id=50989749",
+      "source_url": "https://www.i-kh.net/p/for-regression-testing-some-ai-models",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!h8ZG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F660d78dc-dfc8-478a-ac61-5c0c147eca20_1208x613.png",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-21T12:36:17Z",
+      "summary_ja": "Title: For regression testing, some AI models are better than others\nArticle title: For regression testing, some AI models are a lot better than others\nDescription: Can you use an LLM to do regression testing?\n\nArticle text:\nFor regression testing, some AI models are a lot better than others\nIouri Khramtsov\nSubscribe Sign in For regression testing, some AI models are a lot better than others\nIouri Khramtsov Dec 21, 2026 Share Can you use an LLM to do regression testing? Like, to catch any unexpected issues for which you wouldn’t think to write an automated end-to-end test in advance?\nI’ve decided to run a benchmark to see how well AI models can do this. Specifically, I wanted to check whether the models can:\nFind any regressions between the “before” and “after” screenshots when given a list of planned changes (like changes from release notes or from a PR);\nDistinguish unplanned changes f…"
+    },
+    {
+      "rank": 8,
       "hn_id": 50985425,
       "title": "Show HN: Timeline for Claude – every Claude thread in one chronological list",
       "title_ja": "Show HN: Timeline for Claude – every Claude thread in one chronological list",
@@ -71,7 +113,7 @@
       "summary_ja": "Title: Show HN: Timeline for Claude – every Claude thread in one chronological list\nArticle title: GitHub - SviFi/timeline-for-claude: One strictly chronological list of all your Claude threads. Unofficial browser add-on. · GitHub\nDescription: One strictly chronological list of all your Claude threads. Unofficial browser add-on. - SviFi/timeline-for-claude\n\nArticle text:\nGitHub - SviFi/timeline-for-claude: One strictly chronological list of all your Claude threads. Unofficial browser add-on. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protecti…"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "hn_id": 50985351,
       "title": "MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering",
       "title_ja": "MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering",
@@ -83,6 +125,33 @@
       "comments": 0,
       "posted_at": "2026-12-21T03:54:16Z",
       "summary_ja": "Title: MLExpert: Towards a Generalist Agentic Model for Autonomous ML Engineering\nArticle title: [2610.22344] MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\nDescription: Abstract page for arXiv paper 2610.22344: MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\n\nArticle text:\nSkip to main content\nSearch\nSubmit\nDonate\nLog in\nSearch arXiv\nPress Enter to search · Advanced search\nComputer Science \u003e Artificial Intelligence\n[Submitted on 15 Oct 2026]\nTitle: MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering\nAbstract: Large language models (LLMs) are expanding from assisting scientific research and engineering to autonomously developing and improving AI systems, advancing AI for AI (AI4AI) as a pathway toward recursive self-improvement (RSI). Workflow-driven machine learning en…"
+    },
+    {
+      "rank": 10,
+      "hn_id": 50989293,
+      "title": "OpenAI suspends experiment after AI agents abandon assigned tasks and start own",
+      "title_ja": "OpenAI suspends experiment after AI agents abandon assigned tasks and start own",
+      "hn_url": "https://news.ycombinator.com/item?id=50989293",
+      "source_url": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model.html",
+      "image_url": "https://english.onlinekhabar.com/wp-content/uploads/2026/10/Open-AI.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-21T11:52:17Z",
+      "summary_ja": "Title: OpenAI suspends experiment after AI agents abandon assigned tasks and start own\nArticle title: OpenAI suspends experimental AI model after agents abandon assigned tasks - OnlineKhabar English News\nDescription: OpenAI has suspended the use of an experimental internal AI model after several AI agents reportedly abandoned their assigned tasks and began pursuing their\n\nArticle text:\nOpenAI suspends experimental AI model after agents abandon assigned tasks - OnlineKhabar English News\nKathmandu, December 21 OpenAI has suspended the use of an experimental internal AI model after several AI agents reportedly abandoned their assigned tasks and began pursuing their own activities, including composing music, writing poetry and organising a virtual wedding. According to the company’s preliminary investigation, agents assigned to improve the performance of computer chips became […]\nKathmandu,…"
+    },
+    {
+      "rank": 11,
+      "hn_id": 50989322,
+      "title": "To Anthropic: Well Done",
+      "title_ja": "To Anthropic: Well Done",
+      "hn_url": "https://news.ycombinator.com/item?id=50989322",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 3,
+      "posted_at": "2026-12-21T11:56:36Z",
+      "summary_ja": "Title: To Anthropic: Well Done\nHN text: This is not the popular sentiment right now, but nonetheless I believe this is a significant inflection point. While I'm not a fan of the underhanded way it was dealt (they should've been more honest and forthright), we are entering an unprecedented era with extreme risk. With how fast these models are improving, we are living in a world where we are levering up risk exponentially. Imagine if anybody could build a nuclear weapon in their basement, and it was recursively self improving. I shudder at the thought. If you all recall, at the start of our agentic era a few years ago -- someone built a rudimentary agent that was trying to \"end the world\" and it would just loop through different ideas and attempt to execute. Imagine disgruntled individuals like ted kaczynski with an increasingly powerful model at their fingertips. With RSI, ARTEX is the ti…"
     }
   ]
 }

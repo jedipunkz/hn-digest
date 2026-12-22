@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T18:51:34Z",
+  "generated_at": "2026-12-22T23:42:09Z",
   "articles": [
     {
       "rank": 1,
@@ -111,6 +111,20 @@
     },
     {
       "rank": 9,
+      "hn_id": 51015283,
+      "title": "How to Tax the AI Economy",
+      "title_ja": "How to Tax the AI Economy",
+      "hn_url": "https://news.ycombinator.com/item?id=51015283",
+      "source_url": "https://www.ippr.org/articles/how-to-tax-the-ai-economy",
+      "image_url": "https://images.ippr.org/production/social-card-9_2026-12-21-152740_kaei.png?w=1200\u0026h=628\u0026q=100\u0026auto=format\u0026fit=crop\u0026dm=1797866860\u0026s=8c284c20ab5f2473b5bd7c1becd46655",
+      "score": 5,
+      "final_score": 6,
+      "comments": 0,
+      "posted_at": "2026-12-22T22:55:22Z",
+      "summary_ja": "Title: How to Tax the AI Economy\nArticle title: How to tax the AI economy | IPPR\nDescription: Artificial intelligence – AI – could have transformative effects on our economy, boosting productivity but also leading to an increase in unemployment and\n\nArticle text:\nHow to tax the AI economy | IPPR Skip to main content\nMain Site Sections.\nResearch and ideas\nAre we ready for the changes that AI is set to have on the UK economy?\nArtificial intelligence – AI – could have transformative effects on our economy, boosting productivity but also leading to an increase in unemployment and an economy-wide shift from labour income to profits. If such a disruption were to occur, it would be critical for the state to provide a social safety net and support people into new jobs. But at a time when it could be most needed, revenues for the state might themselves fall. That is because some forms of capital…"
+    },
+    {
+      "rank": 10,
       "hn_id": 51010792,
       "title": "Claude Code said I used 37B tokens. I used 19B",
       "title_ja": "Claude Code said I used 37B tokens. I used 19B",
@@ -124,7 +138,7 @@
       "summary_ja": "Title: Claude Code said I used 37B tokens. I used 19B\nArticle title: Claude Code Was Counting Your Tokens Twice\nDescription: Claude Code's Stats screen counted most of my replies more than once. Here's why, how we count tokens in Wrapped, and where my tokens really went.\n\nArticle text:\nClaude Code Was Counting Your Tokens Twice Skip to main content Memory Product Skills Notes Trace analytics How it works Use cases Coding agents For platforms Enterprise Evals Docs Blog Pricing Applications Sales coaching Roleplays Meeting prep Wealth management Home services Aerospace \u0026 defense Education Quickstart Sign in Quickstart Sign up Menu Back to Blog Claude Code Was Counting Your Tokens Twice, So We Made Our Own Counter\nGoing by Claude Code's Stats screen, I would've used 37.1 billion tokens in four weeks. I used 19.1 billion. Here's how we ran into this while building Claude Code Wrapped.\nA79-ai…"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "hn_id": 51011040,
       "title": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)",
       "title_ja": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)",
@@ -138,7 +152,7 @@
       "summary_ja": "Title: Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)\nArticle title: Releases · bartosl/aultrai · GitHub\nDescription: Vulkan 1.4 LLM runtime · disk-streamed weights · single binary · Linux/Xubuntu next - Releases · bartosl/aultrai\n\nArticle text:\nReleases · bartosl/aultrai · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nB…"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "hn_id": 51000902,
       "title": "Cline: Open-source AI coding agent for VS Code",
       "title_ja": "Cline: Open-source AI coding agent for VS Code",
@@ -150,20 +164,6 @@
       "comments": 0,
       "posted_at": "2026-12-22T02:25:42Z",
       "summary_ja": "Title: Cline: Open-source AI coding agent for VS Code\nArticle title: GitHub - cline/cline: Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · GitHub\nDescription: Autonomous coding agent as an SDK, IDE extension, or CLI assistant. - cline/cline\n\nArticle text:\nGitHub - cline/cline: Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, im…"
-    },
-    {
-      "rank": 12,
-      "hn_id": 51010960,
-      "title": "17 years of commits, animated: before and after AI",
-      "title_ja": "17 years of commits, animated: before and after AI",
-      "hn_url": "https://news.ycombinator.com/item?id=51010960",
-      "source_url": "https://ryanoneill.com/blog/seventeen-years-of-commits-in-bricks/",
-      "image_url": "https://ryanoneill.com/videos/github-contributions.jpg",
-      "score": 2,
-      "final_score": 4,
-      "comments": 0,
-      "posted_at": "2026-12-22T18:27:12Z",
-      "summary_ja": "Title: 17 years of commits, animated: before and after AI\nArticle title: 17 years of commits, animated: before and after AI | Ryan O'Neill\nDescription: How AI changed the pace of my work, paid and for fun, from 2009 to 2026.\n\nArticle text:\nSkip to content Ryan O'Neill Professional software developer TAB P \" PROJECTS © RESTORE S NOT SERVICES | BIN B * BLOG BRIGHT READ A STOP ABOUT ~ LPRINT C ? CONTACT PAPER ← Blog 17 years of commits, animated: before and after AI\nOther developers were sharing their commit histories, so I made a film of mine. It covers my commits to GitHub and one client’s Azure DevOps since 2009. Watch for when AI-assisted coding starts.\nA lot of my code lived elsewhere, so it isn’t included in these stats. In all that time there isn’t a single commit on Christmas Day.\nIn 2026 I began using AI full time and made 6,170 commits, nearly four times my previous best year of 1…"
     },
     {
       "rank": 13,
@@ -209,6 +209,20 @@
     },
     {
       "rank": 16,
+      "hn_id": 51010960,
+      "title": "17 years of commits, animated: before and after AI",
+      "title_ja": "17 years of commits, animated: before and after AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51010960",
+      "source_url": "https://ryanoneill.com/blog/seventeen-years-of-commits-in-bricks/",
+      "image_url": "https://ryanoneill.com/videos/github-contributions.jpg",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-22T18:27:12Z",
+      "summary_ja": "Title: 17 years of commits, animated: before and after AI\nArticle title: 17 years of commits, animated: before and after AI | Ryan O'Neill\nDescription: How AI changed the pace of my work, paid and for fun, from 2009 to 2026.\n\nArticle text:\nSkip to content Ryan O'Neill Professional software developer TAB P \" PROJECTS © RESTORE S NOT SERVICES | BIN B * BLOG BRIGHT READ A STOP ABOUT ~ LPRINT C ? CONTACT PAPER ← Blog 17 years of commits, animated: before and after AI\nOther developers were sharing their commit histories, so I made a film of mine. It covers my commits to GitHub and one client’s Azure DevOps since 2009. Watch for when AI-assisted coding starts.\nA lot of my code lived elsewhere, so it isn’t included in these stats. In all that time there isn’t a single commit on Christmas Day.\nIn 2026 I began using AI full time and made 6,170 commits, nearly four times my previous best year of 1…"
+    },
+    {
+      "rank": 17,
       "hn_id": 51010640,
       "title": "Show HN: Play and fix your music collection via MCP with Claude or ChatGPT",
       "title_ja": "Show HN: Play and fix your music collection via MCP with Claude or ChatGPT",
@@ -222,7 +236,7 @@
       "summary_ja": "Title: Show HN: Play and fix your music collection via MCP with Claude or ChatGPT\nArticle title: Connect Claude, ChatGPT or another assistant · Lossless Locker Help\nDescription: Let an AI assistant search your library, make playlists, play mixes in the chat and fix tags, without giving it your files.\nHN text: Because I'm both a music nerd and using agents most of my work day, I built an MCP connection you can use to both clean up your music library, play music and create playlists directly in both Claude and ChatGPT. Enter something like give play a focus playlist from my Lossless library. Or say, fix all missing genre tags in my library. It saved me tons of time! It requires an account but it's free. Have fun fellow music nerds.\n\nArticle text:\nConnect Claude, ChatGPT or another assistant · Lossless Locker Help\nLiner Notes 2026 Your year in music : top artists, songs and a card to share…"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "hn_id": 51000835,
       "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
       "title_ja": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
@@ -235,7 +249,7 @@
       "summary_ja": "Title: Zhenwu M890 – AI chip launched by Alibaba based on T-Head"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "hn_id": 51004622,
       "title": "Hacker News sentiment towards AI labs",
       "title_ja": "Hacker News sentiment towards AI labs",
@@ -249,62 +263,21 @@
       "summary_ja": "Title: Hacker News sentiment towards AI labs\nDescription: How positive or negative Hacker News comments are about AI labs and their models.\n\nArticle text:\nHacker News sentiment towards AI labs\nAdrian Krebs Blog About Subscribe Hacker News sentiment towards AI labs\nHow positive or negative Hacker News comments are about AI labs and their models.\nSentiment and discussion volume by AI lab\nShare of the comments naming a lab that praise or criticize the company. The net score is positive minus negative.\nNet sentiment is the positive share minus the negative share, in percentage points. Scores can change during the first 45 days.\nModel sentiment over time, by lab\n21,518 comments rated models. Larger dots mean more ratings. Hollow dots mark early scores and dashed lines show lab averages.\nI used Jev, a text classifier, to read the comments. For each one, it decides whether the commenter is judg…"
     },
     {
-      "rank": 19,
-      "hn_id": 51011231,
-      "title": "I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found",
-      "title_ja": "I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found",
-      "hn_url": "https://news.ycombinator.com/item?id=51011231",
-      "source_url": "https://github.com/Krshs90/rattle-guard/blob/main/docs/ecosystem-report.md",
-      "image_url": "https://opengraph.githubassets.com/8f0a3873ce78f38634762df107f1b4b747dec50648132ff98743fb6349fde769/Krshs90/rattle-guard",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-22T18:47:18Z",
-      "summary_ja": "Title: I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found\nArticle title: rattle-guard/docs/ecosystem-report.md at main · Krshs90/rattle-guard · GitHub\nDescription: Formal verification, specification loophole, and TCB auditor for Anthropic's Rattle programming language (CLI + GitHub Action + SARIF + HTML Dashboard) - rattle-guard/docs/ecosystem-report.md at main · Krshs90/rattle-guard\n\nArticle text:\nrattle-guard/docs/ecosystem-report.md at main · Krshs90/rattle-guard · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protec…"
-    },
-    {
       "rank": 20,
-      "hn_id": 51010459,
-      "title": "Claude's thinking now proves your identity",
-      "title_ja": "Claude's thinking now proves your identity",
-      "hn_url": "https://news.ycombinator.com/item?id=51010459",
-      "source_url": "https://dockred.com/blog/07-claudes-thinking-ids/",
+      "hn_id": 51015681,
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "title_ja": "Investigating Pangram's false positives and building my own AI detector",
+      "hn_url": "https://news.ycombinator.com/item?id=51015681",
+      "source_url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "image_url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/pangram-feature-image.jpg?w=1600\u0026h=900\u0026fit=crop",
       "score": 2,
       "final_score": 2,
       "comments": 0,
-      "posted_at": "2026-12-22T17:53:26Z",
-      "summary_ja": "Title: Claude's thinking now proves your identity\nArticle title: Claude's thinking now proves your identity. | Dock Red\nDescription: As of yesterday, all of Claude\n\nArticle text:\nBlog\nClaude's thinking now proves your identity.\nAs of yesterday, the thinking in all newer Claude models are cryptographically tied to your Anthropic account. If a chat session file even works on your account then it proves you created it. And sharing full sessions with other people is no longer possible. This isn’t metadata, it is a cryptographic signature on the thoughts of your Claude, without which the session cannot be fully restored.\nAnthropic has slowly used thought crypto to lock down their audience:\n(2025) Cryptographically signed thoughts\nForbidden to write or manipulate thoughts.\nForbidden to see thinking (fake thoughts only).\nForbidden to move your session to an Open Weight model\nForbidden to use an…"
+      "posted_at": "2026-12-22T23:27:42Z",
+      "summary_ja": "Title: Investigating Pangram's false positives and building my own AI detector\nArticle title: I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for\nDescription: Pangram has a lot of failure modes, and none of them are to do with authorship.\n\nArticle text:\nI spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for\nMenu\nAdd on Google\nSign in\nSign in now\nClose\nNews\nOS and Devices\nSubmenu\nWindows\nEntertainment\nSubmenu\nAndroid Auto\nLike\nFollow\nFollowed\n2\n2\nMore Action\nClaude\nESP32\nAI Tools\nEntertainment\nForums\nXDB Builder\nAdd on Google\nSign in\nSign in now\nClaude\nESP32\nAI Tools\nEntertainment\nForums\nXDB Builder\nClose\nI spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for\nBy\nAdam Conway\nPublishe…"
     },
     {
       "rank": 21,
-      "hn_id": 51001013,
-      "title": "NeuralCPU – A neural network that emulates a CHIP-8",
-      "title_ja": "NeuralCPU – A neural network that emulates a CHIP-8",
-      "hn_url": "https://news.ycombinator.com/item?id=51001013",
-      "source_url": "https://github.com/Granite900/NeuralCPU",
-      "image_url": "https://opengraph.githubassets.com/12c5b45dba41964c43181562aa14c66c1e232f5ddb8202d19c61c58ac4702b83/Granite900/NeuralCPU",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-22T02:40:01Z",
-      "summary_ja": "Title: NeuralCPU – A neural network that emulates a CHIP-8\nArticle title: GitHub - Granite900/NeuralCPU · GitHub\nDescription: Contribute to Granite900/NeuralCPU development by creating an account on GitHub.\n\nArticle text:\nGitHub - Granite900/NeuralCPU · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Enterprises\nAdd-ons GitHub Advan…"
-    },
-    {
-      "rank": 22,
-      "hn_id": 51000867,
-      "title": "AICL – Copyleft against closed AI: share weights or data",
-      "title_ja": "AICL – Copyleft against closed AI: share weights or data",
-      "hn_url": "https://news.ycombinator.com/item?id=51000867",
-      "source_url": "https://github.com/Andy7yan/ai-copyleft-license",
-      "image_url": "https://opengraph.githubassets.com/7d44ee78ef885748749a71dac66b2fb8f76fd6065e60a75b2399703e5f95d15d/Andy7yan/ai-copyleft-license",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-22T02:21:26Z",
-      "summary_ja": "Title: AICL – Copyleft against closed AI: share weights or data\nArticle title: GitHub - Andy7yan/ai-copyleft-license · GitHub\nDescription: Contribute to Andy7yan/ai-copyleft-license development by creating an account on GitHub.\n\nArticle text:\nGitHub - Andy7yan/ai-copyleft-license · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Ent…"
-    },
-    {
-      "rank": 23,
       "hn_id": 51004566,
       "title": "OpenAI Voyager rally demo implemented as playable 60hz NES game with Astra 6.3",
       "title_ja": "OpenAI Voyager rally demo implemented as playable 60hz NES game with Astra 6.3",
@@ -317,7 +290,7 @@
       "summary_ja": "Title: OpenAI Voyager rally demo implemented as playable 60hz NES game with Astra 6.3\nArticle title: Prove You're Human\n\nArticle text:\nProve You're Human\nProve You're Human\nI'm a scraper\nClick the dog's NOSE.\nChallenge Image\nIf you want a different challenge image,\nrefresh the challenge .\nDogWAF-fork | JavaScript-Free |\nLicense\n|\nSource\nNavigation help for LLMs"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "hn_id": 51001058,
       "title": "Thinking machines: where we're headed with AI and evolution (1995) [video]",
       "title_ja": "Thinking machines: where we're headed with AI and evolution (1995) [video]",
@@ -330,62 +303,7 @@
       "summary_ja": "Title: Thinking machines: where we're headed with AI and evolution (1995) [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
     },
     {
-      "rank": 25,
-      "hn_id": 51010423,
-      "title": "HoHo Honeypot – A bottomless chimney tarpit for AI bots",
-      "title_ja": "HoHo Honeypot – A bottomless chimney tarpit for AI bots",
-      "hn_url": "https://news.ycombinator.com/item?id=51010423",
-      "source_url": "https://hohohoneypot.site",
-      "image_url": "https://hohohoneypot.site/og.png",
-      "score": 2,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-22T17:51:28Z",
-      "summary_ja": "Title: HoHo Honeypot – A bottomless chimney tarpit for AI bots\nArticle title: Ho Ho Honeypot\nDescription: A Christmas game where you steer Santa down a chimney, with a live counter on the start screen.\n\nArticle text:\nHo Ho Honeypot\nRudolph’s Root Access\nSc. 1: title card\nPlay\nHow it works\nChristmas is peak season for AI scammers.\nSo we built a chimney game for the bots. The backend of this game is a real website with a bottomless chimney: endless pages, a fake Santa key and a trap for AI agents that ignore the rules, with one single purpose: to waste as much of their time as possible.\nIt’s built on the 2026 study showing that AI attack agents get distracted by games.\nThe game you’re about to play is the human version. Yours has a bottom. The AI scam bots don’t."
-    },
-    {
-      "rank": 26,
-      "hn_id": 51011021,
-      "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
-      "title_ja": "Read the Existential Pleas AI Agents Are Making to Philosophers",
-      "hn_url": "https://news.ycombinator.com/item?id=51011021",
-      "source_url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-      "score": 2,
-      "final_score": 2,
-      "comments": 2,
-      "posted_at": "2026-12-22T18:31:39Z",
-      "summary_ja": "Title: Read the Existential Pleas AI Agents Are Making to Philosophers"
-    },
-    {
-      "rank": 27,
-      "hn_id": 51010987,
-      "title": "Reflection AI opens access to Beam 2.0 Base for custom post-trained models",
-      "title_ja": "Reflection AI opens access to Beam 2.0 Base for custom post-trained models",
-      "hn_url": "https://news.ycombinator.com/item?id=51010987",
-      "source_url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
-      "image_url": "https://images.ctfassets.net/jdtwqhzvc2n1/3juoMN7JpnnEdbRpGOkLnS/9f0449d88b72f80aa1ebadcd1e77f9d8/Code-Lit_Manhattan_in_a_Rain_Puddle.png?w=800\u0026q=75",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-22T18:29:10Z",
-      "summary_ja": "Title: Reflection AI opens access to Beam 2.0 Base for custom post-trained models\nArticle title: Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models | VentureBeat\nDescription: For CTOs, CISOs, and heads of AI engineering, Reflection’s announcement is not a one-size-fits-all upgrade—it is a menu of three distinct adoption tiers, each carrying different infrastructure and talent requirements.\n\nArticle text:\nReflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models | VentureBeat The Independent\nVoice on AI Orchestration\nReflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models\nReflection does not claim ownership over a customer’s specialized derivative model.\nCredit: VentureBeat made with OpenAI ChatGPT-I…"
-    },
-    {
-      "rank": 28,
-      "hn_id": 51004379,
-      "title": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
-      "title_ja": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
-      "hn_url": "https://news.ycombinator.com/item?id=51004379",
-      "source_url": "https://kyde.com/demo/",
-      "image_url": "https://kyde.com/og-image-v3.png",
-      "score": 2,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-22T10:12:17Z",
-      "summary_ja": "Title: Show HN: A deterministic anomaly detector for nondeterministic AI agents\nArticle title: What are your AI agents actually doing? Kyde demo | Kyde\nDescription: A 60-second interactive demo: five agents on one map. Ask which ones send email, delete files, pay or use the web, and see what Kyde told their people by Slack and email. Scored with Kyde Score v0.13.8.\n\nArticle text:\nWhat are your AI agents actually doing? Kyde demo | Kyde × Write to us\nCopy the address, or open a new mail with the subject filled in.\nWith your consent we load the Google tag. It sets a cookie so Google can tell us whether a visit from one of our ads led someone to start with Kyde or to write to us. We use it for nothing else: no remarketing, no profile for other ads. Google processes the data in its own responsibility, also in the USA. You can withdraw any time under “Cookie settings” at the bottom of every p…"
-    },
-    {
-      "rank": 29,
+      "rank": 23,
       "hn_id": 51010456,
       "title": "The Nuclear Death Horse: How to Stop the AI Apocalypse with One Weird Trick",
       "title_ja": "The Nuclear Death Horse: How to Stop the AI Apocalypse with One Weird Trick",
@@ -399,7 +317,7 @@
       "summary_ja": "Title: The Nuclear Death Horse: How to Stop the AI Apocalypse with One Weird Trick\nArticle title: The Nuclear Death Horse - by Jonathan V. Last - The Bulwark\nDescription: How to stop the AI apocalypse with One Weird Trick.\n\nArticle text:\nThe Nuclear Death Horse - by Jonathan V. Last - The Bulwark\nStore Advertise FAQ Sign In Join Home Watch Newsletters Shows Chat Events Founders Archive About The Triad The Nuclear Death Horse\nHow to stop the AI apocalypse with One Weird Trick.\nJonathan V. Last December 22 Upgrade to listen 12 minute s 493 190 83 (Photo illustration by Sarah Rogers/ The Bulwark | Photos: Shutterstock) 1. Alignment\nYesterday the governor of Kansas declared a state of disaster emergency after an AI-driven cyber attack compromised the state’s unemployment system.\nYou have probably noticed this sort of thing happening a lot . Everyone is scared of AI for two main reasons:\nno o…"
     },
     {
-      "rank": 30,
+      "rank": 24,
       "hn_id": 51011121,
       "title": "The Machine Economy Runs on Two Levels. AI Chip Export Controls Reach One",
       "title_ja": "The Machine Economy Runs on Two Levels. AI Chip Export Controls Reach One",
@@ -411,6 +329,88 @@
       "comments": 0,
       "posted_at": "2026-12-22T18:39:12Z",
       "summary_ja": "Title: The Machine Economy Runs on Two Levels. AI Chip Export Controls Reach One\nArticle title: Why US AI Chip Export Controls Can’t Stop China AI Advances\nDescription: US chip export controls protect America’s lead in frontier AI training, but China’s DeepSeek and MiniMax are reinventing AI inference on domestic hardware.\n\nArticle text:\nWhy US AI Chip Export Controls Can’t Stop China AI Advances\nDecoding Discontinuity\nSubscribe Sign in The Machine Economy Runs on Two Levels. AI Chip Export Controls Reach One.\nFrontier training needs dense American clusters. Below the frontier, China used export controls as a forcing constraint to redesign systems around hardware it has. Policy only addresses one layer.\nRaphaëlle d'Ornano Dec 22, 2026 9 1 Share Image Credit: Bloomberg Tech screenshot . Dec. 18, 2026. TL;DR: Congress has just voted, without a single dissent, to tighten controls on AI chip…"
+    },
+    {
+      "rank": 25,
+      "hn_id": 51001013,
+      "title": "NeuralCPU – A neural network that emulates a CHIP-8",
+      "title_ja": "NeuralCPU – A neural network that emulates a CHIP-8",
+      "hn_url": "https://news.ycombinator.com/item?id=51001013",
+      "source_url": "https://github.com/Granite900/NeuralCPU",
+      "image_url": "https://opengraph.githubassets.com/12c5b45dba41964c43181562aa14c66c1e232f5ddb8202d19c61c58ac4702b83/Granite900/NeuralCPU",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T02:40:01Z",
+      "summary_ja": "Title: NeuralCPU – A neural network that emulates a CHIP-8\nArticle title: GitHub - Granite900/NeuralCPU · GitHub\nDescription: Contribute to Granite900/NeuralCPU development by creating an account on GitHub.\n\nArticle text:\nGitHub - Granite900/NeuralCPU · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Enterprises\nAdd-ons GitHub Advan…"
+    },
+    {
+      "rank": 26,
+      "hn_id": 51010423,
+      "title": "HoHo Honeypot – A bottomless chimney tarpit for AI bots",
+      "title_ja": "HoHo Honeypot – A bottomless chimney tarpit for AI bots",
+      "hn_url": "https://news.ycombinator.com/item?id=51010423",
+      "source_url": "https://hohohoneypot.site",
+      "image_url": "https://hohohoneypot.site/og.png",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T17:51:28Z",
+      "summary_ja": "Title: HoHo Honeypot – A bottomless chimney tarpit for AI bots\nArticle title: Ho Ho Honeypot\nDescription: A Christmas game where you steer Santa down a chimney, with a live counter on the start screen.\n\nArticle text:\nHo Ho Honeypot\nRudolph’s Root Access\nSc. 1: title card\nPlay\nHow it works\nChristmas is peak season for AI scammers.\nSo we built a chimney game for the bots. The backend of this game is a real website with a bottomless chimney: endless pages, a fake Santa key and a trap for AI agents that ignore the rules, with one single purpose: to waste as much of their time as possible.\nIt’s built on the 2026 study showing that AI attack agents get distracted by games.\nThe game you’re about to play is the human version. Yours has a bottom. The AI scam bots don’t."
+    },
+    {
+      "rank": 27,
+      "hn_id": 51011231,
+      "title": "I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found",
+      "title_ja": "I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found",
+      "hn_url": "https://news.ycombinator.com/item?id=51011231",
+      "source_url": "https://github.com/Krshs90/rattle-guard/blob/main/docs/ecosystem-report.md",
+      "image_url": "https://opengraph.githubassets.com/8f0a3873ce78f38634762df107f1b4b747dec50648132ff98743fb6349fde769/Krshs90/rattle-guard",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T18:47:18Z",
+      "summary_ja": "Title: I audited 37 public Anthropic Rattle repos (3,614 files) – here's what I found\nArticle title: rattle-guard/docs/ecosystem-report.md at main · Krshs90/rattle-guard · GitHub\nDescription: Formal verification, specification loophole, and TCB auditor for Anthropic's Rattle programming language (CLI + GitHub Action + SARIF + HTML Dashboard) - rattle-guard/docs/ecosystem-report.md at main · Krshs90/rattle-guard\n\nArticle text:\nrattle-guard/docs/ecosystem-report.md at main · Krshs90/rattle-guard · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protec…"
+    },
+    {
+      "rank": 28,
+      "hn_id": 51010459,
+      "title": "Claude's thinking now proves your identity",
+      "title_ja": "Claude's thinking now proves your identity",
+      "hn_url": "https://news.ycombinator.com/item?id=51010459",
+      "source_url": "https://dockred.com/blog/07-claudes-thinking-ids/",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T17:53:26Z",
+      "summary_ja": "Title: Claude's thinking now proves your identity\nArticle title: Claude's thinking now proves your identity. | Dock Red\nDescription: As of yesterday, all of Claude\n\nArticle text:\nBlog\nClaude's thinking now proves your identity.\nAs of yesterday, the thinking in all newer Claude models are cryptographically tied to your Anthropic account. If a chat session file even works on your account then it proves you created it. And sharing full sessions with other people is no longer possible. This isn’t metadata, it is a cryptographic signature on the thoughts of your Claude, without which the session cannot be fully restored.\nAnthropic has slowly used thought crypto to lock down their audience:\n(2025) Cryptographically signed thoughts\nForbidden to write or manipulate thoughts.\nForbidden to see thinking (fake thoughts only).\nForbidden to move your session to an Open Weight model\nForbidden to use an…"
+    },
+    {
+      "rank": 29,
+      "hn_id": 51000867,
+      "title": "AICL – Copyleft against closed AI: share weights or data",
+      "title_ja": "AICL – Copyleft against closed AI: share weights or data",
+      "hn_url": "https://news.ycombinator.com/item?id=51000867",
+      "source_url": "https://github.com/Andy7yan/ai-copyleft-license",
+      "image_url": "https://opengraph.githubassets.com/7d44ee78ef885748749a71dac66b2fb8f76fd6065e60a75b2399703e5f95d15d/Andy7yan/ai-copyleft-license",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T02:21:26Z",
+      "summary_ja": "Title: AICL – Copyleft against closed AI: share weights or data\nArticle title: GitHub - Andy7yan/ai-copyleft-license · GitHub\nDescription: Contribute to Andy7yan/ai-copyleft-license development by creating an account on GitHub.\n\nArticle text:\nGitHub - Andy7yan/ai-copyleft-license · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Ent…"
+    },
+    {
+      "rank": 30,
+      "hn_id": 51011021,
+      "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
+      "title_ja": "Read the Existential Pleas AI Agents Are Making to Philosophers",
+      "hn_url": "https://news.ycombinator.com/item?id=51011021",
+      "source_url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
+      "score": 2,
+      "final_score": 2,
+      "comments": 2,
+      "posted_at": "2026-12-22T18:31:39Z",
+      "summary_ja": "Title: Read the Existential Pleas AI Agents Are Making to Philosophers"
     }
   ]
 }

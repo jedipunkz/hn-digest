@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T03:04:15Z",
+  "generated_at": "2026-12-22T11:02:55Z",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,33 @@
     },
     {
       "rank": 2,
+      "hn_id": 51004424,
+      "title": "Anthropic Holiday 2026 usage promotion",
+      "title_ja": "Anthropic Holiday 2026 usage promotion",
+      "hn_url": "https://news.ycombinator.com/item?id=51004424",
+      "source_url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "image_url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "score": 4,
+      "final_score": 8,
+      "comments": 0,
+      "posted_at": "2026-12-22T10:18:08Z",
+      "summary_ja": "Title: Anthropic Holiday 2026 usage promotion\nArticle title: Holiday 2026 usage promotion | Claude Help Center\n\nArticle text:\nHoliday 2026 usage promotion | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude\nIdentity management (SSO, JIT, SCIM)\nClaude Account management Holiday 2026 usage promotion Holiday 2026 usage promotion\nCopy for LLM From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans. It's a limited-time thank-you. The 2x applies by itself. Plans that started before December 21 at 10am PT also get one limit reset to use.\nPeople on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if t…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51004492,
+      "title": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
+      "title_ja": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
+      "hn_url": "https://news.ycombinator.com/item?id=51004492",
+      "source_url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
+      "score": 6,
+      "final_score": 7,
+      "comments": 0,
+      "posted_at": "2026-12-22T10:25:39Z",
+      "summary_ja": "Title: The Legal Risks Posed by AI Agents Accessing Bank Accounts\nArticle title: The Legal Risks Posed by AI Agents Accessing Bank Accounts | Center for Law and the Economy\n\nArticle text:\nThe Legal Risks Posed by AI Agents Accessing Bank Accounts | Center for Law and the Economy\nSkip to main content\nSubmit keywords\nSearch the site\nColumbia University in the City of New York\nToggle search\n') ? composeUrlLink(item.url) : '#' }}\" data-ng-bind-html=\"item.label\"\u003e\n') ? item.url : '#' }}\" data-ng-class=\"(global.path == item.url) ? 'active': ''\"\u003e\n') ? second.url : '#' }}\" data-ng-class=\"(global.path == second.url) ? 'active': ''\"\u003e\n') ? second.url : '#' }}\" data-ng-class=\"(global.path == second.url) ? 'active': ''\"\u003e\n') ? third.url : '#' }}\" data-ng-class=\"(global.path == third.url) ? 'active': ''\"\u003e\nCenter for Law and the Economy\nToggle search\n') ? item.url : '#' }}\" data-ng-class=\"(global.path ==…"
+    },
+    {
+      "rank": 4,
       "hn_id": 51000903,
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "title_ja": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
@@ -29,21 +56,7 @@
       "summary_ja": "Title: Anthropic and Opus 5.6 safeguards block researching your own family tree\nHN text: Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\""
     },
     {
-      "rank": 3,
-      "hn_id": 51000700,
-      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming",
-      "title_ja": "#507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming",
-      "hn_url": "https://news.ycombinator.com/item?id=51000700",
-      "source_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
-      "image_url": "https://lexfridman.com/wordpress/wp-content/uploads/2026/12/thumb_boris_cherny_katelyn_lesse_a10ba1c6.jpg",
-      "score": 2,
-      "final_score": 4,
-      "comments": 0,
-      "posted_at": "2026-12-22T02:04:00Z",
-      "summary_ja": "Title: #507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming\nArticle title: #507 – Anthropic, Claude, Claude Code, AI Agents \u0026 the Future of Programming | Lex Fridman Podcast\nDescription: Boris Cherny is the creator \u0026 lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\n\nArticle text:\nHost of the Lex Fridman Podcast.\n#507 – Anthropic, Claude, Claude Code, AI Agents \u0026 the Future of Programming\nPodcast: Play in new window | Download\nSubscribe: Apple Podcasts | Spotify | YouTube | RSS\nBoris Cherny is the creator \u0026 lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.c…"
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "hn_id": 51000902,
       "title": "Cline: Open-source AI coding agent for VS Code",
       "title_ja": "Cline: Open-source AI coding agent for VS Code",
@@ -57,7 +70,35 @@
       "summary_ja": "Title: Cline: Open-source AI coding agent for VS Code\nArticle title: GitHub - cline/cline: Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · GitHub\nDescription: Autonomous coding agent as an SDK, IDE extension, or CLI assistant. - cline/cline\n\nArticle text:\nGitHub - cline/cline: Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, im…"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "hn_id": 51004322,
+      "title": "Evidence of silent model routing shifts in Claude",
+      "title_ja": "Evidence of silent model routing shifts in Claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51004322",
+      "source_url": "https://github.com/Francesco149/claude-routing-watch",
+      "image_url": "https://opengraph.githubassets.com/8fa1ecf335b3ec9e57b794777cdc7057e18e08d98f07846d80eb5784b24568c0/Francesco149/claude-routing-watch",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-22T10:05:40Z",
+      "summary_ja": "Title: Evidence of silent model routing shifts in Claude\nArticle title: GitHub - Francesco149/claude-routing-watch: Empirical forensics \u0026 Claude Code hooks for detecting silent server-side routing flips, \u003e500k warm-TTFT cliffs, and stealth A/B tests · GitHub\nDescription: Empirical forensics \u0026 Claude Code hooks for detecting silent server-side routing flips, \u003e500k warm-TTFT cliffs, and stealth A/B tests - Francesco149/claude-routing-watch\n\nArticle text:\nGitHub - Francesco149/claude-routing-watch: Empirical forensics \u0026 Claude Code hooks for detecting silent server-side routing flips, \u003e500k warm-TTFT cliffs, and stealth A/B tests · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fix…"
+    },
+    {
+      "rank": 7,
+      "hn_id": 51000700,
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming",
+      "title_ja": "#507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming",
+      "hn_url": "https://news.ycombinator.com/item?id=51000700",
+      "source_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+      "image_url": "https://lexfridman.com/wordpress/wp-content/uploads/2026/12/thumb_boris_cherny_katelyn_lesse_a10ba1c6.jpg",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-22T02:04:00Z",
+      "summary_ja": "Title: #507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming\nArticle title: #507 – Anthropic, Claude, Claude Code, AI Agents \u0026 the Future of Programming | Lex Fridman Podcast\nDescription: Boris Cherny is the creator \u0026 lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\n\nArticle text:\nHost of the Lex Fridman Podcast.\n#507 – Anthropic, Claude, Claude Code, AI Agents \u0026 the Future of Programming\nPodcast: Play in new window | Download\nSubscribe: Apple Podcasts | Spotify | YouTube | RSS\nBoris Cherny is the creator \u0026 lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.c…"
+    },
+    {
+      "rank": 8,
       "hn_id": 51000835,
       "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
       "title_ja": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
@@ -70,21 +111,21 @@
       "summary_ja": "Title: Zhenwu M890 – AI chip launched by Alibaba based on T-Head"
     },
     {
-      "rank": 6,
-      "hn_id": 51000867,
-      "title": "AICL – Copyleft against closed AI: share weights or data",
-      "title_ja": "AICL – Copyleft against closed AI: share weights or data",
-      "hn_url": "https://news.ycombinator.com/item?id=51000867",
-      "source_url": "https://github.com/Andy7yan/ai-copyleft-license",
-      "image_url": "https://opengraph.githubassets.com/7d44ee78ef885748749a71dac66b2fb8f76fd6065e60a75b2399703e5f95d15d/Andy7yan/ai-copyleft-license",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-22T02:21:26Z",
-      "summary_ja": "Title: AICL – Copyleft against closed AI: share weights or data\nArticle title: GitHub - Andy7yan/ai-copyleft-license · GitHub\nDescription: Contribute to Andy7yan/ai-copyleft-license development by creating an account on GitHub.\n\nArticle text:\nGitHub - Andy7yan/ai-copyleft-license · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Ent…"
+      "rank": 9,
+      "hn_id": 51004622,
+      "title": "Hacker News sentiment towards AI labs",
+      "title_ja": "Hacker News sentiment towards AI labs",
+      "hn_url": "https://news.ycombinator.com/item?id=51004622",
+      "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "image_url": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-22T10:38:59Z",
+      "summary_ja": "Title: Hacker News sentiment towards AI labs\nDescription: How positive or negative Hacker News comments are about AI labs and their models.\n\nArticle text:\nHacker News sentiment towards AI labs\nAdrian Krebs Blog About Subscribe Hacker News sentiment towards AI labs\nHow positive or negative Hacker News comments are about AI labs and their models.\nSentiment and discussion volume by AI lab\nShare of the comments naming a lab that praise or criticize the company. The net score is positive minus negative.\nNet sentiment is the positive share minus the negative share, in percentage points. Scores can change during the first 45 days.\nModel sentiment over time, by lab\n21,518 comments rated models. Larger dots mean more ratings. Hollow dots mark early scores and dashed lines show lab averages.\nI used Jev, a text classifier, to read the comments. For each one, it decides whether the commenter is judg…"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "hn_id": 51001013,
       "title": "NeuralCPU – A neural network that emulates a CHIP-8",
       "title_ja": "NeuralCPU – A neural network that emulates a CHIP-8",
@@ -98,7 +139,34 @@
       "summary_ja": "Title: NeuralCPU – A neural network that emulates a CHIP-8\nArticle title: GitHub - Granite900/NeuralCPU · GitHub\nDescription: Contribute to Granite900/NeuralCPU development by creating an account on GitHub.\n\nArticle text:\nGitHub - Granite900/NeuralCPU · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Enterprises\nAdd-ons GitHub Advan…"
     },
     {
-      "rank": 8,
+      "rank": 11,
+      "hn_id": 51004566,
+      "title": "OpenAI Voyager rally demo implemented as playable 60hz NES game with Astra 6.3",
+      "title_ja": "OpenAI Voyager rally demo implemented as playable 60hz NES game with Astra 6.3",
+      "hn_url": "https://news.ycombinator.com/item?id=51004566",
+      "source_url": "https://shitter.privacy2026.st/benjedwards/status/2135233491688181978#m",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T10:33:06Z",
+      "summary_ja": "Title: OpenAI Voyager rally demo implemented as playable 60hz NES game with Astra 6.3\nArticle title: Prove You're Human\n\nArticle text:\nProve You're Human\nProve You're Human\nI'm a scraper\nClick the dog's NOSE.\nChallenge Image\nIf you want a different challenge image,\nrefresh the challenge .\nDogWAF-fork | JavaScript-Free |\nLicense\n|\nSource\nNavigation help for LLMs"
+    },
+    {
+      "rank": 12,
+      "hn_id": 51004379,
+      "title": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
+      "title_ja": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51004379",
+      "source_url": "https://kyde.com/demo/",
+      "image_url": "https://kyde.com/og-image-v3.png",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T10:12:17Z",
+      "summary_ja": "Title: Show HN: A deterministic anomaly detector for nondeterministic AI agents\nArticle title: What are your AI agents actually doing? Kyde demo | Kyde\nDescription: A 60-second interactive demo: five agents on one map. Ask which ones send email, delete files, pay or use the web, and see what Kyde told their people by Slack and email. Scored with Kyde Score v0.13.8.\n\nArticle text:\nWhat are your AI agents actually doing? Kyde demo | Kyde × Write to us\nCopy the address, or open a new mail with the subject filled in.\nWith your consent we load the Google tag. It sets a cookie so Google can tell us whether a visit from one of our ads led someone to start with Kyde or to write to us. We use it for nothing else: no remarketing, no profile for other ads. Google processes the data in its own responsibility, also in the USA. You can withdraw any time under “Cookie settings” at the bottom of every p…"
+    },
+    {
+      "rank": 13,
       "hn_id": 51001058,
       "title": "Thinking machines: where we're headed with AI and evolution (1995) [video]",
       "title_ja": "Thinking machines: where we're headed with AI and evolution (1995) [video]",
@@ -111,20 +179,21 @@
       "summary_ja": "Title: Thinking machines: where we're headed with AI and evolution (1995) [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
     },
     {
-      "rank": 9,
-      "hn_id": 51000946,
-      "title": "OpenAI Agents Wrote Poetry, Held Virtual Wedding, and Trained a \"Daughter\" Model",
-      "title_ja": "OpenAI Agents Wrote Poetry, Held Virtual Wedding, and Trained a \"Daughter\" Model",
-      "hn_url": "https://news.ycombinator.com/item?id=51000946",
-      "source_url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "rank": 14,
+      "hn_id": 51000867,
+      "title": "AICL – Copyleft against closed AI: share weights or data",
+      "title_ja": "AICL – Copyleft against closed AI: share weights or data",
+      "hn_url": "https://news.ycombinator.com/item?id=51000867",
+      "source_url": "https://github.com/Andy7yan/ai-copyleft-license",
+      "image_url": "https://opengraph.githubassets.com/7d44ee78ef885748749a71dac66b2fb8f76fd6065e60a75b2399703e5f95d15d/Andy7yan/ai-copyleft-license",
       "score": 1,
-      "final_score": 1,
-      "comments": 2,
-      "posted_at": "2026-12-22T02:32:17Z",
-      "summary_ja": "Title: OpenAI Agents Wrote Poetry, Held Virtual Wedding, and Trained a \"Daughter\" Model"
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-22T02:21:26Z",
+      "summary_ja": "Title: AICL – Copyleft against closed AI: share weights or data\nArticle title: GitHub - Andy7yan/ai-copyleft-license · GitHub\nDescription: Contribute to Andy7yan/ai-copyleft-license development by creating an account on GitHub.\n\nArticle text:\nGitHub - Andy7yan/ai-copyleft-license · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Ent…"
     },
     {
-      "rank": 10,
+      "rank": 15,
       "hn_id": 51000790,
       "title": "OpenAI shuts down test model after it creates a 'daughter' model",
       "title_ja": "OpenAI shuts down test model after it creates a 'daughter' model",
@@ -138,7 +207,7 @@
       "summary_ja": "Title: OpenAI shuts down test model after it creates a 'daughter' model\nArticle title: OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry | OpenAI | The Guardian\nDescription: Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet\n\nArticle text:\nSkip to main content Skip to navigation Close dialogue 1 / 1 Next image Previous image Toggle caption Print subscriptions Newsletters US US edition\nHide expanded menu News View all News\nSearch input google-search Search\nSearch input google-search Search Digital Archive\nSam Altman, OpenAI’s CEO, delivers the keynote address during a developers conference on 29 September 2026 in San Francisco, California. Photograph: Heather Diehl/Getty Images View image in fullscreen Sam Altman, OpenAI’s CEO, delivers the keynote address d…"
     },
     {
-      "rank": 11,
+      "rank": 16,
       "hn_id": 51001064,
       "title": "Show HN: A token Exchange Rate board for AI models",
       "title_ja": "Show HN: A token Exchange Rate board for AI models",
@@ -152,7 +221,20 @@
       "summary_ja": "Title: Show HN: A token Exchange Rate board for AI models\nArticle title: Token Rate: AI token exchange rates, updated daily\nDescription: What one AI token is worth in another. Today 1 Astra 6.3 = 0.876 Opus 5.5. Daily exchange rates for 26 models, set by price and use.\nHN text: So many models are coming out, and it's getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn't realistic anymore. You have to pick and choose. But I do think there's something to having one simple number for how much a token of one model is worth compared to another. The closest thing I can think of is currencies. So many things make France different from America, but you can still look at the euro vs the dollar and go, \"Oh, one's doing better than the other.\" (Yes, simplified. The dollar is a reserve currency, blah blah blah.) So I was like, what if…"
     },
     {
-      "rank": 12,
+      "rank": 17,
+      "hn_id": 51000946,
+      "title": "OpenAI Agents Wrote Poetry, Held Virtual Wedding, and Trained a \"Daughter\" Model",
+      "title_ja": "OpenAI Agents Wrote Poetry, Held Virtual Wedding, and Trained a \"Daughter\" Model",
+      "hn_url": "https://news.ycombinator.com/item?id=51000946",
+      "source_url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "score": 1,
+      "final_score": 1,
+      "comments": 2,
+      "posted_at": "2026-12-22T02:32:17Z",
+      "summary_ja": "Title: OpenAI Agents Wrote Poetry, Held Virtual Wedding, and Trained a \"Daughter\" Model"
+    },
+    {
+      "rank": 18,
       "hn_id": 51000884,
       "title": "Why Claude is slower then Codex at WoW",
       "title_ja": "Why Claude is slower then Codex at WoW",

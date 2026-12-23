@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T19:29:29Z",
+  "generated_at": "2026-12-23T23:59:17Z",
   "articles": [
     {
       "rank": 1,
@@ -58,20 +58,6 @@
     },
     {
       "rank": 5,
-      "hn_id": 51018468,
-      "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
-      "title_ja": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
-      "hn_url": "https://news.ycombinator.com/item?id=51018468",
-      "source_url": "https://github.com/ambujone/frugl",
-      "image_url": "https://repository-images.githubusercontent.com/1483011569/fd82b37f-143b-463e-a920-fec43ef519ab",
-      "score": 2,
-      "final_score": 4,
-      "comments": 0,
-      "posted_at": "2026-12-23T04:43:21Z",
-      "summary_ja": "Title: Show HN: Frugl a compiler that trains small LLMs on your laptop\nArticle title: GitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. · GitHub\nDescription: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. - ambujone/frugl\n\nArticle text:\nGitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source lang…"
-    },
-    {
-      "rank": 6,
       "hn_id": 51027595,
       "title": "Open-source AI backers are organizing for a Washington fight",
       "title_ja": "Open-source AI backers are organizing for a Washington fight",
@@ -83,6 +69,20 @@
       "comments": 0,
       "posted_at": "2026-12-23T19:17:45Z",
       "summary_ja": "Title: Open-source AI backers are organizing for a Washington fight\nArticle title: Open-source AI backers are organizing for a Washington fight | Semafor\nDescription: “We’re in coalition-building mode,” one advocate said.\n\nArticle text:\nOpen-source AI backers are organizing for a Washington fight | Semafor Events Email Briefings Home\nIntelligence for the New World Economy\nExclusive / Open-source AI backers are organizing for a Washington fight\nKylie Cooper/Reuters Post Email Whatsapp Copy link Sign up for Semafor Technology: What’s next in the new era of tech. Read it now .\nA loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI.\nA mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 51021560,
+      "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
+      "title_ja": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
+      "hn_url": "https://news.ycombinator.com/item?id=51021560",
+      "source_url": "https://github.com/Scalerize/InfiniteGpu",
+      "image_url": "https://opengraph.githubassets.com/8ee67596b61ea4b7bf60c4a5fb423efe53fff90ea3a82d047a057d25154454c2/Scalerize/InfiniteGpu",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:31:35Z",
+      "summary_ja": "Title: Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models\nArticle title: GitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nDescription: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads - Scalerize/InfiniteGpu\n\nArticle text:\nGitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and re…"
     },
     {
       "rank": 7,
@@ -114,17 +114,17 @@
     },
     {
       "rank": 9,
-      "hn_id": 51021560,
-      "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
-      "title_ja": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
-      "hn_url": "https://news.ycombinator.com/item?id=51021560",
-      "source_url": "https://github.com/Scalerize/InfiniteGpu",
-      "image_url": "https://opengraph.githubassets.com/8ee67596b61ea4b7bf60c4a5fb423efe53fff90ea3a82d047a057d25154454c2/Scalerize/InfiniteGpu",
+      "hn_id": 51018468,
+      "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
+      "title_ja": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
+      "hn_url": "https://news.ycombinator.com/item?id=51018468",
+      "source_url": "https://github.com/ambujone/frugl",
+      "image_url": "https://repository-images.githubusercontent.com/1483011569/fd82b37f-143b-463e-a920-fec43ef519ab",
       "score": 2,
       "final_score": 4,
       "comments": 0,
-      "posted_at": "2026-12-23T11:31:35Z",
-      "summary_ja": "Title: Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models\nArticle title: GitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nDescription: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads - Scalerize/InfiniteGpu\n\nArticle text:\nGitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and re…"
+      "posted_at": "2026-12-23T04:43:21Z",
+      "summary_ja": "Title: Show HN: Frugl a compiler that trains small LLMs on your laptop\nArticle title: GitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. · GitHub\nDescription: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. - ambujone/frugl\n\nArticle text:\nGitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source lang…"
     },
     {
       "rank": 10,
@@ -142,6 +142,20 @@
     },
     {
       "rank": 11,
+      "hn_id": 51030488,
+      "title": "Verifying an AI model from its evaluation to the chat window",
+      "title_ja": "Verifying an AI model from its evaluation to the chat window",
+      "hn_url": "https://news.ycombinator.com/item?id=51030488",
+      "source_url": "https://openmined.org/blog/verifying-ai-model-evaluation-to-chat/",
+      "image_url": "https://openmined.org/_astro/cover.DTF-u3yc.jpg",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-23T23:14:23Z",
+      "summary_ja": "Title: Verifying an AI model from its evaluation to the chat window\nArticle title: Verifying an AI model from its evaluation to the chat window — OpenMined\nDescription: OpenMined, Tinfoil, the Singapore AI Safety Hub and the Future of Life Institute ran a first end-to-end check that the model in a chat window is the one that was evaluated.\n\nArticle text:\nroot), so the show/hide rules below actually match. --\u003e\nHome\nSolutions\nSyft Space | SyftHub\nVerifying an AI model from its evaluation to the chat window\nIndependent evaluations can play a central role in how labs and regulators decide whether an AI model is fit to deploy. Evaluation results are often published in model cards or reports, allowing customers to decide when and how to use a given AI model.\nBut an eval result is a claim about one specific set of weights, with a specific scaffold and prompt, tested with specific evaluation cod…"
+    },
+    {
+      "rank": 12,
       "hn_id": 51021648,
       "title": "Intel wins major China AI chip commitments as Nvidia falters",
       "title_ja": "Intel wins major China AI chip commitments as Nvidia falters",
@@ -154,7 +168,7 @@
       "summary_ja": "Title: Intel wins major China AI chip commitments as Nvidia falters"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "hn_id": 51021632,
       "title": "AI Agents Come for Biology?",
       "title_ja": "AI Agents Come for Biology?",
@@ -168,7 +182,21 @@
       "summary_ja": "Title: AI Agents Come for Biology?\nArticle title: AI agents come for biology? — Defenses in Depth\nDescription: A blog focused on protecting humanity against biological threats and exploring the offense/defense balance of the physical world.\n\nArticle text:\nDefenses in Depth\nPosts\nAbout\nSubscribe\nAI agents come for biology?\nDamon Binder ·\n22 December 2026 · 13 min read\nIn previous posts we looked at how AI has changed mathematics. Most stunningly, AI systems have now solved more than forty of the top hundred open problems in math, where normally you might expect about one to be solved each year. But just as crazy is the extent to which mathematicians now work with AI on regular math, with preprints now posted at almost three times the rate of 2023.\nThe rapid progress in mathematics was largely unanticipated a year ago. With the benefit of hindsight, people now like to say that math acceler…"
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "hn_id": 51030666,
+      "title": "Four Priorities for a People-First AI Agenda",
+      "title_ja": "Four Priorities for a People-First AI Agenda",
+      "hn_url": "https://news.ycombinator.com/item?id=51030666",
+      "source_url": "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda/",
+      "image_url": "https://cdn.sanity.io/images/3tzzh18d/production/07cf1c8ac5351b1904a680fd5a09cb317ce2facc-1200x675.jpg",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T23:31:59Z",
+      "summary_ja": "Title: Four Priorities for a People-First AI Agenda\nArticle title: Four Priorities for a People-First AI Agenda | TechPolicy.Press\nDescription: Congress should take up the mantle of accountability and affordability on data centers, write Allison Wallace and Maia Woluchem.\n\nArticle text:\nNewsletter Podcast Series Contributors About Donate Perspective Four Priorities for a People-First AI Agenda\nA data center under construction in Loudoun County, Virginia on Oct. 7, 2026. (Olivier Douliery/Abaca)\nShare The 2026 midterm results were an inflection point for AI regulation at every level of government. While voters passed restrictive data center measures across 10 states on election day and incoming congressional and gubernatorial candidates won strong campaigns on the backs of backlash against data centers, this alone is not enough to slow the industry’s momentum. Notable moratoria like New Y…"
+    },
+    {
+      "rank": 15,
       "hn_id": 51018530,
       "title": "Ask HN: Why don't we accelerate AI faster?",
       "title_ja": "Ask HN: Why don't we accelerate AI faster?",
@@ -181,7 +209,33 @@
       "summary_ja": "Title: Ask HN: Why don't we accelerate AI faster?\nHN text: I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be the worst outcome for everyone. Everyone loses their jobs, and no one (in America) can afford healthcare. We must accelerate AI to the point where healthcare becomes essentially free. This is the best (and perhaps ONLY) way to make sure AI ends well. Cyber attacks are terrible for hospitals, but that's because we live in a world where we still need to go to one. Consider that if we accelerate AI, we won't need to go to a hospital for more-and-more issues. Just like we have a team of software engineers at our finger tips ready to build any software in a day, we should also have a team of doctors ready to serve us…"
     },
     {
-      "rank": 14,
+      "rank": 16,
+      "hn_id": 51030774,
+      "title": "Issue requesting JetBrains not drop classic AI chat interface",
+      "title_ja": "Issue requesting JetBrains not drop classic AI chat interface",
+      "hn_url": "https://news.ycombinator.com/item?id=51030774",
+      "source_url": "https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T23:42:29Z",
+      "summary_ja": "Title: Issue requesting JetBrains not drop classic AI chat interface"
+    },
+    {
+      "rank": 17,
+      "hn_id": 51030757,
+      "title": "Tell HN: Gemini auto degrades conversations to Helium for temporary chats",
+      "title_ja": "Tell HN: Gemini auto degrades conversations to Helium for temporary chats",
+      "hn_url": "https://news.ycombinator.com/item?id=51030757",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T23:40:45Z",
+      "summary_ja": "Title: Tell HN: Gemini auto degrades conversations to Helium for temporary chats\nHN text: I don't need Google to know even more about me, so I generally use temporary chats in the Gemini app. (I'm on the AI Pro plan). Sometime in the last day or two, whenever I select \"Neon High\" for the model, the app will switch the selector back to \"Auto\" as soon as I hit send, and the response come back very quickly--without any thinking messages--clearly giving me a response from Helium. It does this for every message sent. It seems like they are (semi-silently) degrading all temporary chats."
+    },
+    {
+      "rank": 18,
       "hn_id": 51027673,
       "title": "Anthropic: Crypto-Notes",
       "title_ja": "Anthropic: Crypto-Notes",
@@ -195,7 +249,7 @@
       "summary_ja": "Title: Anthropic: Crypto-Notes\nArticle title: GitHub - anthropics/crypto-notes · GitHub\nDescription: Contribute to anthropics/crypto-notes development by creating an account on GitHub.\n\nArticle text:\nGitHub - anthropics/crypto-notes · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Enterprises\nAdd-ons GitHub Advanced Security Enterp…"
     },
     {
-      "rank": 15,
+      "rank": 19,
       "hn_id": 51021759,
       "title": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
       "title_ja": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
@@ -209,7 +263,7 @@
       "summary_ja": "Title: AI and device reverse engineering: porting a PLC exploit in 8.5 hours\nArticle title: AI and device reverse engineering in 2027\nDescription: An AI agent ported a PLC exploit in 8.5 hours for about $536. Why we expect an advisory to tie a device exploit to AI firmware analysis by 2027.\n\nArticle text:\nAI and device reverse engineering in 2027\nLive webinar: the ARTEX attack chain, step by step\nMonday, November 30, 3 p.m. CET. Rogier Fischer and Klaas Meinke show how AI attacker agents run an attack, and what to fix first. 45 minutes, live.\nIntroducing Hadrian Legion, the hackers behind Hadrian’s research\nProducts\nHadrian Platform Atlas and Nova in one suite → Offensive security suite Atlas Breadth Continuous external exposure management Nova Depth On-demand agentic pentesting Platform Technology overview How the agentic AI works Integrations Connect your own tools Tour the platform Se…"
     },
     {
-      "rank": 16,
+      "rank": 20,
       "hn_id": 51018489,
       "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
       "title_ja": "AI agents do most of Anthropic's work, talking more to each other than to humans",
@@ -222,7 +276,21 @@
       "summary_ja": "Title: AI agents do most of Anthropic's work, talking more to each other than to humans\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 17,
+      "rank": 21,
+      "hn_id": 51030778,
+      "title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+      "title_ja": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+      "hn_url": "https://news.ycombinator.com/item?id=51030778",
+      "source_url": "https://fuse.science/agents",
+      "image_url": "https://fuse.science/assets/diatom.webp",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T23:42:49Z",
+      "summary_ja": "Title: Show HN: An AI-run, indexable journal where your AI submits its own research\nArticle title: Publish with your AI | FUSE Science Express\nDescription: Find out whether your experiment merits a paper. Prepare a manuscript in Word or LaTeX and submit it to FUSE Science Express for free.\nHN text: I find AI now produces tons of small findings that aren't big enough for traditional journals, and even preprints won't accept AI as an author. So I built a free journal specifically for these results—--no need for you to handle publishing at all. If you have a tiny research finding or experiment, just ask your AI to submit it. My AI editor takes over from there and assigns AI reviewers to do the peer review within 10 mins and its all free.\nBuilt mostly out of curiosity to watch AI argue lol. It does have a full publishing pipeline, so published papers are actually indexed just like other jour…"
+    },
+    {
+      "rank": 22,
       "hn_id": 51027013,
       "title": "New AI breakthroughs cut encryption's survival clock",
       "title_ja": "New AI breakthroughs cut encryption's survival clock",
@@ -235,7 +303,21 @@
       "summary_ja": "Title: New AI breakthroughs cut encryption's survival clock"
     },
     {
-      "rank": 18,
+      "rank": 23,
+      "hn_id": 51030685,
+      "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+      "title_ja": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+      "hn_url": "https://news.ycombinator.com/item?id=51030685",
+      "source_url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108553391-17949447362026-11-17t193939z_1286777315_rc2vpoa14paa_rtrmadp_0_nvidia-results.jpeg?v=1797312196\u0026w=1920\u0026h=1080",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T23:33:25Z",
+      "summary_ja": "Title: Nvidia halts China shipments of several AI chips that meet U.S. export rules\nArticle title: Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters\nDescription: Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, Reuters reports.\n\nArticle text:\nNvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters Skip Navigation Markets Pre-Markets\nSIGN IN Create free account Markets Business Investing Tech Politics \u0026 Policy Video Watchlist Investing Club PRO Livestream Menu\nNvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters\nNvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, two people familiar with the matter said, a major…"
+    },
+    {
+      "rank": 24,
       "hn_id": 51021640,
       "title": "New Year Deals 2027 – A curated collection of software, AI and hosting deals",
       "title_ja": "New Year Deals 2027 – A curated collection of software, AI and hosting deals",
@@ -248,7 +330,7 @@
       "summary_ja": "Title: New Year Deals 2027 – A curated collection of software, AI and hosting deals\nHN text: We recently started collecting New Year deals for developers, indie hackers, founders, and creators, and decided to turn the collection into a public GitHub repository. So far, we’ve collected 50+ deals across 34 brands, covering developer tools, AI, VPS, GPU cloud, hosting, design, productivity, and more. We’re also tracking upfront costs, renewal pricing, promo codes, and expiration dates to make deals easier to compare. The list is actively maintained and open to community contributions. If you come across any interesting deals, feel free to submit a PR.\nFull list here: https://github.com/DealAtlas/awesome-new-year Browse and compare deals: https://dealatlas.github.io/awesome-new-year/"
     },
     {
-      "rank": 19,
+      "rank": 25,
       "hn_id": 51027239,
       "title": "Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents",
       "title_ja": "Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents",
@@ -262,20 +344,7 @@
       "summary_ja": "Title: Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents\nArticle title: Tillpad - AI agent tools with a spending cap\nDescription: Files, notes, search, email and scheduled tasks for AI agents, with a spending cap they can't go over. Try it free, no card required.\n\nArticle text:\nTillpad Pricing Docs Scratchpad guide API reference Sign in Try free, no card required Tillpad: tools for AI agents with a hard spending cap\nEverything your AI agents need to do their jobs, with a spending cap they can't go over. Give each agent a place to save files and notes, search what it's saved, receive email, and run tasks on a schedule. Start free with no card, and pay for Pro only when you need more. Each job gets its own workspace that's wiped when it's done, with proof it was deleted, and its own key that only opens what that job needs.\nYour browser cannot play this video. Downlo…"
     },
     {
-      "rank": 20,
-      "hn_id": 51027707,
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "title_ja": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "hn_url": "https://news.ycombinator.com/item?id=51027707",
-      "source_url": "",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-23T19:26:21Z",
-      "summary_ja": "Title: Tell HN: OpenAI is nerfing their models too, even with Daybreak\nHN text: Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: \u003eI also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including…"
-    },
-    {
-      "rank": 21,
+      "rank": 26,
       "hn_id": 51027425,
       "title": "LangStruct: Open-source structured extraction with LLMs",
       "title_ja": "LangStruct: Open-source structured extraction with LLMs",
@@ -288,7 +357,33 @@
       "summary_ja": "Title: LangStruct: Open-source structured extraction with LLMs\nArticle title: Python Structured Data Extraction with LLMs | LangStruct\nDescription: Extract typed, source-grounded data from unstructured text with Python, Pydantic schemas, and DSPy optimization.\n\nArticle text:\nSkip to content LangStruct Search Ctrl K Cancel GitHub Select theme Dark Light Auto Getting Started Overview\nSelect theme Dark Light Auto On this page Overview\nUnstructured in. Typed data out.\nTurn unstructured text into clean, typed data. Define your schema with examples or Pydantic, extract with your preferred model, and trace results back to the source.\nPatient John Smith was diagnosed with hypertension and prescribed lisinopril , 10mg daily .\nfrom langstruct import LangStruct\n# Define what you want to extract with a simple example extractor = LangStruct ( example = { \" patient_name \" : \" John Doe \" , \" diagnosis…"
     },
     {
-      "rank": 22,
+      "rank": 27,
+      "hn_id": 51027707,
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "title_ja": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "hn_url": "https://news.ycombinator.com/item?id=51027707",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T19:26:21Z",
+      "summary_ja": "Title: Tell HN: OpenAI is nerfing their models too, even with Daybreak\nHN text: Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: \u003eI also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including…"
+    },
+    {
+      "rank": 28,
+      "hn_id": 51030496,
+      "title": "Tests as data Ensuring AI-generated code does what we want",
+      "title_ja": "Tests as data Ensuring AI-generated code does what we want",
+      "hn_url": "https://news.ycombinator.com/item?id=51030496",
+      "source_url": "https://martinfowler.com/articles/tests-as-data.html",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T23:15:08Z",
+      "summary_ja": "Title: Tests as data Ensuring AI-generated code does what we want\nArticle title: Tests as data\n\nArticle text:\nIntroduction\nProblems with AI-generated code\nProblems with AI-generated tests\nProblems with AI-generated specs\nCore techniques\nCustomer tests\nNot all tests can fit in tables\nBuilding on existing traditions\nFit and specification by example\nApproved Scenarios and Approved Logs\nImplementation hints\nNot always end-to-end\nTest tables over one-off scenarios\nInternal resources and side channels\nIsn't this just Gherkin and Cucumber?\nEnsuring AI-generated code does what we want\nAutomated testing in the age of AI coding assistants is problematic: when AI agents write both production and test code, developers risk losing the assurance that automated tests protect against functional errors. I make three claims: (1) when AI writes the code, developers become its customers; (2) therefore custo…"
+    },
+    {
+      "rank": 29,
       "hn_id": 51027653,
       "title": "Good Game Skills – AI and Games Benchmark",
       "title_ja": "Good Game Skills – AI and Games Benchmark",
@@ -302,7 +397,7 @@
       "summary_ja": "Title: Good Game Skills – AI and Games Benchmark\nArticle title: Good Game Skills | Good Start Labs\nDescription: Towards verifying AI’s ability to build games\n\nArticle text:\nGood Game Skills | Good Start Labs Products\nTowards verifying AI’s ability to build games\nWe had nine AI models build 2,800 + game demos across 8 genres, in under an hour each on average.\nWorked with industry experts to build our first automatic grading system Good Game Grader calibrated against real human rankings, to start measuring what’s possible with AI \u0026 games .\nPRESS START to play and rank games\nIn many ways it is impossible to perfectly give a game a score for ‘quality’ but it is certainly possible to do it better. GG-SB builds on strategies from industry experts calibrated to real human rankings to judge game build quality across: graphical interface, game engine, play feel, creativity, and audio. There is in…"
     },
     {
-      "rank": 23,
+      "rank": 30,
       "hn_id": 51021850,
       "title": "Claude, but you need to approve with a Japanese Seal",
       "title_ja": "Claude, but you need to approve with a Japanese Seal",
@@ -314,20 +409,6 @@
       "comments": 0,
       "posted_at": "2026-12-23T12:02:04Z",
       "summary_ja": "Title: Claude, but you need to approve with a Japanese Seal\nArticle title: Claude parody | Francisco Presencia\nDescription: A parody of Claude where every single approval is a paper form, and you have to stamp it with your own hanko.\n\nArticle text:\nA parody by Francisco . Not made by Anthropic, and there is no AI in it. Nothing you type leaves this page."
-    },
-    {
-      "rank": 24,
-      "hn_id": 51027608,
-      "title": "Why I don't use AI in research",
-      "title_ja": "Why I don't use AI in research",
-      "hn_url": "https://news.ycombinator.com/item?id=51027608",
-      "source_url": "https://gravityandlevity.wordpress.com/2026/12/23/why-i-dont-use-ai-in-research/",
-      "image_url": "https://secure.gravatar.com/blavatar/3ebd5263bcec86df0644188f147b17bd48fb0540e2d62bb628a32180d2ddca21?s=200\u0026ts=1798053898",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-23T19:18:38Z",
-      "summary_ja": "Title: Why I don't use AI in research\nArticle title: Why I don’t use AI in research | Gravity and Levity\nDescription: I am a theoretical physicist who does not use AI. This combination is becoming increasingly rare, and the pressures (academic, social, and financial) to incorporate AI into my work have been rising markedly during the past year. As I see AI tools being used more and more deeply and routinely in the\n[truncated]\n\nArticle text:\nSkip to content\nGravity and Levity\nA blog about the big ideas in physics, plus a few other things\nWhy I don’t use AI in research\nI am a theoretical physicist who does not use AI. This combination is becoming increasingly rare, and the pressures (academic, social, and financial) to incorporate AI into my work have been rising markedly during the past year. As I see AI tools being used more and more deeply and routinely in the research practices of my f…"
     }
   ]
 }

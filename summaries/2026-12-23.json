@@ -1,9 +1,22 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:09:00Z",
+  "generated_at": "2026-12-23T19:29:29Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51027369,
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "title_ja": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "hn_url": "https://news.ycombinator.com/item?id=51027369",
+      "source_url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "score": 21,
+      "final_score": 27,
+      "comments": 4,
+      "posted_at": "2026-12-23T19:02:35Z",
+      "summary_ja": "Title: Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
+    },
+    {
+      "rank": 2,
       "hn_id": 51021662,
       "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
       "title_ja": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
@@ -17,7 +30,20 @@
       "summary_ja": "Title: We found two security vulnerabilities in PewDiePie's Odysseus AI workspace\nArticle title: We found two security vulnerabilities in PewDiePie’s Odysseus AI workspace | Endor Labs\nDescription: A poisoned RSS headline could make PewDiePie's Odysseus AI run shell commands while you sleep. How Endor Labs AI SAST found two flaws, and how to fix them.\n\nArticle text:\nWe found two security vulnerabilities in PewDiePie’s Odysseus AI workspace | Endor Labs Custom code \u003e Head code,\nABOVE the existing 2026 styling code, ONLY at cutover (Dec 3), never on staging before then.\nBuilt 2026-11-24 from live-custom-code/site/head.html (blocks copied verbatim, order kept:\nConsent Mode -\u003e CookieYes -\u003e Convert -\u003e HubSpot -\u003e GTM). See launch-tracking-integrations.md for what was dropped and why. ===== --\u003e\nCookieYes consent bridge --\u003e\nProduct AI =================== ----- Code ================ ------ Open s…"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "hn_id": 51027110,
+      "title": "Anthropic is reportedly being run by agents now",
+      "title_ja": "Anthropic is reportedly being run by agents now",
+      "hn_url": "https://news.ycombinator.com/item?id=51027110",
+      "source_url": "https://twitter.com/dummerspast39/status/2135508670901293479",
+      "score": 8,
+      "final_score": 10,
+      "comments": 2,
+      "posted_at": "2026-12-23T18:44:00Z",
+      "summary_ja": "Title: Anthropic is reportedly being run by agents now\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 4,
       "hn_id": 51021392,
       "title": "Venice AI – Opposite of Claude",
       "title_ja": "Venice AI – Opposite of Claude",
@@ -31,7 +57,7 @@
       "summary_ja": "Title: Venice AI – Opposite of Claude\nArticle title: Venice Agent - Venice | Private AI for Unlimited Creative Freedom\nDescription: Hand off multi-step work to an agent that keeps your data private.\n\nArticle text:\nVenice Agent - Venice | Private AI for Unlimited Creative Freedom"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "hn_id": 51018468,
       "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
       "title_ja": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
@@ -45,7 +71,35 @@
       "summary_ja": "Title: Show HN: Frugl a compiler that trains small LLMs on your laptop\nArticle title: GitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. · GitHub\nDescription: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. - ambujone/frugl\n\nArticle text:\nGitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source lang…"
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "hn_id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "title_ja": "Open-source AI backers are organizing for a Washington fight",
+      "hn_url": "https://news.ycombinator.com/item?id=51027595",
+      "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "image_url": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941\u0026w=1200\u0026h=630\u0026q=75\u0026auto=format",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-23T19:17:45Z",
+      "summary_ja": "Title: Open-source AI backers are organizing for a Washington fight\nArticle title: Open-source AI backers are organizing for a Washington fight | Semafor\nDescription: “We’re in coalition-building mode,” one advocate said.\n\nArticle text:\nOpen-source AI backers are organizing for a Washington fight | Semafor Events Email Briefings Home\nIntelligence for the New World Economy\nExclusive / Open-source AI backers are organizing for a Washington fight\nKylie Cooper/Reuters Post Email Whatsapp Copy link Sign up for Semafor Technology: What’s next in the new era of tech. Read it now .\nA loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI.\nA mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against…"
+    },
+    {
+      "rank": 7,
+      "hn_id": 51027635,
+      "title": "Show HN: Sumo – A private Chromium browser built for you and your AI agents",
+      "title_ja": "Show HN: Sumo – A private Chromium browser built for you and your AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51027635",
+      "source_url": "https://github.com/amplifiedarchitect/SumoBrowser",
+      "image_url": "https://opengraph.githubassets.com/e802507f8f353c8bb587f3467f1c28a304b55a6c23a3e4558344248ea39a9aef/amplifiedarchitect/SumoBrowser",
+      "score": 2,
+      "final_score": 4,
+      "comments": 1,
+      "posted_at": "2026-12-23T19:20:12Z",
+      "summary_ja": "Title: Show HN: Sumo – A private Chromium browser built for you and your AI agents\nArticle title: GitHub - amplifiedarchitect/SumoBrowser · GitHub\nDescription: Contribute to amplifiedarchitect/SumoBrowser development by creating an account on GitHub.\n\nArticle text:\nGitHub - amplifiedarchitect/SumoBrowser · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place…"
+    },
+    {
+      "rank": 8,
       "hn_id": 51021443,
       "title": "The Venus Project and AI: Where Are We Going?",
       "title_ja": "The Venus Project and AI: Where Are We Going?",
@@ -59,7 +113,7 @@
       "summary_ja": "Title: The Venus Project and AI: Where Are We Going?\nArticle title: The Venus Project and AI: Where Are We Going? | Beka Tomashvili\nDescription: Elon Musk says AI will make work optional. Jacque Fresco's Venus Project said it decades ago. What came true, where it fell short, and who will own the machines.\n\nArticle text:\nThe Venus Project and AI: Where Are We Going? | Beka Tomashvili Toggle mode About Me Services Blog / KA Contact The Venus Project and AI: Where Are We Going?\nVenus is a small town in Florida. Jacque Fresco and Roxanne Meadows built a research center there. If you've seen the 2008 film Zeitgeist: Addendum , you probably remember the round cities: houses laid out in circles, machines running the factories, computers working out how much food and energy each place needs. That was Fresco's idea of a city where nobody would have to go to a job just to make a living. The plan w…"
     },
     {
-      "rank": 5,
+      "rank": 9,
       "hn_id": 51021560,
       "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
       "title_ja": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
@@ -73,34 +127,7 @@
       "summary_ja": "Title: Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models\nArticle title: GitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nDescription: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads - Scalerize/InfiniteGpu\n\nArticle text:\nGitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and re…"
     },
     {
-      "rank": 6,
-      "hn_id": 51021648,
-      "title": "Intel wins major China AI chip commitments as Nvidia falters",
-      "title_ja": "Intel wins major China AI chip commitments as Nvidia falters",
-      "hn_url": "https://news.ycombinator.com/item?id=51021648",
-      "source_url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-      "score": 3,
-      "final_score": 3,
-      "comments": 0,
-      "posted_at": "2026-12-23T11:40:17Z",
-      "summary_ja": "Title: Intel wins major China AI chip commitments as Nvidia falters"
-    },
-    {
-      "rank": 7,
-      "hn_id": 51021632,
-      "title": "AI Agents Come for Biology?",
-      "title_ja": "AI Agents Come for Biology?",
-      "hn_url": "https://news.ycombinator.com/item?id=51021632",
-      "source_url": "https://defensesindepth.bio/ai-agents-come-for-biology/",
-      "image_url": "https://defensesindepth.bio/assets/img/08-social-preview.png",
-      "score": 3,
-      "final_score": 3,
-      "comments": 0,
-      "posted_at": "2026-12-23T11:38:49Z",
-      "summary_ja": "Title: AI Agents Come for Biology?\nArticle title: AI agents come for biology? — Defenses in Depth\nDescription: A blog focused on protecting humanity against biological threats and exploring the offense/defense balance of the physical world.\n\nArticle text:\nDefenses in Depth\nPosts\nAbout\nSubscribe\nAI agents come for biology?\nDamon Binder ·\n22 December 2026 · 13 min read\nIn previous posts we looked at how AI has changed mathematics. Most stunningly, AI systems have now solved more than forty of the top hundred open problems in math, where normally you might expect about one to be solved each year. But just as crazy is the extent to which mathematicians now work with AI on regular math, with preprints now posted at almost three times the rate of 2023.\nThe rapid progress in mathematics was largely unanticipated a year ago. With the benefit of hindsight, people now like to say that math acceler…"
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "hn_id": 51018462,
       "title": "Claude's constitution – Our vision for Claude's character",
       "title_ja": "Claude's constitution – Our vision for Claude's character",
@@ -114,7 +141,34 @@
       "summary_ja": "Title: Claude's constitution – Our vision for Claude's character\nArticle title: Claude’s constitution \\ Anthropic\nDescription: Claude’s constitution is a detailed description of Anthropic’s intentions for Claude’s values and behavior.\n\nArticle text:\nClaude’s constitution \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude Claude’s constitution\nClaude’s constitution is a detailed description of Anthropic’s intentions for Claude’s values and behavior. It’s the final authority on our vision for Claude, and we draw on it in parts of our training process.\nTraining models is a difficult task, and Claude’s behavior might not always reflect the constitution’s ideals. We will be open—for example, in our system cards —about the ways in which Claude’s behavior doesn’t fit our intentions. But we think transparency about those intentions is important regardless.\nThe c…"
     },
     {
-      "rank": 9,
+      "rank": 11,
+      "hn_id": 51021648,
+      "title": "Intel wins major China AI chip commitments as Nvidia falters",
+      "title_ja": "Intel wins major China AI chip commitments as Nvidia falters",
+      "hn_url": "https://news.ycombinator.com/item?id=51021648",
+      "source_url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:40:17Z",
+      "summary_ja": "Title: Intel wins major China AI chip commitments as Nvidia falters"
+    },
+    {
+      "rank": 12,
+      "hn_id": 51021632,
+      "title": "AI Agents Come for Biology?",
+      "title_ja": "AI Agents Come for Biology?",
+      "hn_url": "https://news.ycombinator.com/item?id=51021632",
+      "source_url": "https://defensesindepth.bio/ai-agents-come-for-biology/",
+      "image_url": "https://defensesindepth.bio/assets/img/08-social-preview.png",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:38:49Z",
+      "summary_ja": "Title: AI Agents Come for Biology?\nArticle title: AI agents come for biology? — Defenses in Depth\nDescription: A blog focused on protecting humanity against biological threats and exploring the offense/defense balance of the physical world.\n\nArticle text:\nDefenses in Depth\nPosts\nAbout\nSubscribe\nAI agents come for biology?\nDamon Binder ·\n22 December 2026 · 13 min read\nIn previous posts we looked at how AI has changed mathematics. Most stunningly, AI systems have now solved more than forty of the top hundred open problems in math, where normally you might expect about one to be solved each year. But just as crazy is the extent to which mathematicians now work with AI on regular math, with preprints now posted at almost three times the rate of 2023.\nThe rapid progress in mathematics was largely unanticipated a year ago. With the benefit of hindsight, people now like to say that math acceler…"
+    },
+    {
+      "rank": 13,
       "hn_id": 51018530,
       "title": "Ask HN: Why don't we accelerate AI faster?",
       "title_ja": "Ask HN: Why don't we accelerate AI faster?",
@@ -127,7 +181,21 @@
       "summary_ja": "Title: Ask HN: Why don't we accelerate AI faster?\nHN text: I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be the worst outcome for everyone. Everyone loses their jobs, and no one (in America) can afford healthcare. We must accelerate AI to the point where healthcare becomes essentially free. This is the best (and perhaps ONLY) way to make sure AI ends well. Cyber attacks are terrible for hospitals, but that's because we live in a world where we still need to go to one. Consider that if we accelerate AI, we won't need to go to a hospital for more-and-more issues. Just like we have a team of software engineers at our finger tips ready to build any software in a day, we should also have a team of doctors ready to serve us…"
     },
     {
-      "rank": 10,
+      "rank": 14,
+      "hn_id": 51027673,
+      "title": "Anthropic: Crypto-Notes",
+      "title_ja": "Anthropic: Crypto-Notes",
+      "hn_url": "https://news.ycombinator.com/item?id=51027673",
+      "source_url": "https://github.com/anthropics/crypto-notes/tree/main",
+      "image_url": "https://opengraph.githubassets.com/79b179619da21fe16ef31aded9c98172ecf5542a44b682e91f33c27ad66a66ec/anthropics/crypto-notes",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T19:23:52Z",
+      "summary_ja": "Title: Anthropic: Crypto-Notes\nArticle title: GitHub - anthropics/crypto-notes · GitHub\nDescription: Contribute to anthropics/crypto-notes development by creating an account on GitHub.\n\nArticle text:\nGitHub - anthropics/crypto-notes · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses By Stage Enterprises\nAdd-ons GitHub Advanced Security Enterp…"
+    },
+    {
+      "rank": 15,
       "hn_id": 51021759,
       "title": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
       "title_ja": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
@@ -141,7 +209,7 @@
       "summary_ja": "Title: AI and device reverse engineering: porting a PLC exploit in 8.5 hours\nArticle title: AI and device reverse engineering in 2027\nDescription: An AI agent ported a PLC exploit in 8.5 hours for about $536. Why we expect an advisory to tie a device exploit to AI firmware analysis by 2027.\n\nArticle text:\nAI and device reverse engineering in 2027\nLive webinar: the ARTEX attack chain, step by step\nMonday, November 30, 3 p.m. CET. Rogier Fischer and Klaas Meinke show how AI attacker agents run an attack, and what to fix first. 45 minutes, live.\nIntroducing Hadrian Legion, the hackers behind Hadrian’s research\nProducts\nHadrian Platform Atlas and Nova in one suite → Offensive security suite Atlas Breadth Continuous external exposure management Nova Depth On-demand agentic pentesting Platform Technology overview How the agentic AI works Integrations Connect your own tools Tour the platform Se…"
     },
     {
-      "rank": 11,
+      "rank": 16,
       "hn_id": 51018489,
       "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
       "title_ja": "AI agents do most of Anthropic's work, talking more to each other than to humans",
@@ -154,7 +222,20 @@
       "summary_ja": "Title: AI agents do most of Anthropic's work, talking more to each other than to humans\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 12,
+      "rank": 17,
+      "hn_id": 51027013,
+      "title": "New AI breakthroughs cut encryption's survival clock",
+      "title_ja": "New AI breakthroughs cut encryption's survival clock",
+      "hn_url": "https://news.ycombinator.com/item?id=51027013",
+      "source_url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T18:37:54Z",
+      "summary_ja": "Title: New AI breakthroughs cut encryption's survival clock"
+    },
+    {
+      "rank": 18,
       "hn_id": 51021640,
       "title": "New Year Deals 2027 – A curated collection of software, AI and hosting deals",
       "title_ja": "New Year Deals 2027 – A curated collection of software, AI and hosting deals",
@@ -167,7 +248,61 @@
       "summary_ja": "Title: New Year Deals 2027 – A curated collection of software, AI and hosting deals\nHN text: We recently started collecting New Year deals for developers, indie hackers, founders, and creators, and decided to turn the collection into a public GitHub repository. So far, we’ve collected 50+ deals across 34 brands, covering developer tools, AI, VPS, GPU cloud, hosting, design, productivity, and more. We’re also tracking upfront costs, renewal pricing, promo codes, and expiration dates to make deals easier to compare. The list is actively maintained and open to community contributions. If you come across any interesting deals, feel free to submit a PR.\nFull list here: https://github.com/DealAtlas/awesome-new-year Browse and compare deals: https://dealatlas.github.io/awesome-new-year/"
     },
     {
-      "rank": 13,
+      "rank": 19,
+      "hn_id": 51027239,
+      "title": "Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents",
+      "title_ja": "Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51027239",
+      "source_url": "https://tillpad.dev/",
+      "image_url": "https://tillpad.dev/og-card.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T18:53:34Z",
+      "summary_ja": "Title: Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents\nArticle title: Tillpad - AI agent tools with a spending cap\nDescription: Files, notes, search, email and scheduled tasks for AI agents, with a spending cap they can't go over. Try it free, no card required.\n\nArticle text:\nTillpad Pricing Docs Scratchpad guide API reference Sign in Try free, no card required Tillpad: tools for AI agents with a hard spending cap\nEverything your AI agents need to do their jobs, with a spending cap they can't go over. Give each agent a place to save files and notes, search what it's saved, receive email, and run tasks on a schedule. Start free with no card, and pay for Pro only when you need more. Each job gets its own workspace that's wiped when it's done, with proof it was deleted, and its own key that only opens what that job needs.\nYour browser cannot play this video. Downlo…"
+    },
+    {
+      "rank": 20,
+      "hn_id": 51027707,
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "title_ja": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "hn_url": "https://news.ycombinator.com/item?id=51027707",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T19:26:21Z",
+      "summary_ja": "Title: Tell HN: OpenAI is nerfing their models too, even with Daybreak\nHN text: Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: \u003eI also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including…"
+    },
+    {
+      "rank": 21,
+      "hn_id": 51027425,
+      "title": "LangStruct: Open-source structured extraction with LLMs",
+      "title_ja": "LangStruct: Open-source structured extraction with LLMs",
+      "hn_url": "https://news.ycombinator.com/item?id=51027425",
+      "source_url": "https://langstruct.dev/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T19:06:26Z",
+      "summary_ja": "Title: LangStruct: Open-source structured extraction with LLMs\nArticle title: Python Structured Data Extraction with LLMs | LangStruct\nDescription: Extract typed, source-grounded data from unstructured text with Python, Pydantic schemas, and DSPy optimization.\n\nArticle text:\nSkip to content LangStruct Search Ctrl K Cancel GitHub Select theme Dark Light Auto Getting Started Overview\nSelect theme Dark Light Auto On this page Overview\nUnstructured in. Typed data out.\nTurn unstructured text into clean, typed data. Define your schema with examples or Pydantic, extract with your preferred model, and trace results back to the source.\nPatient John Smith was diagnosed with hypertension and prescribed lisinopril , 10mg daily .\nfrom langstruct import LangStruct\n# Define what you want to extract with a simple example extractor = LangStruct ( example = { \" patient_name \" : \" John Doe \" , \" diagnosis…"
+    },
+    {
+      "rank": 22,
+      "hn_id": 51027653,
+      "title": "Good Game Skills – AI and Games Benchmark",
+      "title_ja": "Good Game Skills – AI and Games Benchmark",
+      "hn_url": "https://news.ycombinator.com/item?id=51027653",
+      "source_url": "https://goodstartlabs.com/benchmarks/good-game-skills",
+      "image_url": "https://goodstartlabs.com/images/social-preview.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-23T19:21:42Z",
+      "summary_ja": "Title: Good Game Skills – AI and Games Benchmark\nArticle title: Good Game Skills | Good Start Labs\nDescription: Towards verifying AI’s ability to build games\n\nArticle text:\nGood Game Skills | Good Start Labs Products\nTowards verifying AI’s ability to build games\nWe had nine AI models build 2,800 + game demos across 8 genres, in under an hour each on average.\nWorked with industry experts to build our first automatic grading system Good Game Grader calibrated against real human rankings, to start measuring what’s possible with AI \u0026 games .\nPRESS START to play and rank games\nIn many ways it is impossible to perfectly give a game a score for ‘quality’ but it is certainly possible to do it better. GG-SB builds on strategies from industry experts calibrated to real human rankings to judge game build quality across: graphical interface, game engine, play feel, creativity, and audio. There is in…"
+    },
+    {
+      "rank": 23,
       "hn_id": 51021850,
       "title": "Claude, but you need to approve with a Japanese Seal",
       "title_ja": "Claude, but you need to approve with a Japanese Seal",
@@ -179,6 +314,20 @@
       "comments": 0,
       "posted_at": "2026-12-23T12:02:04Z",
       "summary_ja": "Title: Claude, but you need to approve with a Japanese Seal\nArticle title: Claude parody | Francisco Presencia\nDescription: A parody of Claude where every single approval is a paper form, and you have to stamp it with your own hanko.\n\nArticle text:\nA parody by Francisco . Not made by Anthropic, and there is no AI in it. Nothing you type leaves this page."
+    },
+    {
+      "rank": 24,
+      "hn_id": 51027608,
+      "title": "Why I don't use AI in research",
+      "title_ja": "Why I don't use AI in research",
+      "hn_url": "https://news.ycombinator.com/item?id=51027608",
+      "source_url": "https://gravityandlevity.wordpress.com/2026/12/23/why-i-dont-use-ai-in-research/",
+      "image_url": "https://secure.gravatar.com/blavatar/3ebd5263bcec86df0644188f147b17bd48fb0540e2d62bb628a32180d2ddca21?s=200\u0026ts=1798053898",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T19:18:38Z",
+      "summary_ja": "Title: Why I don't use AI in research\nArticle title: Why I don’t use AI in research | Gravity and Levity\nDescription: I am a theoretical physicist who does not use AI. This combination is becoming increasingly rare, and the pressures (academic, social, and financial) to incorporate AI into my work have been rising markedly during the past year. As I see AI tools being used more and more deeply and routinely in the\n[truncated]\n\nArticle text:\nSkip to content\nGravity and Levity\nA blog about the big ideas in physics, plus a few other things\nWhy I don’t use AI in research\nI am a theoretical physicist who does not use AI. This combination is becoming increasingly rare, and the pressures (academic, social, and financial) to incorporate AI into my work have been rising markedly during the past year. As I see AI tools being used more and more deeply and routinely in the research practices of my f…"
     }
   ]
 }

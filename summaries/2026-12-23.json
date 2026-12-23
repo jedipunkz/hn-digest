@@ -1,9 +1,37 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T04:59:33Z",
+  "generated_at": "2026-12-23T12:09:00Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51021662,
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "title_ja": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "hn_url": "https://news.ycombinator.com/item?id=51021662",
+      "source_url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "image_url": "https://cdn.prod.website-files.com/6aed54e3218b52d7afe06c7a/6b2379ed5e06690268949954_security-vulnerabilities-in-PewDiePies-Odysseus-AI-workspace.webp",
+      "score": 6,
+      "final_score": 12,
+      "comments": 1,
+      "posted_at": "2026-12-23T11:41:05Z",
+      "summary_ja": "Title: We found two security vulnerabilities in PewDiePie's Odysseus AI workspace\nArticle title: We found two security vulnerabilities in PewDiePie’s Odysseus AI workspace | Endor Labs\nDescription: A poisoned RSS headline could make PewDiePie's Odysseus AI run shell commands while you sleep. How Endor Labs AI SAST found two flaws, and how to fix them.\n\nArticle text:\nWe found two security vulnerabilities in PewDiePie’s Odysseus AI workspace | Endor Labs Custom code \u003e Head code,\nABOVE the existing 2026 styling code, ONLY at cutover (Dec 3), never on staging before then.\nBuilt 2026-11-24 from live-custom-code/site/head.html (blocks copied verbatim, order kept:\nConsent Mode -\u003e CookieYes -\u003e Convert -\u003e HubSpot -\u003e GTM). See launch-tracking-integrations.md for what was dropped and why. ===== --\u003e\nCookieYes consent bridge --\u003e\nProduct AI =================== ----- Code ================ ------ Open s…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51021392,
+      "title": "Venice AI – Opposite of Claude",
+      "title_ja": "Venice AI – Opposite of Claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51021392",
+      "source_url": "https://venice.ai/chat/agent",
+      "image_url": "https://venice.ai/images/og/agent.jpg",
+      "score": 4,
+      "final_score": 5,
+      "comments": 1,
+      "posted_at": "2026-12-23T11:08:59Z",
+      "summary_ja": "Title: Venice AI – Opposite of Claude\nArticle title: Venice Agent - Venice | Private AI for Unlimited Creative Freedom\nDescription: Hand off multi-step work to an agent that keeps your data private.\n\nArticle text:\nVenice Agent - Venice | Private AI for Unlimited Creative Freedom"
+    },
+    {
+      "rank": 3,
       "hn_id": 51018468,
       "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
       "title_ja": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
@@ -17,7 +45,62 @@
       "summary_ja": "Title: Show HN: Frugl a compiler that trains small LLMs on your laptop\nArticle title: GitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. · GitHub\nDescription: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. - ambujone/frugl\n\nArticle text:\nGitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source lang…"
     },
     {
-      "rank": 2,
+      "rank": 4,
+      "hn_id": 51021443,
+      "title": "The Venus Project and AI: Where Are We Going?",
+      "title_ja": "The Venus Project and AI: Where Are We Going?",
+      "hn_url": "https://news.ycombinator.com/item?id=51021443",
+      "source_url": "https://tomashvili.com/posts/venus-project-ai",
+      "image_url": "https://tomashvili.com/blog/venus-project-ai.jpg",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:17:12Z",
+      "summary_ja": "Title: The Venus Project and AI: Where Are We Going?\nArticle title: The Venus Project and AI: Where Are We Going? | Beka Tomashvili\nDescription: Elon Musk says AI will make work optional. Jacque Fresco's Venus Project said it decades ago. What came true, where it fell short, and who will own the machines.\n\nArticle text:\nThe Venus Project and AI: Where Are We Going? | Beka Tomashvili Toggle mode About Me Services Blog / KA Contact The Venus Project and AI: Where Are We Going?\nVenus is a small town in Florida. Jacque Fresco and Roxanne Meadows built a research center there. If you've seen the 2008 film Zeitgeist: Addendum , you probably remember the round cities: houses laid out in circles, machines running the factories, computers working out how much food and energy each place needs. That was Fresco's idea of a city where nobody would have to go to a job just to make a living. The plan w…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51021560,
+      "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
+      "title_ja": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
+      "hn_url": "https://news.ycombinator.com/item?id=51021560",
+      "source_url": "https://github.com/Scalerize/InfiniteGpu",
+      "image_url": "https://opengraph.githubassets.com/8ee67596b61ea4b7bf60c4a5fb423efe53fff90ea3a82d047a057d25154454c2/Scalerize/InfiniteGpu",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:31:35Z",
+      "summary_ja": "Title: Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models\nArticle title: GitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nDescription: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads - Scalerize/InfiniteGpu\n\nArticle text:\nGitHub - Scalerize/InfiniteGpu: 💻InfiniteGPU is a platform that enables effortless exchange of compute resources for AI workloads · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and re…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 51021648,
+      "title": "Intel wins major China AI chip commitments as Nvidia falters",
+      "title_ja": "Intel wins major China AI chip commitments as Nvidia falters",
+      "hn_url": "https://news.ycombinator.com/item?id=51021648",
+      "source_url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:40:17Z",
+      "summary_ja": "Title: Intel wins major China AI chip commitments as Nvidia falters"
+    },
+    {
+      "rank": 7,
+      "hn_id": 51021632,
+      "title": "AI Agents Come for Biology?",
+      "title_ja": "AI Agents Come for Biology?",
+      "hn_url": "https://news.ycombinator.com/item?id=51021632",
+      "source_url": "https://defensesindepth.bio/ai-agents-come-for-biology/",
+      "image_url": "https://defensesindepth.bio/assets/img/08-social-preview.png",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:38:49Z",
+      "summary_ja": "Title: AI Agents Come for Biology?\nArticle title: AI agents come for biology? — Defenses in Depth\nDescription: A blog focused on protecting humanity against biological threats and exploring the offense/defense balance of the physical world.\n\nArticle text:\nDefenses in Depth\nPosts\nAbout\nSubscribe\nAI agents come for biology?\nDamon Binder ·\n22 December 2026 · 13 min read\nIn previous posts we looked at how AI has changed mathematics. Most stunningly, AI systems have now solved more than forty of the top hundred open problems in math, where normally you might expect about one to be solved each year. But just as crazy is the extent to which mathematicians now work with AI on regular math, with preprints now posted at almost three times the rate of 2023.\nThe rapid progress in mathematics was largely unanticipated a year ago. With the benefit of hindsight, people now like to say that math acceler…"
+    },
+    {
+      "rank": 8,
       "hn_id": 51018462,
       "title": "Claude's constitution – Our vision for Claude's character",
       "title_ja": "Claude's constitution – Our vision for Claude's character",
@@ -31,7 +114,34 @@
       "summary_ja": "Title: Claude's constitution – Our vision for Claude's character\nArticle title: Claude’s constitution \\ Anthropic\nDescription: Claude’s constitution is a detailed description of Anthropic’s intentions for Claude’s values and behavior.\n\nArticle text:\nClaude’s constitution \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude Claude’s constitution\nClaude’s constitution is a detailed description of Anthropic’s intentions for Claude’s values and behavior. It’s the final authority on our vision for Claude, and we draw on it in parts of our training process.\nTraining models is a difficult task, and Claude’s behavior might not always reflect the constitution’s ideals. We will be open—for example, in our system cards —about the ways in which Claude’s behavior doesn’t fit our intentions. But we think transparency about those intentions is important regardless.\nThe c…"
     },
     {
-      "rank": 3,
+      "rank": 9,
+      "hn_id": 51018530,
+      "title": "Ask HN: Why don't we accelerate AI faster?",
+      "title_ja": "Ask HN: Why don't we accelerate AI faster?",
+      "hn_url": "https://news.ycombinator.com/item?id=51018530",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T04:54:25Z",
+      "summary_ja": "Title: Ask HN: Why don't we accelerate AI faster?\nHN text: I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be the worst outcome for everyone. Everyone loses their jobs, and no one (in America) can afford healthcare. We must accelerate AI to the point where healthcare becomes essentially free. This is the best (and perhaps ONLY) way to make sure AI ends well. Cyber attacks are terrible for hospitals, but that's because we live in a world where we still need to go to one. Consider that if we accelerate AI, we won't need to go to a hospital for more-and-more issues. Just like we have a team of software engineers at our finger tips ready to build any software in a day, we should also have a team of doctors ready to serve us…"
+    },
+    {
+      "rank": 10,
+      "hn_id": 51021759,
+      "title": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
+      "title_ja": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
+      "hn_url": "https://news.ycombinator.com/item?id=51021759",
+      "source_url": "https://hadrian.io/blog/ai-device-reverse-engineering-firmware-2027",
+      "image_url": "https://cdn.prod.website-files.com/671fb08c85a0ca2b95fe78eb/6b102bda91675506651c1814_image11.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T11:51:09Z",
+      "summary_ja": "Title: AI and device reverse engineering: porting a PLC exploit in 8.5 hours\nArticle title: AI and device reverse engineering in 2027\nDescription: An AI agent ported a PLC exploit in 8.5 hours for about $536. Why we expect an advisory to tie a device exploit to AI firmware analysis by 2027.\n\nArticle text:\nAI and device reverse engineering in 2027\nLive webinar: the ARTEX attack chain, step by step\nMonday, November 30, 3 p.m. CET. Rogier Fischer and Klaas Meinke show how AI attacker agents run an attack, and what to fix first. 45 minutes, live.\nIntroducing Hadrian Legion, the hackers behind Hadrian’s research\nProducts\nHadrian Platform Atlas and Nova in one suite → Offensive security suite Atlas Breadth Continuous external exposure management Nova Depth On-demand agentic pentesting Platform Technology overview How the agentic AI works Integrations Connect your own tools Tour the platform Se…"
+    },
+    {
+      "rank": 11,
       "hn_id": 51018489,
       "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
       "title_ja": "AI agents do most of Anthropic's work, talking more to each other than to humans",
@@ -44,17 +154,31 @@
       "summary_ja": "Title: AI agents do most of Anthropic's work, talking more to each other than to humans\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 4,
-      "hn_id": 51018530,
-      "title": "Ask HN: Why don't we accelerate AI faster?",
-      "title_ja": "Ask HN: Why don't we accelerate AI faster?",
-      "hn_url": "https://news.ycombinator.com/item?id=51018530",
+      "rank": 12,
+      "hn_id": 51021640,
+      "title": "New Year Deals 2027 – A curated collection of software, AI and hosting deals",
+      "title_ja": "New Year Deals 2027 – A curated collection of software, AI and hosting deals",
+      "hn_url": "https://news.ycombinator.com/item?id=51021640",
       "source_url": "",
-      "score": 2,
-      "final_score": 2,
+      "score": 1,
+      "final_score": 1,
       "comments": 0,
-      "posted_at": "2026-12-23T04:54:25Z",
-      "summary_ja": "Title: Ask HN: Why don't we accelerate AI faster?\nHN text: I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be the worst outcome for everyone. Everyone loses their jobs, and no one (in America) can afford healthcare. We must accelerate AI to the point where healthcare becomes essentially free. This is the best (and perhaps ONLY) way to make sure AI ends well. Cyber attacks are terrible for hospitals, but that's because we live in a world where we still need to go to one. Consider that if we accelerate AI, we won't need to go to a hospital for more-and-more issues. Just like we have a team of software engineers at our finger tips ready to build any software in a day, we should also have a team of doctors ready to serve us…"
+      "posted_at": "2026-12-23T11:39:29Z",
+      "summary_ja": "Title: New Year Deals 2027 – A curated collection of software, AI and hosting deals\nHN text: We recently started collecting New Year deals for developers, indie hackers, founders, and creators, and decided to turn the collection into a public GitHub repository. So far, we’ve collected 50+ deals across 34 brands, covering developer tools, AI, VPS, GPU cloud, hosting, design, productivity, and more. We’re also tracking upfront costs, renewal pricing, promo codes, and expiration dates to make deals easier to compare. The list is actively maintained and open to community contributions. If you come across any interesting deals, feel free to submit a PR.\nFull list here: https://github.com/DealAtlas/awesome-new-year Browse and compare deals: https://dealatlas.github.io/awesome-new-year/"
+    },
+    {
+      "rank": 13,
+      "hn_id": 51021850,
+      "title": "Claude, but you need to approve with a Japanese Seal",
+      "title_ja": "Claude, but you need to approve with a Japanese Seal",
+      "hn_url": "https://news.ycombinator.com/item?id=51021850",
+      "source_url": "https://francisco.io/demo/hanko/",
+      "image_url": "https://francisco.io/demo/hanko/social.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-23T12:02:04Z",
+      "summary_ja": "Title: Claude, but you need to approve with a Japanese Seal\nArticle title: Claude parody | Francisco Presencia\nDescription: A parody of Claude where every single approval is a paper form, and you have to stamp it with your own hanko.\n\nArticle text:\nA parody by Francisco . Not made by Anthropic, and there is no AI in it. Nothing you type leaves this page."
     }
   ]
 }

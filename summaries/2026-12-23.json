@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T04:59:33Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51018468,
+      "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
+      "title_ja": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
+      "hn_url": "https://news.ycombinator.com/item?id=51018468",
+      "source_url": "https://github.com/ambujone/frugl",
+      "image_url": "https://repository-images.githubusercontent.com/1483011569/fd82b37f-143b-463e-a920-fec43ef519ab",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-23T04:43:21Z",
+      "summary_ja": "Title: Show HN: Frugl a compiler that trains small LLMs on your laptop\nArticle title: GitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. · GitHub\nDescription: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs. - ambujone/frugl\n\nArticle text:\nGitHub - ambujone/frugl: Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source lang…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51018462,
+      "title": "Claude's constitution – Our vision for Claude's character",
+      "title_ja": "Claude's constitution – Our vision for Claude's character",
+      "hn_url": "https://news.ycombinator.com/item?id=51018462",
+      "source_url": "https://www.anthropic.com/constitution",
+      "image_url": "https://assets.claude.com/c9313fd399f3ef3f96d9d8322afd9a574ffa3da5.jpg",
+      "score": 3,
+      "final_score": 3,
+      "comments": 2,
+      "posted_at": "2026-12-23T04:42:19Z",
+      "summary_ja": "Title: Claude's constitution – Our vision for Claude's character\nArticle title: Claude’s constitution \\ Anthropic\nDescription: Claude’s constitution is a detailed description of Anthropic’s intentions for Claude’s values and behavior.\n\nArticle text:\nClaude’s constitution \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude Claude’s constitution\nClaude’s constitution is a detailed description of Anthropic’s intentions for Claude’s values and behavior. It’s the final authority on our vision for Claude, and we draw on it in parts of our training process.\nTraining models is a difficult task, and Claude’s behavior might not always reflect the constitution’s ideals. We will be open—for example, in our system cards —about the ways in which Claude’s behavior doesn’t fit our intentions. But we think transparency about those intentions is important regardless.\nThe c…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51018489,
+      "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+      "title_ja": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+      "hn_url": "https://news.ycombinator.com/item?id=51018489",
+      "source_url": "https://twitter.com/saprmarks/status/2135505059924656192",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-23T04:47:25Z",
+      "summary_ja": "Title: AI agents do most of Anthropic's work, talking more to each other than to humans\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 4,
+      "hn_id": 51018530,
+      "title": "Ask HN: Why don't we accelerate AI faster?",
+      "title_ja": "Ask HN: Why don't we accelerate AI faster?",
+      "hn_url": "https://news.ycombinator.com/item?id=51018530",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-23T04:54:25Z",
+      "summary_ja": "Title: Ask HN: Why don't we accelerate AI faster?\nHN text: I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be the worst outcome for everyone. Everyone loses their jobs, and no one (in America) can afford healthcare. We must accelerate AI to the point where healthcare becomes essentially free. This is the best (and perhaps ONLY) way to make sure AI ends well. Cyber attacks are terrible for hospitals, but that's because we live in a world where we still need to go to one. Consider that if we accelerate AI, we won't need to go to a hospital for more-and-more issues. Just like we have a team of software engineers at our finger tips ready to build any software in a day, we should also have a team of doctors ready to serve us…"
+    }
+  ]
+}

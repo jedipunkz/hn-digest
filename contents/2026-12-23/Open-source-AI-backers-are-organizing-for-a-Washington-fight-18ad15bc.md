@@ -1,0 +1,75 @@
+---
+source: "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+hn_url: "https://news.ycombinator.com/item?id=51027595"
+title: "Open-source AI backers are organizing for a Washington fight"
+article_title: "Open-source AI backers are organizing for a Washington fight | Semafor"
+image: "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format"
+author: "jorispeeters"
+captured_at: "2026-12-23T19:28:41Z"
+capture_tool: "hn-digest"
+hn_id: 51027595
+score: 2
+comments: 0
+posted_at: "2026-12-23T19:17:45Z"
+tags:
+  - hacker-news
+---
+
+# Open-source AI backers are organizing for a Washington fight
+
+- HN: [51027595](https://news.ycombinator.com/item?id=51027595)
+- Source: [www.semafor.com](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+- Score: 2
+- Comments: 0
+- Posted: 2026-12-23T19:17:45Z
+
+## Translation
+
+Title: Open-source AI backers are organizing for a Washington fight
+Article title: Open-source AI backers are organizing for a Washington fight | Semafor
+Description: “We’re in coalition-building mode,” one advocate said.
+
+Article text:
+Open-source AI backers are organizing for a Washington fight | Semafor Events Email Briefings Home
+Intelligence for the New World Economy
+Exclusive / Open-source AI backers are organizing for a Washington fight
+Kylie Cooper/Reuters Post Email Whatsapp Copy link Sign up for Semafor Technology: What’s next in the new era of tech. Read it now .
+A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI.
+A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. They also want to provide a counter to the growing forces of heavily funded frontier labs like Anthropic and OpenAI. And with open source’s most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny , others see a natural opening to step in.
+“We’re in coalition-building mode,” said Conner Brown, executive director of the Finney Foundation, which was formerly the Bitcoin Policy Institute and has since set up a Slack channel to organize the various pro-open source factions.
+Other central players include Hugging Face CEO Clément Delangue, the DeFi Education Fund, the Open Intelligence Foundation and its leader Matt White, and Mozilla, people involved in the efforts told Semafor.
+Part of the push is focused on how to take their message from private group chats and social media and put it in front of lawmakers. For instance, DeFi is inviting lawmakers and congressional staffers to a cybersecurity summit it’s hosting in mid-January, and there are separate talks about bringing more researchers to Capitol Hill next year. Organizers are courting non-tech groups that may still have a stake in the outcome, like free-speech organizations.
+The groups particularly oppose bills like the TRACE Act, a bipartisan House proposal that would require platforms like Hugging Face and GitHub to verify the identity of anyone who uploads or downloads certain AI models from US adversaries like China, Iran, and North Korea. Hugging Face also wants to fend off antitrust scrutiny of its sale to Nvidia: Delangue hit back at Sen. Elizabeth Warren’s post criticizing the purchase, saying “every additional week of regulatory work is making it a lot harder for HF and open-source AI unfortunately while our competitors keep pushing.”
+The organizing effort is reminiscent of past debates around tech and content regulation, where proposed regulations were feared to entrench the biggest players like Meta and Google, and coalitions of smaller user-generated content websites like Reddit and Nextdoor banded together to argue that sweeping legislation would kill their business models and hurt competition.
+The open-source camp appears to have more allies in the White House than on Capitol Hill. Vice President JD Vance reportedly cited Huang’s support for open models when he pressed the Nvidia board to bring him back as CEO.
+The head of the US Office of Personnel Management, who sits on the White House’s Super Intelligence Force, said Tuesday that fostering open-source AI is “the free market antidote to consolidation of power , enhances security and creates price competition for consumers.”
+Ashley Gold contributed to this report.
+Hugging Face’s Delangue told Semafor earlier this month that when talking to policymakers, he argues for focusing on specific use cases for AI, rather than regulating the technology itself: “ You don’t really regulate math, right ? You regulate math when it’s used in a dangerous context.”
+Democrats are gearing up to regulate AI, but appear to be prioritizing scrutiny of “ the AI economy ,” including the impact on jobs, education, the environment, and wealth distribution, rather than the AI models, Semafor’s Ashley Gold and Nicholas Wu wrote.
+The scrutiny facing Nvidia has quieted “the tech industry’s most influential proponent of open-weight models,” The New York Times wrote. But “I don’t think the criticism that Jensen has come into should color open weights,” one pro-startup lobbyist said.
+Intelligence for the New World Economy
+Sign up for Semafor Technology
+
+## Original Extract
+
+“We’re in coalition-building mode,” one advocate said.
+
+Open-source AI backers are organizing for a Washington fight | Semafor Events Email Briefings Home
+Intelligence for the New World Economy
+Exclusive / Open-source AI backers are organizing for a Washington fight
+Kylie Cooper/Reuters Post Email Whatsapp Copy link Sign up for Semafor Technology: What’s next in the new era of tech. Read it now .
+A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI.
+A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. They also want to provide a counter to the growing forces of heavily funded frontier labs like Anthropic and OpenAI. And with open source’s most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny , others see a natural opening to step in.
+“We’re in coalition-building mode,” said Conner Brown, executive director of the Finney Foundation, which was formerly the Bitcoin Policy Institute and has since set up a Slack channel to organize the various pro-open source factions.
+Other central players include Hugging Face CEO Clément Delangue, the DeFi Education Fund, the Open Intelligence Foundation and its leader Matt White, and Mozilla, people involved in the efforts told Semafor.
+Part of the push is focused on how to take their message from private group chats and social media and put it in front of lawmakers. For instance, DeFi is inviting lawmakers and congressional staffers to a cybersecurity summit it’s hosting in mid-January, and there are separate talks about bringing more researchers to Capitol Hill next year. Organizers are courting non-tech groups that may still have a stake in the outcome, like free-speech organizations.
+The groups particularly oppose bills like the TRACE Act, a bipartisan House proposal that would require platforms like Hugging Face and GitHub to verify the identity of anyone who uploads or downloads certain AI models from US adversaries like China, Iran, and North Korea. Hugging Face also wants to fend off antitrust scrutiny of its sale to Nvidia: Delangue hit back at Sen. Elizabeth Warren’s post criticizing the purchase, saying “every additional week of regulatory work is making it a lot harder for HF and open-source AI unfortunately while our competitors keep pushing.”
+The organizing effort is reminiscent of past debates around tech and content regulation, where proposed regulations were feared to entrench the biggest players like Meta and Google, and coalitions of smaller user-generated content websites like Reddit and Nextdoor banded together to argue that sweeping legislation would kill their business models and hurt competition.
+The open-source camp appears to have more allies in the White House than on Capitol Hill. Vice President JD Vance reportedly cited Huang’s support for open models when he pressed the Nvidia board to bring him back as CEO.
+The head of the US Office of Personnel Management, who sits on the White House’s Super Intelligence Force, said Tuesday that fostering open-source AI is “the free market antidote to consolidation of power , enhances security and creates price competition for consumers.”
+Ashley Gold contributed to this report.
+Hugging Face’s Delangue told Semafor earlier this month that when talking to policymakers, he argues for focusing on specific use cases for AI, rather than regulating the technology itself: “ You don’t really regulate math, right ? You regulate math when it’s used in a dangerous context.”
+Democrats are gearing up to regulate AI, but appear to be prioritizing scrutiny of “ the AI economy ,” including the impact on jobs, education, the environment, and wealth distribution, rather than the AI models, Semafor’s Ashley Gold and Nicholas Wu wrote.
+The scrutiny facing Nvidia has quieted “the tech industry’s most influential proponent of open-weight models,” The New York Times wrote. But “I don’t think the criticism that Jensen has come into should color open weights,” one pro-startup lobbyist said.
+Intelligence for the New World Economy
+Sign up for Semafor Technology

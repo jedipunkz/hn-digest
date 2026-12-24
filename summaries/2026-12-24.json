@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:46:22Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51033607,
+      "title": "OpenAI just banned Codex from composing music through code",
+      "title_ja": "OpenAI は Codex がコードを介して音楽を作曲することを禁止しました",
+      "hn_url": "https://news.ycombinator.com/item?id=51033607",
+      "source_url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "score": 7,
+      "final_score": 9,
+      "comments": 0,
+      "posted_at": "2026-12-24T05:23:39Z",
+      "summary_ja": "OpenAI が Codex によるコードによる音楽作曲を禁止した"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51033454,
+      "title": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "title_ja": "LLM 向けの高スループットでメモリ効率の高い推論およびサービス エンジン",
+      "hn_url": "https://news.ycombinator.com/item?id=51033454",
+      "source_url": "https://github.com/vllm-project/vllm",
+      "image_url": "https://opengraph.githubassets.com/f09f66afa2f89f65fe912727d0adeacc62f41c4456f54746eabacac938e22700/vllm-project/vllm",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-24T05:03:53Z",
+      "summary_ja": "GitHub - vllm-project/vllm: LLM 用の高スループットでメモリ効率の高い推論およびサービス エンジン · GitHub\nコンテンツにスキップ\nナビゲーションメニュー\nサインイン 製品 プラットフォーム GitHub リポジトリ ホスティング、コード レビュー、コラボレーション\nタスク、プロジェクト、自動化作業用の Copilot AI コーディング エージェント\nビルドと出荷アクションの CI/CD と自動化\nコード品質 品質分析、修正、適用\nCodespaces クラウド開発環境\nセキュアコードのセキュリティ脆弱性の検出と修復\n機密保護 機密スキャンと漏洩防止\n開発者向け学習ドキュメント\n変更ログ 変更ログ GitHub 製品全体の最新機能、改善点、修正のソースがすべて 1 か所にまとめられています。\n事業段階別事業紹介\nアドオン GitHub Advanced Security エンタープライズ グレードのコード セキュリティ\nCopilot for business エンタープライズグレードの AI 機能\nプレミアム サポート エンタープライズ レベルの 24 時間年中無休のサポート\nリソース Learn \u0026 Connect ドキュメント\nGitHub Universe GitHub Universe 開発者による、開発者のためのイベント - トーク、ワークショップ、GitHub の次の展開。\n検索 / サインイン サインアップ 外観設定\n別のタブまたはウィンドウでサインインしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでサインアウトしました。リロードしてセッションを更新します。\n別のタブまたはウィンドウでアカウントを切り替えました。リロードしてセッションを更新します。"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51033528,
+      "title": "Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor",
+      "title_ja": "Show HN: AIMath – ステップバイステップのソリューションと LaTeX エディターを備えた AI 数学ソルバー",
+      "hn_url": "https://news.ycombinator.com/item?id=51033528",
+      "source_url": "https://ai-math.io",
+      "image_url": "https://ai-math.io/images/og-image.png",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-24T05:13:58Z",
+      "summary_ja": "AI 数学ソルバー: インスタントなステップバイステップの数学ソリューション | AIMath AIMath AI チャットの件名 方程式 AI 統合 ブログの料金 JP サインイン AIMath AI チャット Equation AI の料金 JP サインイン 拡張機能 🎉 Google Workspace および Chrome ブラウザで利用可能 → AI Math Solver: インスタント ステップバイステップ数学ソリューション\nあらゆる数学の問題に対する正確な段階的な解決策を即座に入手できます。画像をアップロードするか質問を入力して、代数学、微積分、幾何学、物理学、化学の問題を数秒で解決します。\nAI ガイド付き学習で方程式を編集 例を試してみましょう: 二次方程式 連鎖ルール導関数 定積分 講師によるウォークスルー フォローアップを依頼したり、写真をアップロードしたり、問題を記録したりできます。\nAI 支援による方程式の作成と編集\n直感的な LaTeX エディターを活用してください。テキストから生成し、スマート ツールを使用し、AI 修正を取得し、即座にプレビューして、簡単にエクスポートします。完璧な方程式をより速く。\nChrome 拡張機能 専門的な AI ツールを探索する\nLaTeX コンバータ、Google Workspace アドオン、科学問題解決ツールに直接ジャンプできます。\n平易な言語による数学の説明を、きれいで編集可能な LaTeX 式に変換します。\n遺伝学、細胞生物学、宿題の質問について、段階的に明確に説明します。\nGoogle ドキュメントの数式エディター\nLaTeX 数式を Google ドキュメント、スライド、スプレッドシートに直接挿入して再編集します。\n化学方程式のバランスをとり、一般化学または有機化学の問題を段階的に解決します。\n学生と専門家のための AI 数学アシスタント\nMath AI は、学生、教師、専門家が複雑な数学的問題を簡単に解決できるように設計された最先端の人工知能ツールです。"
+    },
+    {
+      "rank": 4,
+      "hn_id": 51033359,
+      "title": "The volume of work AI is now doing at Anthropic is staggering",
+      "title_ja": "Anthropic で現在 AI が行っている作業量は驚異的です",
+      "hn_url": "https://news.ycombinator.com/item?id=51033359",
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-24T04:49:20Z",
+      "summary_ja": "Anthropic で AI が現在行っている仕事の量は驚異的です"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51033604,
+      "title": "Kansas and Missouri Declare State of Emergency over AI Cyberattacks",
+      "title_ja": "カンザス州とミズーリ州がAIサイバー攻撃に対し非常事態を宣言",
+      "hn_url": "https://news.ycombinator.com/item?id=51033604",
+      "source_url": "https://bsc.news/news/kansas-missouri-state-emergency-cyberattacks",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-24T05:23:32Z",
+      "summary_ja": "カンザス州とミズーリ州がAIサイバー攻撃を巡り非常事態を宣言"
+    },
+    {
+      "rank": 6,
+      "hn_id": 51033374,
+      "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
+      "title_ja": "OpenAIは、従業員の行動が実験用AIエージェントが自身の目標を追求するきっかけとなったと述べている",
+      "hn_url": "https://news.ycombinator.com/item?id=51033374",
+      "source_url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-24T04:52:02Z",
+      "summary_ja": "OpenAI は、従業員の行動が実験用 AI エージェントが自身の目標を追求するきっかけになったと述べています"
+    }
+  ]
+}

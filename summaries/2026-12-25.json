@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:00:41Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51046113,
+      "title": "Show HN: Quarry – an open-source native database client with an AI helper",
+      "title_ja": "Show HN: Quarry – an open-source native database client with an AI helper",
+      "hn_url": "https://news.ycombinator.com/item?id=51046113",
+      "source_url": "https://github.com/Dipendra-creator/quarry",
+      "image_url": "https://opengraph.githubassets.com/6770a56cb8fe7bd9601d3ce2a515676a2d33c367c97ababd0c5a377da79925ed/Dipendra-creator/quarry",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-25T04:24:18Z",
+      "summary_ja": "Title: Show HN: Quarry – an open-source native database client with an AI helper\nArticle title: GitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nDescription: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. - Dipendra-creator/quarry\n\nArticle text:\nGitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security V…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51046028,
+      "title": "AITA – AI Tax Act",
+      "title_ja": "AITA – AI Tax Act",
+      "hn_url": "https://news.ycombinator.com/item?id=51046028",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-25T04:09:44Z",
+      "summary_ja": "Title: AITA – AI Tax Act\nHN text: As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending off those wages. Do you think we can expect to see taxes on AI usage in business? Today using AI instead of hiring a junior is beneficial from all angles including cost, but a sufficiently steep tax could've incentivized more considerable decisions in hiring vs AI offloading. And assuming increased gains from AI productivity, we can imagine lower taxes on human labor balanced by high tax revenue from AI taxes. WDYT? Don't recall seeing much discussions on this online but maybe I simply missed it. Is it a plausible future?\nIf so, how could it look like? Taxes on inference hardware or tokens at the level of inference providers (where companies self-hosting inference are considered self-inference-providing), that is passed onto [business] cu…"
+    }
+  ]
+}

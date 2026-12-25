@@ -1,9 +1,49 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:04:17Z",
+  "generated_at": "2026-12-25T19:13:40Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51052341,
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "title_ja": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51052341",
+      "source_url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/ap26359400014266.jpg?c=16x9\u0026q=w_800,c_fill",
+      "score": 8,
+      "final_score": 14,
+      "comments": 6,
+      "posted_at": "2026-12-25T18:29:40Z",
+      "summary_ja": "Title: Pope Leo's Christmas message: 'Wake-up call' needed on AI\nArticle title: Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI | CNN\nDescription: Pope Leo says the world needs a “wake-up call” about the advances of technology and disregard for international law, using his Christmas Day message to warn about the risks of artificial intelligence and misuse of power.\n\nArticle text:\nPope Leo’s Christmas message: ‘Wake-up call’ needed on AI | CNN\nAd Feedback\nCNN values your feedback\nClose icon\nWorld\nAfrica\nAmericas\nAsia\nAustralia\nChina\nEurope\nIndia\nMiddle East\nUnited Kingdom\nMore\nAfrica\nAmericas\nAsia\nAustralia\nChina\nEurope\nIndia\nMiddle East\nUnited Kingdom\nWatch\nListen\nSubscribe\nDownload app\nGet app\nSign in\nMy Account\nSettings\nListen\nAll There Is with Anderson Cooper\nChasing Life with Dr. Sanjay Gupta\nThe Assignment with Audie Cornish\nTerms of Service with Clare Duffy\nWorld\n3 min re…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51052260,
+      "title": "Ask HN: How much do you review AI code?",
+      "title_ja": "Ask HN: How much do you review AI code?",
+      "hn_url": "https://news.ycombinator.com/item?id=51052260",
+      "source_url": "",
+      "score": 4,
+      "final_score": 5,
+      "comments": 1,
+      "posted_at": "2026-12-25T18:22:08Z",
+      "summary_ja": "Title: Ask HN: How much do you review AI code?\nHN text: I used to review every line of my own code and my peers’. With AI, I had to stop reading all code changes. It was exhausting. These days, I skim and look for incorrect assumptions. I settle for a high-level understanding of how the codebase works (at the level of a sequence diagram). It feels like all I can do to keep up with the rate of change. How do you navigate this?"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51052232,
+      "title": "Ask HN: Why Is Claude \"Lazy\"?",
+      "title_ja": "Ask HN: Why Is Claude \"Lazy\"?",
+      "hn_url": "https://news.ycombinator.com/item?id=51052232",
+      "source_url": "",
+      "score": 4,
+      "final_score": 5,
+      "comments": 2,
+      "posted_at": "2026-12-25T18:19:12Z",
+      "summary_ja": "Title: Ask HN: Why Is Claude \"Lazy\"?\nHN text: Over and over again I hear about Claude picking the lazy fix over doing it properly. In my half year using various other models (Neon, DeepSeek v4, incl. various open models via local inference) I have never run into an issue where the model was \"lazy\". Certainly smaller local models would often have shorter attention windows and lack the depth of knowledge endemic to larger frontier models, but again, I've never had an issue where a shortcut was taken. Why do you put up with this sort of behaviour, and how can you justify it when 1) the model has trillions of parameters, and 2) you're paying actual money for this? Is it ignorance? Limited exposure to other models? Do those users believe other models have the same laziness issues?"
+    },
+    {
+      "rank": 4,
       "hn_id": 51048479,
       "title": "A better way to secure LLM agents",
       "title_ja": "A better way to secure LLM agents",
@@ -17,7 +57,21 @@
       "summary_ja": "Title: A better way to secure LLM agents\nArticle title: A better way to secure your agents · Computronium\nDescription: Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\n\nArticle text:\ncomputronium Product Features Solutions Docs Blog GitHub\nInstall Product Features Solutions Docs Blog GitHub\nInstall Blog\nA better way to secure your agents\nGive agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\nDecember 25, 2026 · causaLens Labs\nSay you have a coding agent that builds features, runs tests, and helps operate your stack. You want it to inspect production logs when something breaks, deploy merged commits, and cut signed releases. Most teams wire that up the same way: they hand…"
     },
     {
-      "rank": 2,
+      "rank": 5,
+      "hn_id": 51052381,
+      "title": "AgentTrail – See what Claude Code, Codex and Aider did on your machine",
+      "title_ja": "AgentTrail – See what Claude Code, Codex and Aider did on your machine",
+      "hn_url": "https://news.ycombinator.com/item?id=51052381",
+      "source_url": "https://github.com/Cod3XdecodE/agenttrail",
+      "image_url": "https://opengraph.githubassets.com/143bbb816d797c5864183cc6e1200c57e45483ad8ea4a6aac5873f14c025f6b3/Cod3XdecodE/agenttrail",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-25T18:34:09Z",
+      "summary_ja": "Title: AgentTrail – See what Claude Code, Codex and Aider did on your machine\nArticle title: GitHub - Cod3XdecodE/agenttrail: See everything your AI coding agents did. Local dashboard for Claude Code, Codex CLI and Aider sessions: timeline, diffs, commands, tokens. No telemetry. · GitHub\nDescription: See everything your AI coding agents did. Local dashboard for Claude Code, Codex CLI and Aider sessions: timeline, diffs, commands, tokens. No telemetry. - Cod3XdecodE/agenttrail\n\nArticle text:\nGitHub - Cod3XdecodE/agenttrail: See everything your AI coding agents did. Local dashboard for Claude Code, Codex CLI and Aider sessions: timeline, diffs, commands, tokens. No telemetry. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD a…"
+    },
+    {
+      "rank": 6,
       "hn_id": 51048291,
       "title": "More AI requires more mathematicians",
       "title_ja": "More AI requires more mathematicians",
@@ -30,7 +84,34 @@
       "summary_ja": "Title: More AI requires more mathematicians"
     },
     {
-      "rank": 3,
+      "rank": 7,
+      "hn_id": 51052514,
+      "title": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
+      "title_ja": "Oracle weighs more than 41,000 job cuts amid AI spending surge",
+      "hn_url": "https://news.ycombinator.com/item?id=51052514",
+      "source_url": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-25T18:45:37Z",
+      "summary_ja": "Title: Oracle weighs more than 41,000 job cuts amid AI spending surge"
+    },
+    {
+      "rank": 8,
+      "hn_id": 51052631,
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
+      "title_ja": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
+      "hn_url": "https://news.ycombinator.com/item?id=51052631",
+      "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-25T18:57:37Z",
+      "summary_ja": "Title: Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD\nArticle title: Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation | Cloudflare Blog\nDescription: Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.\n\nArticle text:\nBeyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation | Cloudflare Blog\nSkip to content All Categories AI\nLogin Dashboard Contact Sales Blog AI Developers Inference +2 Show 2 more tags 5 Tags Show 5 tags Post Tags\nAI Developers Inference Infrastructure Workers AI\nAutomatic Platform Optimization\nCloudflare One User Risk Score\nBeyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation\nKaushik Chatterjee and Kevin Fl…"
+    },
+    {
+      "rank": 9,
       "hn_id": 51048403,
       "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
       "title_ja": "Bitter Lesson-proof primitives for trustworthy AI agents",
@@ -44,7 +125,7 @@
       "summary_ja": "Title: Bitter Lesson-proof primitives for trustworthy AI agents\nDescription: Agent fleets are scaling past human oversight. A harness\n\nArticle text:\nSkip to main content\nDownload logo as .svg Download logomark as .svg Go to press kit Products Customers Resources Enterprise Pricing 30.4k Sign in Start free\n/Pydantic AI Bitter Lesson-proof primitives for building trustworthy agents\nHuman reflections on the shifting responsibilities of agent harnesses as we enter 2027\n30 mins 2026/12/24\nAs Markdown\nLast Tuesday (December 22), to close out the year of the agent harness, we announced the 1.0 release of Pydantic AI Harness and Pax , our harness SDK and terminal agent built on Pydantic AI . Since its initial v0 release in June, the Harness SDK has grown to 100+ production-grade capabilities and integrations, including more than a dozen sandboxes and durable execution engines, computer and brows…"
     },
     {
-      "rank": 4,
+      "rank": 10,
       "hn_id": 51048426,
       "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
       "title_ja": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
@@ -58,7 +139,7 @@
       "summary_ja": "Title: Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)\nArticle title: GitHub - ZainYoussef/Ephem: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. · GitHub\nDescription: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. - ZainYoussef/Ephem\n\nArticle text:\nGitHub - ZainYoussef/Ephem: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collabora…"
     },
     {
-      "rank": 5,
+      "rank": 11,
       "hn_id": 51046113,
       "title": "Show HN: Quarry – an open-source native database client with an AI helper",
       "title_ja": "Show HN: Quarry – an open-source native database client with an AI helper",
@@ -72,7 +153,20 @@
       "summary_ja": "Title: Show HN: Quarry – an open-source native database client with an AI helper\nArticle title: GitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nDescription: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. - Dipendra-creator/quarry\n\nArticle text:\nGitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security V…"
     },
     {
-      "rank": 6,
+      "rank": 12,
+      "hn_id": 51052740,
+      "title": "Ask HN: Do you fear AI doom? What do you do against it? What can I do aganst it?",
+      "title_ja": "Ask HN: Do you fear AI doom? What do you do against it? What can I do aganst it?",
+      "hn_url": "https://news.ycombinator.com/item?id=51052740",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-25T19:07:39Z",
+      "summary_ja": "Title: Ask HN: Do you fear AI doom? What do you do against it? What can I do aganst it?"
+    },
+    {
+      "rank": 13,
       "hn_id": 51046028,
       "title": "AITA – AI Tax Act",
       "title_ja": "AITA – AI Tax Act",
@@ -85,7 +179,7 @@
       "summary_ja": "Title: AITA – AI Tax Act\nHN text: As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending off those wages. Do you think we can expect to see taxes on AI usage in business? Today using AI instead of hiring a junior is beneficial from all angles including cost, but a sufficiently steep tax could've incentivized more considerable decisions in hiring vs AI offloading. And assuming increased gains from AI productivity, we can imagine lower taxes on human labor balanced by high tax revenue from AI taxes. WDYT? Don't recall seeing much discussions on this online but maybe I simply missed it. Is it a plausible future?\nIf so, how could it look like? Taxes on inference hardware or tokens at the level of inference providers (where companies self-hosting inference are considered self-inference-providing), that is passed onto [business] cu…"
     },
     {
-      "rank": 7,
+      "rank": 14,
       "hn_id": 51048593,
       "title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
       "title_ja": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",

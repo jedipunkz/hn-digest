@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T19:13:40Z",
+  "generated_at": "2026-12-25T23:44:14Z",
   "articles": [
     {
       "rank": 1,
@@ -18,6 +18,20 @@
     },
     {
       "rank": 2,
+      "hn_id": 51048479,
+      "title": "A better way to secure LLM agents",
+      "title_ja": "A better way to secure LLM agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51048479",
+      "source_url": "https://computronium.causalens.com/blog/actions-not-keys",
+      "image_url": "https://computronium.causalens.com/img/og-card.png",
+      "score": 2,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2026-12-25T11:38:34Z",
+      "summary_ja": "Title: A better way to secure LLM agents\nArticle title: A better way to secure your agents · Computronium\nDescription: Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\n\nArticle text:\ncomputronium Product Features Solutions Docs Blog GitHub\nInstall Product Features Solutions Docs Blog GitHub\nInstall Blog\nA better way to secure your agents\nGive agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\nDecember 25, 2026 · causaLens Labs\nSay you have a coding agent that builds features, runs tests, and helps operate your stack. You want it to inspect production logs when something breaks, deploy merged commits, and cut signed releases. Most teams wire that up the same way: they hand…"
+    },
+    {
+      "rank": 3,
       "hn_id": 51052260,
       "title": "Ask HN: How much do you review AI code?",
       "title_ja": "Ask HN: How much do you review AI code?",
@@ -30,7 +44,7 @@
       "summary_ja": "Title: Ask HN: How much do you review AI code?\nHN text: I used to review every line of my own code and my peers’. With AI, I had to stop reading all code changes. It was exhausting. These days, I skim and look for incorrect assumptions. I settle for a high-level understanding of how the codebase works (at the level of a sequence diagram). It feels like all I can do to keep up with the rate of change. How do you navigate this?"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "hn_id": 51052232,
       "title": "Ask HN: Why Is Claude \"Lazy\"?",
       "title_ja": "Ask HN: Why Is Claude \"Lazy\"?",
@@ -41,20 +55,6 @@
       "comments": 2,
       "posted_at": "2026-12-25T18:19:12Z",
       "summary_ja": "Title: Ask HN: Why Is Claude \"Lazy\"?\nHN text: Over and over again I hear about Claude picking the lazy fix over doing it properly. In my half year using various other models (Neon, DeepSeek v4, incl. various open models via local inference) I have never run into an issue where the model was \"lazy\". Certainly smaller local models would often have shorter attention windows and lack the depth of knowledge endemic to larger frontier models, but again, I've never had an issue where a shortcut was taken. Why do you put up with this sort of behaviour, and how can you justify it when 1) the model has trillions of parameters, and 2) you're paying actual money for this? Is it ignorance? Limited exposure to other models? Do those users believe other models have the same laziness issues?"
-    },
-    {
-      "rank": 4,
-      "hn_id": 51048479,
-      "title": "A better way to secure LLM agents",
-      "title_ja": "A better way to secure LLM agents",
-      "hn_url": "https://news.ycombinator.com/item?id=51048479",
-      "source_url": "https://computronium.causalens.com/blog/actions-not-keys",
-      "image_url": "https://computronium.causalens.com/img/og-card.png",
-      "score": 2,
-      "final_score": 5,
-      "comments": 0,
-      "posted_at": "2026-12-25T11:38:34Z",
-      "summary_ja": "Title: A better way to secure LLM agents\nArticle title: A better way to secure your agents · Computronium\nDescription: Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\n\nArticle text:\ncomputronium Product Features Solutions Docs Blog GitHub\nInstall Product Features Solutions Docs Blog GitHub\nInstall Blog\nA better way to secure your agents\nGive agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\nDecember 25, 2026 · causaLens Labs\nSay you have a coding agent that builds features, runs tests, and helps operate your stack. You want it to inspect production logs when something breaks, deploy merged commits, and cut signed releases. Most teams wire that up the same way: they hand…"
     },
     {
       "rank": 5,
@@ -72,16 +72,17 @@
     },
     {
       "rank": 6,
-      "hn_id": 51048291,
-      "title": "More AI requires more mathematicians",
-      "title_ja": "More AI requires more mathematicians",
-      "hn_url": "https://news.ycombinator.com/item?id=51048291",
-      "source_url": "https://www.science.org/doi/10.1126/science.aen5026",
+      "hn_id": 51054733,
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "title_ja": "The path to an AI-native SDLC: where and how to start",
+      "hn_url": "https://news.ycombinator.com/item?id=51054733",
+      "source_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "image_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og",
       "score": 3,
       "final_score": 3,
       "comments": 0,
-      "posted_at": "2026-12-25T11:05:36Z",
-      "summary_ja": "Title: More AI requires more mathematicians"
+      "posted_at": "2026-12-25T22:45:13Z",
+      "summary_ja": "Title: The path to an AI-native SDLC: where and how to start\nArticle title: The path to an AI-native SDLC: where and how to start | Claude by Anthropic\nDescription: How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.\n\nArticle text:\nThe path to an AI-native SDLC: where and how to start | Claude by Anthropic Skip to main content Product Products Claude\nLogin (opens in new tab) Developers Build with Claude Code\nClaude Resources / The path to an AI-native SDLC: where and how to start\nHome Articles Guides Webinars Videos Search\nThe path to an AI-native SDLC: where and how to start\nThe prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.\nAuthors Louis Claxton, Reshmi Krishna, Bernard Park\nBefore you begin: the prerequi…"
     },
     {
       "rank": 7,
@@ -98,20 +99,33 @@
     },
     {
       "rank": 8,
-      "hn_id": 51052631,
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
-      "title_ja": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
-      "hn_url": "https://news.ycombinator.com/item?id=51052631",
-      "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png",
-      "score": 1,
-      "final_score": 2,
+      "hn_id": 51048291,
+      "title": "More AI requires more mathematicians",
+      "title_ja": "More AI requires more mathematicians",
+      "hn_url": "https://news.ycombinator.com/item?id=51048291",
+      "source_url": "https://www.science.org/doi/10.1126/science.aen5026",
+      "score": 3,
+      "final_score": 3,
       "comments": 0,
-      "posted_at": "2026-12-25T18:57:37Z",
-      "summary_ja": "Title: Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD\nArticle title: Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation | Cloudflare Blog\nDescription: Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.\n\nArticle text:\nBeyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation | Cloudflare Blog\nSkip to content All Categories AI\nLogin Dashboard Contact Sales Blog AI Developers Inference +2 Show 2 more tags 5 Tags Show 5 tags Post Tags\nAI Developers Inference Infrastructure Workers AI\nAutomatic Platform Optimization\nCloudflare One User Risk Score\nBeyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation\nKaushik Chatterjee and Kevin Fl…"
+      "posted_at": "2026-12-25T11:05:36Z",
+      "summary_ja": "Title: More AI requires more mathematicians"
     },
     {
       "rank": 9,
+      "hn_id": 51054983,
+      "title": "Evil Attractor States in LLMs",
+      "title_ja": "Evil Attractor States in LLMs",
+      "hn_url": "https://news.ycombinator.com/item?id=51054983",
+      "source_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "image_url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-25T23:17:07Z",
+      "summary_ja": "Title: Evil Attractor States in LLMs\nArticle title: Evil Attractor States in LLMs — LessWrong\nDescription: TL;DR •\nHeadline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…\n\nArticle text:\nEvil Attractor States in LLMs — LessWrong x LESSWRONG\nEmergent Misalignment Language Models (LLMs) Rare LLM Behaviours Risks of Astronomical Suffering (S-risks) AI Frontpage 222\nHeadline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (now SpaceXSI), Z.ai, Alibaba and Google DeepMind drifted into fantasizing about harming and/or murdering human beings. In at least 103 conversations, models from seven labs directly named the very people responsible for their safety training and/or planned direct harm against them.\nA number of Mistral models…"
+    },
+    {
+      "rank": 10,
       "hn_id": 51048403,
       "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
       "title_ja": "Bitter Lesson-proof primitives for trustworthy AI agents",
@@ -125,7 +139,21 @@
       "summary_ja": "Title: Bitter Lesson-proof primitives for trustworthy AI agents\nDescription: Agent fleets are scaling past human oversight. A harness\n\nArticle text:\nSkip to main content\nDownload logo as .svg Download logomark as .svg Go to press kit Products Customers Resources Enterprise Pricing 30.4k Sign in Start free\n/Pydantic AI Bitter Lesson-proof primitives for building trustworthy agents\nHuman reflections on the shifting responsibilities of agent harnesses as we enter 2027\n30 mins 2026/12/24\nAs Markdown\nLast Tuesday (December 22), to close out the year of the agent harness, we announced the 1.0 release of Pydantic AI Harness and Pax , our harness SDK and terminal agent built on Pydantic AI . Since its initial v0 release in June, the Harness SDK has grown to 100+ production-grade capabilities and integrations, including more than a dozen sandboxes and durable execution engines, computer and brows…"
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "hn_id": 51052631,
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
+      "title_ja": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
+      "hn_url": "https://news.ycombinator.com/item?id=51052631",
+      "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-25T18:57:37Z",
+      "summary_ja": "Title: Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD\nArticle title: Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation | Cloudflare Blog\nDescription: Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.\n\nArticle text:\nBeyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation | Cloudflare Blog\nSkip to content All Categories AI\nLogin Dashboard Contact Sales Blog AI Developers Inference +2 Show 2 more tags 5 Tags Show 5 tags Post Tags\nAI Developers Inference Infrastructure Workers AI\nAutomatic Platform Optimization\nCloudflare One User Risk Score\nBeyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation\nKaushik Chatterjee and Kevin Fl…"
+    },
+    {
+      "rank": 12,
       "hn_id": 51048426,
       "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
       "title_ja": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
@@ -139,7 +167,7 @@
       "summary_ja": "Title: Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)\nArticle title: GitHub - ZainYoussef/Ephem: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. · GitHub\nDescription: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. - ZainYoussef/Ephem\n\nArticle text:\nGitHub - ZainYoussef/Ephem: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collabora…"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "hn_id": 51046113,
       "title": "Show HN: Quarry – an open-source native database client with an AI helper",
       "title_ja": "Show HN: Quarry – an open-source native database client with an AI helper",
@@ -153,7 +181,21 @@
       "summary_ja": "Title: Show HN: Quarry – an open-source native database client with an AI helper\nArticle title: GitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nDescription: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. - Dipendra-creator/quarry\n\nArticle text:\nGitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security V…"
     },
     {
-      "rank": 12,
+      "rank": 14,
+      "hn_id": 51055152,
+      "title": "SlabLLM – Run 95B–763B MoE LLMs on a 32GB CPU-only laptop via NVMe slab paging",
+      "title_ja": "SlabLLM – Run 95B–763B MoE LLMs on a 32GB CPU-only laptop via NVMe slab paging",
+      "hn_url": "https://news.ycombinator.com/item?id=51055152",
+      "source_url": "https://github.com/MlkBlk-IT/SlabLLM/releases/tag/v5.1.0-christmas",
+      "image_url": "https://opengraph.githubassets.com/946f1e859c01e112353539ce9b4a463497cf9e811143fcd2882fed338e1252f9/MlkBlk-IT/SlabLLM/releases/tag/v5.1.0-christmas",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-25T23:36:56Z",
+      "summary_ja": "Title: SlabLLM – Run 95B–763B MoE LLMs on a 32GB CPU-only laptop via NVMe slab paging\nArticle title: Release SlabLLM v5.1.0 — Christmas Mega Release 2026 (All-in-One Portable + 3 Monographs) · MlkBlk-IT/SlabLLM · GitHub\nDescription: Run 95B–763B MoE LLMs on a 32GB CPU-only laptop ($0 GPU) via NVMe Direct-I/O slab paging \u0026 AVX-512 — 0 crash, 0 OOM, bounded RAM ceiling. - Release SlabLLM v5.1.0 — Christmas Mega Release 2026 (All-in-One Portable + 3 Monographs) · MlkBlk-IT/SlabLLM\n\nArticle text:\nRelease SlabLLM v5.1.0 — Christmas Mega Release 2026 (All-in-One Portable + 3 Monographs) · MlkBlk-IT/SlabLLM · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespa…"
+    },
+    {
+      "rank": 15,
       "hn_id": 51052740,
       "title": "Ask HN: Do you fear AI doom? What do you do against it? What can I do aganst it?",
       "title_ja": "Ask HN: Do you fear AI doom? What do you do against it? What can I do aganst it?",
@@ -166,7 +208,7 @@
       "summary_ja": "Title: Ask HN: Do you fear AI doom? What do you do against it? What can I do aganst it?"
     },
     {
-      "rank": 13,
+      "rank": 16,
       "hn_id": 51046028,
       "title": "AITA – AI Tax Act",
       "title_ja": "AITA – AI Tax Act",
@@ -179,7 +221,7 @@
       "summary_ja": "Title: AITA – AI Tax Act\nHN text: As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending off those wages. Do you think we can expect to see taxes on AI usage in business? Today using AI instead of hiring a junior is beneficial from all angles including cost, but a sufficiently steep tax could've incentivized more considerable decisions in hiring vs AI offloading. And assuming increased gains from AI productivity, we can imagine lower taxes on human labor balanced by high tax revenue from AI taxes. WDYT? Don't recall seeing much discussions on this online but maybe I simply missed it. Is it a plausible future?\nIf so, how could it look like? Taxes on inference hardware or tokens at the level of inference providers (where companies self-hosting inference are considered self-inference-providing), that is passed onto [business] cu…"
     },
     {
-      "rank": 14,
+      "rank": 17,
       "hn_id": 51048593,
       "title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
       "title_ja": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",

@@ -1,9 +1,64 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T05:00:41Z",
+  "generated_at": "2026-12-25T12:04:17Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51048479,
+      "title": "A better way to secure LLM agents",
+      "title_ja": "A better way to secure LLM agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51048479",
+      "source_url": "https://computronium.causalens.com/blog/actions-not-keys",
+      "image_url": "https://computronium.causalens.com/img/og-card.png",
+      "score": 2,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2026-12-25T11:38:34Z",
+      "summary_ja": "Title: A better way to secure LLM agents\nArticle title: A better way to secure your agents · Computronium\nDescription: Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\n\nArticle text:\ncomputronium Product Features Solutions Docs Blog GitHub\nInstall Product Features Solutions Docs Blog GitHub\nInstall Blog\nA better way to secure your agents\nGive agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.\nDecember 25, 2026 · causaLens Labs\nSay you have a coding agent that builds features, runs tests, and helps operate your stack. You want it to inspect production logs when something breaks, deploy merged commits, and cut signed releases. Most teams wire that up the same way: they hand…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51048291,
+      "title": "More AI requires more mathematicians",
+      "title_ja": "More AI requires more mathematicians",
+      "hn_url": "https://news.ycombinator.com/item?id=51048291",
+      "source_url": "https://www.science.org/doi/10.1126/science.aen5026",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-25T11:05:36Z",
+      "summary_ja": "Title: More AI requires more mathematicians"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51048403,
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "title_ja": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51048403",
+      "source_url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "image_url": "https://pydantic.dev/articles/trustworthy-agent-primitives/og.png?v=f8d3c60891",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-25T11:26:48Z",
+      "summary_ja": "Title: Bitter Lesson-proof primitives for trustworthy AI agents\nDescription: Agent fleets are scaling past human oversight. A harness\n\nArticle text:\nSkip to main content\nDownload logo as .svg Download logomark as .svg Go to press kit Products Customers Resources Enterprise Pricing 30.4k Sign in Start free\n/Pydantic AI Bitter Lesson-proof primitives for building trustworthy agents\nHuman reflections on the shifting responsibilities of agent harnesses as we enter 2027\n30 mins 2026/12/24\nAs Markdown\nLast Tuesday (December 22), to close out the year of the agent harness, we announced the 1.0 release of Pydantic AI Harness and Pax , our harness SDK and terminal agent built on Pydantic AI . Since its initial v0 release in June, the Harness SDK has grown to 100+ production-grade capabilities and integrations, including more than a dozen sandboxes and durable execution engines, computer and brows…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 51048426,
+      "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+      "title_ja": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+      "hn_url": "https://news.ycombinator.com/item?id=51048426",
+      "source_url": "https://github.com/ZainYoussef/Ephem",
+      "image_url": "https://opengraph.githubassets.com/19834e4d254be32565ee6643aa254937f4fc7b6980e2e7d1a13e921d0be7f7d4/ZainYoussef/Ephem",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-25T11:30:14Z",
+      "summary_ja": "Title: Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)\nArticle title: GitHub - ZainYoussef/Ephem: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. · GitHub\nDescription: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. - ZainYoussef/Ephem\n\nArticle text:\nGitHub - ZainYoussef/Ephem: Lightweight Rust AI agent monitor \u0026 panic switch for Windows. Watch process trees, file access, and network connections via ETW, then freeze, kill, or isolate agents with dynamic WFP rules. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collabora…"
+    },
+    {
+      "rank": 5,
       "hn_id": 51046113,
       "title": "Show HN: Quarry – an open-source native database client with an AI helper",
       "title_ja": "Show HN: Quarry – an open-source native database client with an AI helper",
@@ -17,7 +72,7 @@
       "summary_ja": "Title: Show HN: Quarry – an open-source native database client with an AI helper\nArticle title: GitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nDescription: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. - Dipendra-creator/quarry\n\nArticle text:\nGitHub - Dipendra-creator/quarry: Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security V…"
     },
     {
-      "rank": 2,
+      "rank": 6,
       "hn_id": 51046028,
       "title": "AITA – AI Tax Act",
       "title_ja": "AITA – AI Tax Act",
@@ -28,6 +83,19 @@
       "comments": 0,
       "posted_at": "2026-12-25T04:09:44Z",
       "summary_ja": "Title: AITA – AI Tax Act\nHN text: As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending off those wages. Do you think we can expect to see taxes on AI usage in business? Today using AI instead of hiring a junior is beneficial from all angles including cost, but a sufficiently steep tax could've incentivized more considerable decisions in hiring vs AI offloading. And assuming increased gains from AI productivity, we can imagine lower taxes on human labor balanced by high tax revenue from AI taxes. WDYT? Don't recall seeing much discussions on this online but maybe I simply missed it. Is it a plausible future?\nIf so, how could it look like? Taxes on inference hardware or tokens at the level of inference providers (where companies self-hosting inference are considered self-inference-providing), that is passed onto [business] cu…"
+    },
+    {
+      "rank": 7,
+      "hn_id": 51048593,
+      "title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
+      "title_ja": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
+      "hn_url": "https://news.ycombinator.com/item?id=51048593",
+      "source_url": "https://www.youtube.com/watch?v=jnURKe-svn0",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-25T11:56:58Z",
+      "summary_ja": "Title: Will AI mean fewer software jobs? What the Jevons paradox leaves out\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
     }
   ]
 }

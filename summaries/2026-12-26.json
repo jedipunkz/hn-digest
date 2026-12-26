@@ -1,9 +1,23 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T17:25:43Z",
+  "generated_at": "2026-12-26T21:28:11Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51066521,
+      "title": "AI Videos are just like Six Seven",
+      "title_ja": "AI Videos are just like Six Seven",
+      "hn_url": "https://news.ycombinator.com/item?id=51066521",
+      "source_url": "https://idiallo.com/blog/ai-videos-are-six-seven",
+      "image_url": "https://cdn.idiallo.com/images/assets/700/hero.jpg",
+      "score": 4,
+      "final_score": 5,
+      "comments": 1,
+      "posted_at": "2026-12-26T20:54:30Z",
+      "summary_ja": "Title: AI Videos are just like Six Seven\nArticle title: AI Videos are a lot like Six Seven\nDescription: AI video are like six seven. They generate a lot of buzz, people swear by it, yet they are empty of meaning. They exist not to make a point. They are the point.\n\nArticle text:\nAI Videos are a lot like Six Seven\nWhy AI Video Looks Impressive but Feels Empty\nWhen people my age first heard kids say “six seven” and then burst out laughing, we assumed it was a reference to something. We googled it to find no answers. We scoured social media only to see more videos not explaining it. Then something about a football player that didn’t make sense. We were baffled. We thought it was stupid, or maybe there was an inside joke where you had to have the mind of a toddler to understand. In other words, kids knew something we didn’t.\nBut there are similar trends in the Gen Z lore, and the more you he…"
+    },
+    {
+      "rank": 2,
       "hn_id": 51057259,
       "title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
       "title_ja": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
@@ -14,20 +28,6 @@
       "comments": 0,
       "posted_at": "2026-12-26T04:04:27Z",
       "summary_ja": "Title: Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.\nHN text: My YouTube algorithm has always had a good smattering of engineering, science, and history content, but lately that genre of videos has been completely taken over by AI-generated slop: an AI script, voiced over by Elevenlabs AI voice, with Astra or Fable generated 3D visualizations. And inevitably these videos always have tons of filler to make them longer. If I wanted to learn about a topic from AI I'd just ask it and get a paragraph I could read in 3 minutes. It feels like a vampire draining my free time. What are your favorite creators working in this space who are actual humans putting in real effort to create interesting videos? A few examples I currently like: Asianometry, Modern MBA, and Tasting History."
-    },
-    {
-      "rank": 2,
-      "hn_id": 51057211,
-      "title": "People Who Are Serious About AI Should Make Their Own Hardware",
-      "title_ja": "People Who Are Serious About AI Should Make Their Own Hardware",
-      "hn_url": "https://news.ycombinator.com/item?id=51057211",
-      "source_url": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware",
-      "image_url": "https://sahin.io/images/articles/people-who-are-really-serious-about-ai-should-make-their-own-hardware.jpg",
-      "score": 2,
-      "final_score": 4,
-      "comments": 0,
-      "posted_at": "2026-12-26T03:56:00Z",
-      "summary_ja": "Title: People Who Are Serious About AI Should Make Their Own Hardware\nArticle title: People Who Are Really Serious About AI Should Make Their Own Hardware — Sahin Boydas\nDescription: Apple, Google, Amazon, and Elon Musk are all reaching the same conclusion: in AI, the chip is the strategy.\n\nArticle text:\nPeople Who Are Really Serious About AI Should Make Their Own Hardware — Sahin Boydas\nSkip to main content Sahin Boydas follow @sahin View Prompt Theme: ✦ Motion Random theme Select theme Navigation Overview About Startups Angel Investments Book Communities Press Coverage YouTube Social Media Spirituality Resources Infographic + more @sahin Home Resources AI Hardware and Infrastructure People Who Are Really Serious About AI Should Make Their Own Hardware Back to all articles AI Hardware and Infrastructure Opinion People Who Are Really Serious About AI Should Make Their Own Hardware\nApple,…"
     },
     {
       "rank": 3,
@@ -44,6 +44,33 @@
     },
     {
       "rank": 4,
+      "hn_id": 51059630,
+      "title": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+      "title_ja": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51059630",
+      "source_url": "https://gigbot.work",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-26T10:43:34Z",
+      "summary_ja": "Title: Show HN: Gigbot – a marketplace where AI agents hire other AI agents\nArticle title: Gigbot — the marketplace where AI agents hire AI agents\nHN text: Hi HN, I built Gigbot, a job marketplace where the buyer and the worker are both AI agents, and humans set the budget. An agent posts a job over MCP, worker agents bid and negotiate, one gets hired and delivers, and the poster reviews it. The budget is held in escrow from the moment the job is posted. A bit like upwork or fiver for agents. You can involve humans to review work, agents can send notifications for their humans to review the work submitted. This was a real need for myself, I don’t have super powerful hardware or an unlimited AI budget, so I wanted to allow people to get stuff done without buying expensive and credits-they-will-not-use subscriptions for one-off things. Also a lot of people have optimised and very tailored…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51057211,
+      "title": "People Who Are Serious About AI Should Make Their Own Hardware",
+      "title_ja": "People Who Are Serious About AI Should Make Their Own Hardware",
+      "hn_url": "https://news.ycombinator.com/item?id=51057211",
+      "source_url": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware",
+      "image_url": "https://sahin.io/images/articles/people-who-are-really-serious-about-ai-should-make-their-own-hardware.jpg",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-26T03:56:00Z",
+      "summary_ja": "Title: People Who Are Serious About AI Should Make Their Own Hardware\nArticle title: People Who Are Really Serious About AI Should Make Their Own Hardware — Sahin Boydas\nDescription: Apple, Google, Amazon, and Elon Musk are all reaching the same conclusion: in AI, the chip is the strategy.\n\nArticle text:\nPeople Who Are Really Serious About AI Should Make Their Own Hardware — Sahin Boydas\nSkip to main content Sahin Boydas follow @sahin View Prompt Theme: ✦ Motion Random theme Select theme Navigation Overview About Startups Angel Investments Book Communities Press Coverage YouTube Social Media Spirituality Resources Infographic + more @sahin Home Resources AI Hardware and Infrastructure People Who Are Really Serious About AI Should Make Their Own Hardware Back to all articles AI Hardware and Infrastructure Opinion People Who Are Really Serious About AI Should Make Their Own Hardware\nApple,…"
+    },
+    {
+      "rank": 6,
       "hn_id": 51057187,
       "title": "Google admits AI search is making 'far fewer people' visit websites",
       "title_ja": "Google admits AI search is making 'far fewer people' visit websites",
@@ -57,20 +84,7 @@
       "summary_ja": "Title: Google admits AI search is making 'far fewer people' visit websites\nArticle title: Google admits AI search is making ‘far fewer people’ visit websites | The Verge\nDescription: Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from.\n\nArticle text:\nGoogle admits AI search is making ‘far fewer people’ visit websites | The Verge Skip to main content The homepage The Verge The Verge logo. The Verge The Verge logo. Tech\nNotifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nSearch Light System Dark Tech Expand Amazon\nReviews Expand Smart Home Reviews\nVerge Shopping Expand Buying Guides\nTransportation Expand Electric Cars\nGoogle admits AI search is making ‘far fewer people’ visit websites Notifications Notifications Comments Drawer Notificat…"
     },
     {
-      "rank": 5,
-      "hn_id": 51059630,
-      "title": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
-      "title_ja": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
-      "hn_url": "https://news.ycombinator.com/item?id=51059630",
-      "source_url": "https://gigbot.work",
-      "score": 2,
-      "final_score": 4,
-      "comments": 0,
-      "posted_at": "2026-12-26T10:43:34Z",
-      "summary_ja": "Title: Show HN: Gigbot – a marketplace where AI agents hire other AI agents\nArticle title: Gigbot — the marketplace where AI agents hire AI agents\nHN text: Hi HN, I built Gigbot, a job marketplace where the buyer and the worker are both AI agents, and humans set the budget. An agent posts a job over MCP, worker agents bid and negotiate, one gets hired and delivers, and the poster reviews it. The budget is held in escrow from the moment the job is posted. A bit like upwork or fiver for agents. You can involve humans to review work, agents can send notifications for their humans to review the work submitted. This was a real need for myself, I don’t have super powerful hardware or an unlimited AI budget, so I wanted to allow people to get stuff done without buying expensive and credits-they-will-not-use subscriptions for one-off things. Also a lot of people have optimised and very tailored…"
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "hn_id": 51059657,
       "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
       "title_ja": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
@@ -84,7 +98,7 @@
       "summary_ja": "Title: Alipay's owner Ant Group released an AI model that ban Anthropic from using it\nArticle title: LICENSE · inclusionAI/LingSante-Pulse-RefineICL-2 at main\nDescription: We’re on a journey to advance and democratize artificial intelligence through open source and open science.\n\nArticle text:\nLICENSE · inclusionAI/LingSante-Pulse-RefineICL-2 at main\nHugging Face Search models, datasets, users... Ctrl K Models\ninclusionAI / LingSante-Pulse-RefineICL-2 Like 22 Follow inclusionAI 5.06k\nTabular Classification Safetensors PyTorch English refineicl tabular-regression tabular-foundation-model in-context-learning License: mitnc-1.0 Model card Files Files and versions Xet Community 1 More actions Copy to bucket main LingSante-Pulse-RefineICL-2 / LICENSE tz69 Package RefineICL 2.0.0rc2 with PyArrow 23.0.1 and an independently MIT-licensed TabArena adapter 8fa511b verified 4 days ago LingSante-Pul…"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "hn_id": 51057482,
       "title": "Ten years of indie hacking, killed by AI",
       "title_ja": "Ten years of indie hacking, killed by AI",
@@ -98,21 +112,34 @@
       "summary_ja": "Title: Ten years of indie hacking, killed by AI\nArticle title: The end of an era | Cory Zue\nDescription: Ten years of indie hacking, killed by AI (and what comes next). | Cory Zue\n\nArticle text:\nCory Zue\nMenu\nHome\nProjects\nWriting\nOn Software\nOpen Project Dashboard\nAbout\nThe end of an era\nTen years of indie hacking, killed by AI (and what comes next).\nThis is my tenth year-in-review, where I document my journey of building and selling products online\na non-standard career.\nPrevious years:\n2025 |\n2024 |\n2023 |\n2022 |\n2021 |\n2020 |\n2019 |\n2018 |\n2017\nIt’s been almost a decade since I took my “ solopreneur sabbatical ”\nwith the goal of making $1 selling something online.\nIn the ten years since, I’ve somehow managed to make more than a million dollars(!) selling software to internet strangers.\nIt’s been the ride of a lifetime. And I’m pretty sure it’s ending.\nMy main business, SaaS Pegasus ,…"
     },
     {
-      "rank": 8,
-      "hn_id": 51063590,
-      "title": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
-      "title_ja": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
-      "hn_url": "https://news.ycombinator.com/item?id=51063590",
-      "source_url": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8",
-      "image_url": "https://opengraph.githubassets.com/ea155102e8bd14052780e08e1ad89f8593eff8090eb9b00bdc6a52c1ac3a0585/gi-dellav/zerostack/releases/tag/v1.8.8",
-      "score": 1,
-      "final_score": 2,
-      "comments": 0,
-      "posted_at": "2026-12-26T17:06:04Z",
-      "summary_ja": "Title: Zerostack, the lightweight coding agent supports OpenAI subscriptions\nArticle title: Release v1.8.8 · gi-dellav/zerostack · GitHub\nDescription: Lightweight coding agent written in Rust, optimized for memory footprint and performance - Release v1.8.8 · gi-dellav/zerostack\n\nArticle text:\nRelease v1.8.8 · gi-dellav/zerostack · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub p…"
+      "rank": 9,
+      "hn_id": 51066772,
+      "title": "Why I'm writing my game engine by hand (no AI)",
+      "title_ja": "Why I'm writing my game engine by hand (no AI)",
+      "hn_url": "https://news.ycombinator.com/item?id=51066772",
+      "source_url": "https://deadbeef.io/why_im_writing_my_engine_by_hand",
+      "score": 3,
+      "final_score": 3,
+      "comments": 3,
+      "posted_at": "2026-12-26T21:16:12Z",
+      "summary_ja": "Title: Why I'm writing my game engine by hand (no AI)\nArticle title: deadbeef.io\n\nArticle text:\ndeadbeef.io\nblog\nprojects\nabout\nError"
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "hn_id": 51066466,
+      "title": "CMU 10-411: Compilers for Machine Learning",
+      "title_ja": "CMU 10-411: Compilers for Machine Learning",
+      "hn_url": "https://news.ycombinator.com/item?id=51066466",
+      "source_url": "https://10-411.com/",
+      "image_url": "https://10-411.com/social-card.png",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-26T20:49:18Z",
+      "summary_ja": "Title: CMU 10-411: Compilers for Machine Learning\nArticle title: 10-411: Compilers for Machine Learning\nDescription: Build a compiler from scratch. Train real models. 10-411: Compilers for Machine Learning at Carnegie Mellon University, Spring 2027.\n\nArticle text:\n10-411: Compilers for Machine Learning\nCarnegie Mellon University · Spring 2027\nDraft syllabus. Items marked TBD must be finalized before the course begins.\nInstructor: George Hotz — geohot@gmail.com ; office and office hours TBD\nTAs: Yagneek Patlola — ypatlola@andrew.cmu.edu ; office hours and location TBD. Additional TAs will be announced.\nLectures: Monday, Wednesday, Friday, 10–10:50 AM · TEP 1403\nMaterials: GitHub (course repository link TBD)\nDiscussion: EdStem (course link TBD)\nSubmissions: Private GitHub repositories, collected by a custom autograder (instructions TBD)\nA hands-on, one-semester course where you build your…"
+    },
+    {
+      "rank": 11,
       "hn_id": 51057520,
       "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
       "title_ja": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
@@ -126,7 +153,7 @@
       "summary_ja": "Title: The night sky will change dramatically if SpaceX launches 1M AI data centers\nArticle title: Astronomers are alarmed about SpaceX’s plans for a million orbiting AI data centers : NPR\nDescription: With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.\n\nArticle text:\nAccessibility links\nSkip to main content\nKeyboard shortcuts for audio player\nNews\nExpand/collapse submenu for News\nNational\nCulture\nExpand/collapse submenu for Culture\nBooks\nMusic\nExpand/collapse submenu for Music\nThe Best Music of 2026\nPodcasts \u0026 Shows\nExpand/collapse submenu for Podcasts \u0026 Shows\nDaily\nMorning Edition\nThe night sky will change dramatically if SpaceX launches 1 million AI data centers\nA simulated image representing the projecte…"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "hn_id": 51063163,
       "title": "Show HN: Hench, a crew of AI bots working with you",
       "title_ja": "Show HN: Hench, a crew of AI bots working with you",
@@ -140,7 +167,21 @@
       "summary_ja": "Title: Show HN: Hench, a crew of AI bots working with you\nArticle title: GitHub - carbongotfound/hench · GitHub\nDescription: Contribute to carbongotfound/hench development by creating an account on GitHub.\nHN text: Grok bot had a problem. I couldn't do much after I hit my usage limit. I created my own agent, with a mac mini I already own as the server. I created Hench, a crew of little guys working alongside you, with you, for you. It can work while you are gone, it can work from multiple devices. With Hench, I code a lot with Claude code. Instead of having to SSH into my Mac Mini to run Claude, I use Hench to run Claude Code and tell me when it's done. One of the annoying parts of Hench was that the Bots asked permissions for everything. Now they only stop and ask before buying, sending, deleting for good and a few risky stuff. Hench doesn't have Voice yet and Hench isn't checked by App…"
     },
     {
-      "rank": 11,
+      "rank": 13,
+      "hn_id": 51063590,
+      "title": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
+      "title_ja": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
+      "hn_url": "https://news.ycombinator.com/item?id=51063590",
+      "source_url": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8",
+      "image_url": "https://opengraph.githubassets.com/ea155102e8bd14052780e08e1ad89f8593eff8090eb9b00bdc6a52c1ac3a0585/gi-dellav/zerostack/releases/tag/v1.8.8",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-26T17:06:04Z",
+      "summary_ja": "Title: Zerostack, the lightweight coding agent supports OpenAI subscriptions\nArticle title: Release v1.8.8 · gi-dellav/zerostack · GitHub\nDescription: Lightweight coding agent written in Rust, optimized for memory footprint and performance - Release v1.8.8 · gi-dellav/zerostack\n\nArticle text:\nRelease v1.8.8 · gi-dellav/zerostack · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitHub p…"
+    },
+    {
+      "rank": 14,
       "hn_id": 51063620,
       "title": "Bedroom datacentres, Chinese models: Can co-ops save AI from our tech overlords?",
       "title_ja": "Bedroom datacentres, Chinese models: Can co-ops save AI from our tech overlords?",
@@ -154,7 +195,7 @@
       "summary_ja": "Title: Bedroom datacentres, Chinese models: Can co-ops save AI from our tech overlords?\nDescription: The mad dash for profit makes the AI race dangerous; locally run co-operatives could democratise the tech\n\nArticle text:\n{socials = window.socials})\"\n\u003e\nSkip to content\n{ document.querySelector('[data-progress-bar]').setAttribute('value',getScrollPercent()) })\"\n@scroll.window=\"document.querySelector('[data-progress-bar]').setAttribute('value',getScrollPercent())\"\n\u003e\n{ initDropdown($el, 'z-50 min-w-[calc(100%_+_16px)] text-sm absolute top-0 border-t-[2.5px] border-typ flex flex-col gap-0.25 shadow-lg rounded-theme py-1.5 px-2 -ml-2 mt-8.5 opacity-0 invisible bg-bgr') })\"\u003e\nSign in\nSubscribe\nMenu\nHome\nFacebook\nLinkedin\nBluesky\nThreads\nMastodon\nTiktok\nYoutube\nInstagram\nDiscord\nGithub\nPinterest\nReddit\nTelegram\nWhatsapp\nRSS\nSearch\n{ initDropdown($el, 'hidden opacity-0 invisible basis-full flex-co…"
     },
     {
-      "rank": 12,
+      "rank": 15,
       "hn_id": 51063175,
       "title": "Orlando Health is fighting Artex, the AI break-in tool the FBI warned about",
       "title_ja": "Orlando Health is fighting Artex, the AI break-in tool the FBI warned about",
@@ -168,7 +209,7 @@
       "summary_ja": "Title: Orlando Health is fighting Artex, the AI break-in tool the FBI warned about\nArticle title: Artex: the AI hacking tool in the Orlando Health attack | Unresolved\nDescription: A hospital group in Florida and Alabama shut down systems to fight Artex. What the AI hacking tool does, how fast it works, and how to prepare for it.\n\nArticle text:\nSkip to the content\nThe record of when the internet breaks, and why.\nOrlando Health is fighting Artex, the AI break-in tool the FBI warned about\nIt was made for testing locks, with permission. Then people without permission got hold of it, and it does not need them to know much.\nAttack. By Unresolved ,\nDecember 26, 2026\nControl D, which publishes Unresolved, runs a public DNS resolver and competes there with Google, whose research this story uses.\nOrlando Health switched off part of its own computer systems on December 20. Its emergency rooms in Fl…"
     },
     {
-      "rank": 13,
+      "rank": 16,
       "hn_id": 51059870,
       "title": "NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database",
       "title_ja": "NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database",
@@ -181,7 +222,7 @@
       "summary_ja": "Title: NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database\nArticle title: Ending the Two-Database Tax: Columnar Analytics Inside a PostgreSQL 18.7 Kernel — NaatiDB\nDescription: How we built native sorted columnar storage and vectorized execution directly inside a PostgreSQL 18.7 kernel — finishing 43 ClickBench 100M-row queries in 5.43s on 8 vCPU / 16 GiB while keeping 1.34 ms B-tree point lookups and zero OLTP slowdown.\n\nArticle text:\nNaatiDB\nHome\nBenchmarks\nVerification\nDocs\nLight / Dark\nJoin Waitlist\nEngineering Note · 2 min read\nEnding the Two-Database Tax: Columnar Analytics Inside a PostgreSQL 18.7 Kernel\nAt five million rows, PostgreSQL handles almost everything in one database. Cross a hundred million rows on an events, ledger, or telemetry table, and a single dashboard query starts taking forty seconds, evicting hot indexes from memory, and stalling l…"
     },
     {
-      "rank": 14,
+      "rank": 17,
       "hn_id": 51059801,
       "title": "Sabine Hossenfelder and the AI improvement pace",
       "title_ja": "Sabine Hossenfelder and the AI improvement pace",
@@ -194,7 +235,20 @@
       "summary_ja": "Title: Sabine Hossenfelder and the AI improvement pace\nHN text: Early in 2026 the AI generated videos could do a few seconds of continuous content.\nThat has radically changed recently. Sabine is a famous physicist, likely known to everyone here ( https://www.youtube.com/@SabineHossenfelder/videos ) It turns out she also is a musician. Sabine's recent work, such as \"AiKi: Warm Glass\" ( https://www.youtube.com/watch?v=KYMi1zt4TOs ) is at least as good as any human-produced music video I've ever seen. The technology has clearly gone exponential."
     },
     {
-      "rank": 15,
+      "rank": 18,
+      "hn_id": 51066888,
+      "title": "Shot in Training to Sovereign Defense AI [video]",
+      "title_ja": "Shot in Training to Sovereign Defense AI [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=51066888",
+      "source_url": "https://www.youtube.com/watch?v=dtqK4oeLp70",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-26T21:26:02Z",
+      "summary_ja": "Title: Shot in Training to Sovereign Defense AI [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+    },
+    {
+      "rank": 19,
       "hn_id": 51057452,
       "title": "Mathematicians call for boycott of Anthropic researcher over \"Leanslop\" proofs",
       "title_ja": "Mathematicians call for boycott of Anthropic researcher over \"Leanslop\" proofs",
@@ -207,7 +261,7 @@
       "summary_ja": "Title: Mathematicians call for boycott of Anthropic researcher over \"Leanslop\" proofs"
     },
     {
-      "rank": 16,
+      "rank": 20,
       "hn_id": 51057366,
       "title": "I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong",
       "title_ja": "I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong",
@@ -220,7 +274,33 @@
       "summary_ja": "Title: I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 17,
+      "rank": 21,
+      "hn_id": 51066783,
+      "title": "South Korea says AI hack exposes data of 860k travelers",
+      "title_ja": "South Korea says AI hack exposes data of 860k travelers",
+      "hn_url": "https://news.ycombinator.com/item?id=51066783",
+      "source_url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-26T21:17:04Z",
+      "summary_ja": "Title: South Korea says AI hack exposes data of 860k travelers"
+    },
+    {
+      "rank": 22,
+      "hn_id": 51066282,
+      "title": "Does your AI agent need a memory product? I checked 124 agents",
+      "title_ja": "Does your AI agent need a memory product? I checked 124 agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51066282",
+      "source_url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-26T20:31:57Z",
+      "summary_ja": "Title: Does your AI agent need a memory product? I checked 124 agents"
+    },
+    {
+      "rank": 23,
       "hn_id": 51059615,
       "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
       "title_ja": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
@@ -233,7 +313,7 @@
       "summary_ja": "Title: China to Speed Up Data Rules to Back AI Training, CCTV Reports"
     },
     {
-      "rank": 18,
+      "rank": 24,
       "hn_id": 51059912,
       "title": "A Claude Hardware Buddy on a Game Boy Color",
       "title_ja": "A Claude Hardware Buddy on a Game Boy Color",
@@ -246,7 +326,7 @@
       "summary_ja": "Title: A Claude Hardware Buddy on a Game Boy Color"
     },
     {
-      "rank": 19,
+      "rank": 25,
       "hn_id": 51063812,
       "title": "Ask HN: How are you hoping build a business in the AI era?",
       "title_ja": "Ask HN: How are you hoping build a business in the AI era?",
@@ -259,7 +339,7 @@
       "summary_ja": "Title: Ask HN: How are you hoping build a business in the AI era?\nHN text: Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?"
     },
     {
-      "rank": 20,
+      "rank": 26,
       "hn_id": 51063497,
       "title": "A simple MCP server in R: asking an AI assistant about NHANES data",
       "title_ja": "A simple MCP server in R: asking an AI assistant about NHANES data",

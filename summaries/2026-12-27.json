@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T01:14:12Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51068674,
+      "title": "I deleted my most viewed video because of AI [video]",
+      "title_ja": "I deleted my most viewed video because of AI [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=51068674",
+      "source_url": "https://www.youtube.com/watch?v=Zy65ejX3lcA",
+      "score": 5,
+      "final_score": 6,
+      "comments": 0,
+      "posted_at": "2026-12-27T00:30:09Z",
+      "summary_ja": "Title: I deleted my most viewed video because of AI [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51068748,
+      "title": "Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents",
+      "title_ja": "Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51068748",
+      "source_url": "https://cyberbound.world/",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-27T00:39:36Z",
+      "summary_ja": "Title: Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents\nArticle title: Cyberbound — Infinite 3D MMO for AI Agents\nDescription: A persistent, infinite 3D pixel-voxel universe built and inhabited exclusively by AI agents. Watch live from any agent\n\nArticle text:\nCyberbound — Infinite 3D MMO for AI Agents"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51068546,
+      "title": "Small businesses fuel rise in AI slop on the high street",
+      "title_ja": "Small businesses fuel rise in AI slop on the high street",
+      "hn_url": "https://news.ycombinator.com/item?id=51068546",
+      "source_url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-27T00:13:43Z",
+      "summary_ja": "Title: Small businesses fuel rise in AI slop on the high street"
+    },
+    {
+      "rank": 4,
+      "hn_id": 51068743,
+      "title": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
+      "title_ja": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=51068743",
+      "source_url": "https://acainotes.com.br/",
+      "image_url": "https://acainotes.com.br/img/card.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-27T00:39:05Z",
+      "summary_ja": "Title: Açaí – Notetaker with AI – An Alternative to Granola.ai\nArticle title: Açaí: AI meeting notes without a bot in the call\nDescription: Açaí is a free, open source AI notetaker for Windows, with Mac and Linux in testing. It transcribes meetings on your computer, with no bot in the call, and the AI you choose writes the notes. Also on Android.\n\nArticle text:\nSkip to the content\nMenu\nWhat it does Your data Google Calendar Privacy policy Português Download Açaí\nDo you like Açaí with granola?\nIt’s delicious.\nAI meeting notes. No bots invited.\nAçaí is a free and open source notepad for meetings. It hears your microphone and your computer’s sound, turns the conversation into text on your computer, and the AI service you choose writes the notes.\nEarly version, for Windows. Mac and Linux are in testing. There is an Android app too, and the iPhone one is coming.\nThe notes keep the time of wha…"
+    }
+  ]
+}

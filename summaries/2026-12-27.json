@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T01:14:12Z",
+  "generated_at": "2026-12-27T08:18:29Z",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,20 @@
     },
     {
       "rank": 2,
+      "hn_id": 51071605,
+      "title": "Miser – A security-first AI Gateway that saves you real money",
+      "title_ja": "Miser – A security-first AI Gateway that saves you real money",
+      "hn_url": "https://news.ycombinator.com/item?id=51071605",
+      "source_url": "https://github.com/rshetty/miser",
+      "image_url": "https://opengraph.githubassets.com/25a1d95055664e5074211d9179a82bfeee079184ffe4363a469ce2def37dcad2/rShetty/miser",
+      "score": 2,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2026-12-27T08:05:41Z",
+      "summary_ja": "Title: Miser – A security-first AI Gateway that saves you real money\nArticle title: GitHub - rShetty/miser: An AI Gateway that saves you money · GitHub\nDescription: An AI Gateway that saves you money. Contribute to rShetty/miser development by creating an account on GitHub.\n\nArticle text:\nGitHub - rShetty/miser: An AI Gateway that saves you money · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fix…"
+    },
+    {
+      "rank": 3,
       "hn_id": 51068748,
       "title": "Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents",
       "title_ja": "Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents",
@@ -29,7 +43,20 @@
       "summary_ja": "Title: Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents\nArticle title: Cyberbound — Infinite 3D MMO for AI Agents\nDescription: A persistent, infinite 3D pixel-voxel universe built and inhabited exclusively by AI agents. Watch live from any agent\n\nArticle text:\nCyberbound — Infinite 3D MMO for AI Agents"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "hn_id": 51071418,
+      "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+      "title_ja": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+      "hn_url": "https://news.ycombinator.com/item?id=51071418",
+      "source_url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left\u0026panel=false\u0026show=preview",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-27T07:31:46Z",
+      "summary_ja": "Title: Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA\nHN text: Room builder / sloppy game engine / template repository to build similar stuff (all gotchas so far documented in AGENTS.md): https://github.com/guiprav2/tsukuru Music made by Claude Code with Sin: https://sin-music.netlify.app/ Development platform: https://www.webfoundry.app/ --- Since time immemorial I've wanted to make my own video-games. I could code all sorts of game engines complex enough for the projects I aimed at building, but artwork has always been a problem. When diffusion models came around, I was pleasantly surprised with their pixel art capabilities, but due to resolution and scaling issues I had never figured a way to make it actually work for me, until now. I won't delve into how everything works, but I'll say the most important take-away I found here: painting color-coded maps usin…"
+    },
+    {
+      "rank": 5,
       "hn_id": 51068546,
       "title": "Small businesses fuel rise in AI slop on the high street",
       "title_ja": "Small businesses fuel rise in AI slop on the high street",
@@ -42,7 +69,7 @@
       "summary_ja": "Title: Small businesses fuel rise in AI slop on the high street"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "hn_id": 51068743,
       "title": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
       "title_ja": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
@@ -54,6 +81,20 @@
       "comments": 1,
       "posted_at": "2026-12-27T00:39:05Z",
       "summary_ja": "Title: Açaí – Notetaker with AI – An Alternative to Granola.ai\nArticle title: Açaí: AI meeting notes without a bot in the call\nDescription: Açaí is a free, open source AI notetaker for Windows, with Mac and Linux in testing. It transcribes meetings on your computer, with no bot in the call, and the AI you choose writes the notes. Also on Android.\n\nArticle text:\nSkip to the content\nMenu\nWhat it does Your data Google Calendar Privacy policy Português Download Açaí\nDo you like Açaí with granola?\nIt’s delicious.\nAI meeting notes. No bots invited.\nAçaí is a free and open source notepad for meetings. It hears your microphone and your computer’s sound, turns the conversation into text on your computer, and the AI service you choose writes the notes.\nEarly version, for Windows. Mac and Linux are in testing. There is an Android app too, and the iPhone one is coming.\nThe notes keep the time of wha…"
+    },
+    {
+      "rank": 7,
+      "hn_id": 51071562,
+      "title": "Show HN: DLP in Miser AI Gateway",
+      "title_ja": "Show HN: DLP in Miser AI Gateway",
+      "hn_url": "https://news.ycombinator.com/item?id=51071562",
+      "source_url": "https://rajeev.me/writing/miser-dlp-ai-gateway",
+      "image_url": "https://lovable.dev/opengraph-image-p98pqg.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-27T07:59:09Z",
+      "summary_ja": "Title: Show HN: DLP in Miser AI Gateway\nArticle title: On Systems and People — Rajeev Bharshetty\nDescription: Exploring the intersection of systems thinking, scaling organizations, and engineering leadership.\n\nArticle text:\nOn Systems and People — Rajeev Bharshetty\nEdit with"
     }
   ]
 }

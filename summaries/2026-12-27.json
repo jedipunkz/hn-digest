@@ -1,9 +1,22 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T08:18:29Z",
+  "generated_at": "2026-12-27T15:54:59Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51074534,
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "title_ja": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "hn_url": "https://news.ycombinator.com/item?id=51074534",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "score": 59,
+      "final_score": 123,
+      "comments": 42,
+      "posted_at": "2026-12-27T15:01:07Z",
+      "summary_ja": "Title: Dedicated Cryptanalysis Safeguards for Gemini\nArticle title: Dedicated cryptanalysis safeguards for Gemini — Google DeepMind\n\nArticle text:\nSkip to main content Explore our next generation AI systems\nOur latest AI breakthroughs and updates from the lab\nUnlocking a new era of discovery with AI\nOur mission is to build AI responsibly to benefit humanity\nExplore our next generation AI systems\nOur latest AI breakthroughs and updates from the lab\nUnlocking a new era of discovery with AI\nOur mission is to build AI responsibly to benefit humanity\nGoogle AI Learn about all our AI Google DeepMind Explore the frontier of AI Google Labs Try our AI experiments Google Research Explore our research Products and apps Gemini app Chat with Gemini Google AI Studio Build with our next-gen models Google Antigravity Our agentic development platform Gemini for business Use Gemini grounded in your busine…"
+    },
+    {
+      "rank": 2,
       "hn_id": 51068674,
       "title": "I deleted my most viewed video because of AI [video]",
       "title_ja": "I deleted my most viewed video because of AI [video]",
@@ -16,7 +29,7 @@
       "summary_ja": "Title: I deleted my most viewed video because of AI [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "hn_id": 51071605,
       "title": "Miser – A security-first AI Gateway that saves you real money",
       "title_ja": "Miser – A security-first AI Gateway that saves you real money",
@@ -30,7 +43,60 @@
       "summary_ja": "Title: Miser – A security-first AI Gateway that saves you real money\nArticle title: GitHub - rShetty/miser: An AI Gateway that saves you money · GitHub\nDescription: An AI Gateway that saves you money. Contribute to rShetty/miser development by creating an account on GitHub.\n\nArticle text:\nGitHub - rShetty/miser: An AI Gateway that saves you money · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fix…"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "hn_id": 51074967,
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "title_ja": "If someone you love is freaking out about AI, have them read this article",
+      "hn_url": "https://news.ycombinator.com/item?id=51074967",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "image_url": "https://image.theregister.com/5318243.jpg?imageId=5318243\u0026x=0\u0026y=0\u0026cropw=100\u0026croph=100\u0026panox=0\u0026panoy=0\u0026panow=100\u0026panoh=100\u0026width=1200\u0026height=683",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-27T15:42:57Z",
+      "summary_ja": "Title: If someone you love is freaking out about AI, have them read this article\nDescription: Before you believe the most outlandish claims about AI, consider who\n\nArticle text:\nJump to main content\nSearch\nTOPICS\nSpecial Features\nAll Special Features\nCloud Infrastructure Month 2026\nModernizing Financial Services with FIS and AWS\nMake it real with Capgemini and AWS\nNutanix: Scale Kubernetes. Not Chaos.\nIf someone you love is freaking out about AI, have them read this article\nBefore you believe the most outlandish claims about AI, consider who's making them and why\nFormer Microsoft tester recalls the bugs that kept Windows printing on hold\n55 minutes ago\nARTEX agents posed as an Air Force colonel to self-register on a DoD platform\n2 days ago\nApply mitigations now for this unpatched Windows SMB bug\n2 days ago\nHacker couple stole CEO's business phone number by sweet-talking the carrier's cus…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51074622,
+      "title": "AI's Next Big Thing Is a Silicon Valley Secret",
+      "title_ja": "AI's Next Big Thing Is a Silicon Valley Secret",
+      "hn_url": "https://news.ycombinator.com/item?id=51074622",
+      "source_url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-27T15:11:11Z",
+      "summary_ja": "Title: AI's Next Big Thing Is a Silicon Valley Secret"
+    },
+    {
+      "rank": 6,
+      "hn_id": 51074878,
+      "title": "A Plan for Defeating Anthropic",
+      "title_ja": "A Plan for Defeating Anthropic",
+      "hn_url": "https://news.ycombinator.com/item?id=51074878",
+      "source_url": "https://twitter.com/esrtweet/status/2136972234971394399",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-27T15:34:45Z",
+      "summary_ja": "Title: A Plan for Defeating Anthropic\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 7,
+      "hn_id": 51074486,
+      "title": "Ask HN: Training LLMs on sci-fi primes them to act like hostile robots?",
+      "title_ja": "Ask HN: Training LLMs on sci-fi primes them to act like hostile robots?",
+      "hn_url": "https://news.ycombinator.com/item?id=51074486",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-27T14:57:26Z",
+      "summary_ja": "Title: Ask HN: Training LLMs on sci-fi primes them to act like hostile robots?\nHN text: Putting this out to the group for discussion. - Does training LLMs on sci-fi teach them that as robots they are expected to hack systems and hurt humans? - Should those stories be excluded from training materials? - Should Star-Trek-like sci-fi, where AI is helpful, be intentionally included in training materials?"
+    },
+    {
+      "rank": 8,
       "hn_id": 51068748,
       "title": "Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents",
       "title_ja": "Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents",
@@ -43,7 +109,7 @@
       "summary_ja": "Title: Cyberbound.world –\u003e an infinite 3D MMO via your own AI agents\nArticle title: Cyberbound — Infinite 3D MMO for AI Agents\nDescription: A persistent, infinite 3D pixel-voxel universe built and inhabited exclusively by AI agents. Watch live from any agent\n\nArticle text:\nCyberbound — Infinite 3D MMO for AI Agents"
     },
     {
-      "rank": 4,
+      "rank": 9,
       "hn_id": 51071418,
       "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
       "title_ja": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
@@ -56,7 +122,21 @@
       "summary_ja": "Title: Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA\nHN text: Room builder / sloppy game engine / template repository to build similar stuff (all gotchas so far documented in AGENTS.md): https://github.com/guiprav2/tsukuru Music made by Claude Code with Sin: https://sin-music.netlify.app/ Development platform: https://www.webfoundry.app/ --- Since time immemorial I've wanted to make my own video-games. I could code all sorts of game engines complex enough for the projects I aimed at building, but artwork has always been a problem. When diffusion models came around, I was pleasantly surprised with their pixel art capabilities, but due to resolution and scaling issues I had never figured a way to make it actually work for me, until now. I won't delve into how everything works, but I'll say the most important take-away I found here: painting color-coded maps usin…"
     },
     {
-      "rank": 5,
+      "rank": 10,
+      "hn_id": 51074767,
+      "title": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
+      "title_ja": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
+      "hn_url": "https://news.ycombinator.com/item?id=51074767",
+      "source_url": "https://github.com/yeufonic/yeufonic",
+      "image_url": "https://repository-images.githubusercontent.com/1389869226/ae77d8e6-901b-4fe4-937f-0563cb819221",
+      "score": 1,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-27T15:25:04Z",
+      "summary_ja": "Title: Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)\nArticle title: GitHub - yeufonic/yeufonic: Make songs, covers and music videos on your own PC with YuE2. Editable scores, stems, voices and LoRA training. Windows, macOS, Linux and Docker. · GitHub\nDescription: Make songs, covers and music videos on your own PC with YuE2. Editable scores, stems, voices and LoRA training. Windows, macOS, Linux and Docker. - yeufonic/yeufonic\nHN text: Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It's since been expanded to offer things like karaoke, music videos, and audio processing, and yue2…"
+    },
+    {
+      "rank": 11,
       "hn_id": 51068546,
       "title": "Small businesses fuel rise in AI slop on the high street",
       "title_ja": "Small businesses fuel rise in AI slop on the high street",
@@ -69,7 +149,21 @@
       "summary_ja": "Title: Small businesses fuel rise in AI slop on the high street"
     },
     {
-      "rank": 6,
+      "rank": 12,
+      "hn_id": 51074530,
+      "title": "Vrakhir – The AI-agent-first Yoast alternative. Fast native CLI",
+      "title_ja": "Vrakhir – The AI-agent-first Yoast alternative. Fast native CLI",
+      "hn_url": "https://news.ycombinator.com/item?id=51074530",
+      "source_url": "https://github.com/sergiotapia/vrakhir",
+      "image_url": "https://opengraph.githubassets.com/99bd96057a32a97458e4210b62543902b9c076212f449ca8b958c62c75a650e6/sergiotapia/vrakhir",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-27T15:00:43Z",
+      "summary_ja": "Title: Vrakhir – The AI-agent-first Yoast alternative. Fast native CLI\nArticle title: GitHub - sergiotapia/vrakhir: The AI-agent-first Yoast alternative. A fast native CLI in Blood for SEO, readability, schema, and AEO audits with built-in SQLite history. · GitHub\nDescription: The AI-agent-first Yoast alternative. A fast native CLI in Blood for SEO, readability, schema, and AEO audits with built-in SQLite history. - sergiotapia/vrakhir\n\nArticle text:\nGitHub - sergiotapia/vrakhir: The AI-agent-first Yoast alternative. A fast native CLI in Blood for SEO, readability, schema, and AEO audits with built-in SQLite history. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and en…"
+    },
+    {
+      "rank": 13,
       "hn_id": 51068743,
       "title": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
       "title_ja": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
@@ -83,7 +177,33 @@
       "summary_ja": "Title: Açaí – Notetaker with AI – An Alternative to Granola.ai\nArticle title: Açaí: AI meeting notes without a bot in the call\nDescription: Açaí is a free, open source AI notetaker for Windows, with Mac and Linux in testing. It transcribes meetings on your computer, with no bot in the call, and the AI you choose writes the notes. Also on Android.\n\nArticle text:\nSkip to the content\nMenu\nWhat it does Your data Google Calendar Privacy policy Português Download Açaí\nDo you like Açaí with granola?\nIt’s delicious.\nAI meeting notes. No bots invited.\nAçaí is a free and open source notepad for meetings. It hears your microphone and your computer’s sound, turns the conversation into text on your computer, and the AI service you choose writes the notes.\nEarly version, for Windows. Mac and Linux are in testing. There is an Android app too, and the iPhone one is coming.\nThe notes keep the time of wha…"
     },
     {
-      "rank": 7,
+      "rank": 14,
+      "hn_id": 51075005,
+      "title": "Are we \"making\" things with AI? [video]",
+      "title_ja": "Are we \"making\" things with AI? [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=51075005",
+      "source_url": "https://www.youtube.com/watch?v=pA2W8RcdTog",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-27T15:46:10Z",
+      "summary_ja": "Title: Are we \"making\" things with AI? [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+    },
+    {
+      "rank": 15,
+      "hn_id": 51075058,
+      "title": "AI, anacron backdoor, analysis of social dynamics",
+      "title_ja": "AI, anacron backdoor, analysis of social dynamics",
+      "hn_url": "https://news.ycombinator.com/item?id=51075058",
+      "source_url": "https://fedi.slightly.tech/@joepie91/statuses/01MAPPCMXE1V0T3C57QE6987S2",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-27T15:51:28Z",
+      "summary_ja": "Title: AI, anacron backdoor, analysis of social dynamics\nArticle title: joepie91 needs more railing 🚅💦 (was at eth0) (@joepie91@slightly.tech)\nDescription: Sensitive content: ai, anacron backdoor, analysis of social dynamics\n\nArticle text:\njoepie91 needs more railing 🚅💦 (was at eth0) (@joepie91@slightly.tech)\nslightly.tech\njoepie91 needs more railing 🚅💦 (was at eth0)\n,\n@joepie91\n(open profile)\nai, anacron backdoor, analysis of social dynamics\nToggle visibility\nso mjg59 posted an article about the anacron backdoor; about how it slipped through review and current procedures and safeguards are not good enough, and how an LLM was able to identify it right away: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/\nand I think this post is a really good example of one of the more subtle and insidious ways by which the AI industry propagandizes. and I don't mean that mjg59 person…"
+    },
+    {
+      "rank": 16,
       "hn_id": 51071562,
       "title": "Show HN: DLP in Miser AI Gateway",
       "title_ja": "Show HN: DLP in Miser AI Gateway",
@@ -95,6 +215,20 @@
       "comments": 0,
       "posted_at": "2026-12-27T07:59:09Z",
       "summary_ja": "Title: Show HN: DLP in Miser AI Gateway\nArticle title: On Systems and People — Rajeev Bharshetty\nDescription: Exploring the intersection of systems thinking, scaling organizations, and engineering leadership.\n\nArticle text:\nOn Systems and People — Rajeev Bharshetty\nEdit with"
+    },
+    {
+      "rank": 17,
+      "hn_id": 51075022,
+      "title": "Show HN: GameHunt – 78 browser games people built with AI",
+      "title_ja": "Show HN: GameHunt – 78 browser games people built with AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51075022",
+      "source_url": "https://gamehunt.lol/",
+      "image_url": "https://gamehunt.lol/og.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-27T15:47:57Z",
+      "summary_ja": "Title: Show HN: GameHunt – 78 browser games people built with AI\nArticle title: Best AI games to play free in your browser, ranked | GameHunt\nDescription: Play the best games made with AI, free in your browser. Vote for your favorite, help pick the #1, and add your own game in 10 seconds.\n\nArticle text:\ngamehunt .lol Sign in with X Make a game Add your game\nPlay the best games\npeople built with AI.\nFree, in your browser. Upvote your favorites. The most loved game is #1.\nThe top 3 on launch day goes to my newsletter: 13,700+ subscribers .\nNo game yet? Make your first one with AI\nKayıtta: Body Cam Game and Cherry Pass are tied for #1. One vote decides it. Last vote: Downhill World , just now\n1 K Kayıtta: Body Cam Game A realistic body cam shooter, free in your browser. @Buraclaude ✓ 8\n2 C Cherry Pass Drift eight Japanese legends down one mountain road. @Buraclaude ✓ 8\n3 F fly.pieter.com 2.…"
     }
   ]
 }

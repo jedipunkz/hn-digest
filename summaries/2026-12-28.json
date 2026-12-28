@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T00:39:49Z",
+  "generated_at": "2026-12-28T07:47:27Z",
   "articles": [
     {
       "rank": 1,
@@ -46,6 +46,33 @@
     },
     {
       "rank": 4,
+      "hn_id": 51083017,
+      "title": "Is it still worth spending years learning something when AI learns it faster?",
+      "title_ja": "Is it still worth spending years learning something when AI learns it faster?",
+      "hn_url": "https://news.ycombinator.com/item?id=51083017",
+      "source_url": "",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-28T07:00:34Z",
+      "summary_ja": "Title: Is it still worth spending years learning something when AI learns it faster?\nHN text: I am an engineering student and I have been into robotics about 3 years. I am still learning, but lately i have been having a hard time committing to anything that takes years to good at it. When i started, AI tools were just small helpers, kind of like using Grammarly to check your grammer. That is not really the case anymore, and its been getting to me. e.g I have been learning RL for a while now. When I start learning AI tools wasnt even that goot. In the time I learn a lot of things about RL but in the same time AI got maybe 3-4 times my level.. So now i feel like whatever field I pick, AI is going to learn faster then me. Honestly that worries me. And it makes it really hard to convince myself to work on something in long term. Tbh I dont know what to do at this point."
+    },
+    {
+      "rank": 5,
+      "hn_id": 51083081,
+      "title": "Templates for shipping AI-built code, from a Lisp built with Claude",
+      "title_ja": "Templates for shipping AI-built code, from a Lisp built with Claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51083081",
+      "source_url": "https://github.com/QFiSouthaven/starter-kit",
+      "image_url": "https://opengraph.githubassets.com/ce971033cf1038c472f1908850b1479a15b5e581e9d2a70cbf7509afd9679758/QFiSouthaven/starter-kit",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-28T07:07:21Z",
+      "summary_ja": "Title: Templates for shipping AI-built code, from a Lisp built with Claude\nArticle title: GitHub - QFiSouthaven/starter-kit: AI Project Starter Kit — the spec-first, pinned-output AI development system that shipped Sxpr (78 versions, 1,454 tests), packaged as templates. The language is the proof of concept; the methodology is the product. · GitHub\nDescription: AI Project Starter Kit — the spec-first, pinned-output AI development system that shipped Sxpr (78 versions, 1,454 tests), packaged as templates. The language is the proof of concept; the methodology is the product. - QFiSouthaven/starter-kit\n\nArticle text:\nGitHub - QFiSouthaven/starter-kit: AI Project Starter Kit — the spec-first, pinned-output AI development system that shipped Sxpr (78 versions, 1,454 tests), packaged as templates. The language is the proof of concept; the methodology is the product. · GitHub\nSkip to content\nNav…"
+    },
+    {
+      "rank": 6,
       "hn_id": 51079760,
       "title": "Can America beat China in open AI models?",
       "title_ja": "Can America beat China in open AI models?",
@@ -58,7 +85,20 @@
       "summary_ja": "Title: Can America beat China in open AI models?"
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "hn_id": 51083378,
+      "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test",
+      "title_ja": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test",
+      "hn_url": "https://news.ycombinator.com/item?id=51083378",
+      "source_url": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-28T07:41:36Z",
+      "summary_ja": "Title: Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test"
+    },
+    {
+      "rank": 8,
       "hn_id": 51079573,
       "title": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
       "title_ja": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
@@ -70,6 +110,34 @@
       "comments": 0,
       "posted_at": "2026-12-27T23:44:26Z",
       "summary_ja": "Title: Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done\nArticle title: Goal Setting App for Goals You Want to Finish | GoalKicker\nDescription: GoalKicker turns one goal into dated steps and shows the next one each day. Pro syncs steps to Google Calendar and texts you when tasks are due or overdue. Works with Claude, ChatGPT, Muse and Grok Bot.\n\nArticle text:\nLive in the Claude directory GoalKicker Features Pricing Blog Sign In Start free Start free Works with\nThe goal setting app that helps you finish\nSet one goal, get dated steps, and see the next one each day.\n1 goal free. No card required.\nClarify the outcome 8 Jan List the first milestones 10 Jan Prepare the 90-day strategic plan Today Review the draft 16 Jan Example of today's next step Active goal\nClarify the outcome 8 Jan List the first milestones 10 Jan Prepare the 90-day strategic plan Today Review t…"
+    },
+    {
+      "rank": 9,
+      "hn_id": 51083394,
+      "title": "Textbooks in the era of LLM",
+      "title_ja": "Textbooks in the era of LLM",
+      "hn_url": "https://news.ycombinator.com/item?id=51083394",
+      "source_url": "https://systemsapproach.org/2026/06/01/textbooks-in-tokenland/",
+      "image_url": "https://i0.wp.com/systemsapproach.org/wp-content/uploads/2025/12/Library_of_the_Universtity_of_Coimbra.jpg?fit=680%2C453\u0026ssl=1",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-28T07:43:39Z",
+      "summary_ja": "Title: Textbooks in the era of LLM\nArticle title: Textbooks in Tokenland - Systems Approach\nDescription: Teaching judgement and providing guidance on how to think about complex systems are areas where we think we still have the edge over LLMs.\n\nArticle text:\nTextbooks in Tokenland - Systems Approach\nSkip to content\nAbout Us\nIt has been a few years since a colleague first suggested to me that writing textbooks was no longer worthwhile when everyone could get their information from large language models (LLMs). As I always try to take a balanced view on LLMs—neither subscribing to the hype nor dismissing them out of hand—I feel the need to engage with this viewpoint rather than just writing books as we have for the last 30 years. As LLMs have improved , it’s clear that a query about a networking topic, which might have once led a student to the online version of one of our open source book…"
+    },
+    {
+      "rank": 10,
+      "hn_id": 51083367,
+      "title": "Who Owns AI?",
+      "title_ja": "Who Owns AI?",
+      "hn_url": "https://news.ycombinator.com/item?id=51083367",
+      "source_url": "https://edge0.ai/blog/who-owns-ai",
+      "image_url": "https://cdn.hashnode.com/uploads/gql/6aea03219fa4aa99923b5acf/62b97f28-4b08-432c-8d6a-3c38422fac76.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-28T07:40:38Z",
+      "summary_ja": "Title: Who Owns AI?\nArticle title: Who Owns AI? The Case for Personal, On-Device AI - edge0\nDescription: Who owns the AI that holds your knowledge and memories? Explore personal AI, peer-to-peer networks, and the on-device advances making it possible.\n\nArticle text:\nWho Owns AI? The Case for Personal, On-Device AI - edge0 Models vs Compare Models Memory, speed and file size side by side. Language Models\nSmart Earbuds Smart Toys Robotics Chip Smart Glasses Embodied AI Offline voice control for robots. Resources Blog Read practical guides and product updates. Research Explore our work on language and speech models. Tools Check your hardware, estimate file size and plan setup. On-Device AI\nWhite Paper White Paper A guide to deploying AI on devices. Company Contact Us Talk to our team about your project. Careers Explore open roles at Edge0. About Us Meet the team behind Edge0. Connect Who Ow…"
     }
   ]
 }

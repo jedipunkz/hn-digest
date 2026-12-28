@@ -1,9 +1,23 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T07:47:27Z",
+  "generated_at": "2026-12-28T18:39:59Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51091536,
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "title_ja": "Mistral AI discloses breach, asks users to rotate credentials",
+      "hn_url": "https://news.ycombinator.com/item?id=51091536",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "image_url": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
+      "score": 14,
+      "final_score": 36,
+      "comments": 2,
+      "posted_at": "2026-12-28T18:06:20Z",
+      "summary_ja": "Title: Mistral AI discloses breach, asks users to rotate credentials\nDescription: Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.\n\nArticle text:\nMistral AI discloses breach, asks users to rotate credentials\nKali Linux 2026.4 released with 5 new tools, GNOME 51\nGoogle finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux\nSingapore healthcare data breach impacts 1.1 million people\nCoinbase confirms Christmas Day exploit after $80 million in crypto withdrawals\nMistral AI discloses breach, asks users to rotate credentials\nAnthropic removes Claude app system scanner after privacy backlash\nMicrosoft to disable Exchange Online basic auth by default in January\nMicrosoft Teams now lets admins block custom file extensions\nHow to access the Dark Web using the Tor Brows…"
+    },
+    {
+      "rank": 2,
       "hn_id": 51079731,
       "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "title_ja": "Anthropic engineer argues Claude should have conditional lethal authority",
@@ -17,7 +31,21 @@
       "summary_ja": "Title: Anthropic engineer argues Claude should have conditional lethal authority\nArticle title: \"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet | ZeroHedge\nDescription: \"The elite who are in control do not need to be human...\"\n\nArticle text:\n\"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet | ZeroHedge : Astro writes the bundled stylesheets\n(d8's fonts.scss among them) at the end of , and the last matching @font-face wins. --\u003e Home\nWatch\nZeroHedge Debates\nIs Bitcoin Dead? Dec 15 The Weekly Hedge Issue 3 · Dec 26 Premium\nThe week that mattered, in one 42-page\nread. Sign in or create an account to read it.\nRead it now ›\nYour Reading\n\"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet\nShare\nSave…"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "hn_id": 51091134,
+      "title": "AI agents struggle when you change your mind",
+      "title_ja": "AI agents struggle when you change your mind",
+      "hn_url": "https://news.ycombinator.com/item?id=51091134",
+      "source_url": "https://arxiv.org/abs/2612.41016",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "final_score": 5,
+      "comments": 1,
+      "posted_at": "2026-12-28T17:45:54Z",
+      "summary_ja": "Title: AI agents struggle when you change your mind\nArticle title: [2612.41016] EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?\nDescription: Abstract page for arXiv paper 2612.41016: EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?\n\nArticle text:\nSkip to main content\nSearch\nSubmit\nDonate\nLog in\nSearch arXiv\nPress Enter to search · Advanced search\nComputer Science \u003e Computation and Language\n[Submitted on 24 Dec 2026]\nTitle: EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?\nAbstract: Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to these changes insufficiently assessed. We introduce EvolvingResearch,…"
+    },
+    {
+      "rank": 4,
       "hn_id": 51079545,
       "title": "Why AI still misses half the jokes in a phone call",
       "title_ja": "Why AI still misses half the jokes in a phone call",
@@ -31,7 +59,20 @@
       "summary_ja": "Title: Why AI still misses half the jokes in a phone call\nArticle title: Not Meant Literally: can AI tell when people joke? | People Make Things\nDescription: Not Meant Literally tests whether AI can tell when people don\n\nArticle text:\nNot Meant Literally: can AI tell when people joke? | People Make Things\nNot Meant Literally\nLeaderboard\nLeaderboard\nHear it\nWhy\nIt acts\nIt remembers\nIt gets you wrong\nHow we know\nby People Make Things\nNot Meant Literally\nCan AI tell when people don't mean it?\nwhen people mean it, but only 52% when they joke\nSame models, same calls. Gray bars show how often each model got it right when people meant what they said. Colored bars show how many jokes it caught. Drag the line to compare.\nPre-recorded audio Files transcribed after the fact\nStreaming audio Transcribed live, word by word\nModels:\nImage saved\nGot it right (%)\nDrag the line\nREAL-STT BENCH\nWhen people m…"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "hn_id": 51083017,
+      "title": "Is it still worth spending years learning something when AI learns it faster?",
+      "title_ja": "Is it still worth spending years learning something when AI learns it faster?",
+      "hn_url": "https://news.ycombinator.com/item?id=51083017",
+      "source_url": "",
+      "score": 3,
+      "final_score": 3,
+      "comments": 1,
+      "posted_at": "2026-12-28T07:00:34Z",
+      "summary_ja": "Title: Is it still worth spending years learning something when AI learns it faster?\nHN text: I am an engineering student and I have been into robotics about 3 years. I am still learning, but lately i have been having a hard time committing to anything that takes years to good at it. When i started, AI tools were just small helpers, kind of like using Grammarly to check your grammer. That is not really the case anymore, and its been getting to me. e.g I have been learning RL for a while now. When I start learning AI tools wasnt even that goot. In the time I learn a lot of things about RL but in the same time AI got maybe 3-4 times my level.. So now i feel like whatever field I pick, AI is going to learn faster then me. Honestly that worries me. And it makes it really hard to convince myself to work on something in long term. Tbh I dont know what to do at this point."
+    },
+    {
+      "rank": 6,
       "hn_id": 51079804,
       "title": "AI in 2050: Three obsessions and a utopia",
       "title_ja": "AI in 2050: Three obsessions and a utopia",
@@ -45,20 +86,21 @@
       "summary_ja": "Title: AI in 2050: Three obsessions and a utopia\nArticle title: AI in 2050: Three obsessions and a utopia | Royal Society\nDescription: Professor Bernhard Schölkopf FRS looks to the future of AI.\n\nArticle text:\nAI in 2050: Three obsessions and a utopia | Royal Society\nFellows\nBack trigger\nFellows\nThe Royal Society is a self-governing Fellowship made up of many of the world’s most eminent scientists, engineers, and technologists.\nDiscover events, scientific meetings and exhibitions held by the Royal Society, as well as access to videos of past events and information on our venue.\nJournals\nBack trigger\nJournals\nDiscover new research from across the sciences in our international, high impact journals. Find out more about our values as a not-for-profit society publisher, our support for open science and our commitment to research integrity.\nCurrent topics\nBack trigger\nCurrent topics\nFind out…"
     },
     {
-      "rank": 4,
-      "hn_id": 51083017,
-      "title": "Is it still worth spending years learning something when AI learns it faster?",
-      "title_ja": "Is it still worth spending years learning something when AI learns it faster?",
-      "hn_url": "https://news.ycombinator.com/item?id=51083017",
-      "source_url": "",
+      "rank": 7,
+      "hn_id": 51091702,
+      "title": "South Korea is building AI to hunt down blocked sites",
+      "title_ja": "South Korea is building AI to hunt down blocked sites",
+      "hn_url": "https://news.ycombinator.com/item?id=51091702",
+      "source_url": "https://proton.me/blog/south-korea-ai-site-blocker",
+      "image_url": "https://proton.mehttps://pme.protonblog.tech/wp-content/uploads/2026/12/southkorea-ai-blocking-tool-blogcover.png",
       "score": 3,
       "final_score": 3,
-      "comments": 1,
-      "posted_at": "2026-12-28T07:00:34Z",
-      "summary_ja": "Title: Is it still worth spending years learning something when AI learns it faster?\nHN text: I am an engineering student and I have been into robotics about 3 years. I am still learning, but lately i have been having a hard time committing to anything that takes years to good at it. When i started, AI tools were just small helpers, kind of like using Grammarly to check your grammer. That is not really the case anymore, and its been getting to me. e.g I have been learning RL for a while now. When I start learning AI tools wasnt even that goot. In the time I learn a lot of things about RL but in the same time AI got maybe 3-4 times my level.. So now i feel like whatever field I pick, AI is going to learn faster then me. Honestly that worries me. And it makes it really hard to convince myself to work on something in long term. Tbh I dont know what to do at this point."
+      "comments": 0,
+      "posted_at": "2026-12-28T18:16:38Z",
+      "summary_ja": "Title: South Korea is building AI to hunt down blocked sites\nArticle title: South Korea is building AI to track and block websites | Proton\nDescription: South Korea is building AI to find illegal sites that reopen under new addresses after being blocked. Here’s what the tools do, and why faster blocking won’t fix the problem.\n\nArticle text:\nSouth Korea is building AI to track and block websites | Proton Products\nProton VPN (new window) Cloud storage Proton Drive Password manager Proton Pass AI assistant Lumo AI Video conferencing Proton Meet Private translation Proton Translate (new window) Private scheduling Proton Calendar Collaborative documents Proton Docs Collaborative spreadsheets Proton Sheets Two-factor authenticator Proton Authenticator Bitcoin wallet Proton Wallet Encrypted notes Standard Notes (new window) Hide-my-email aliases SimpleLogin (new window) Compare plans Proton Cho…"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "hn_id": 51083081,
       "title": "Templates for shipping AI-built code, from a Lisp built with Claude",
       "title_ja": "Templates for shipping AI-built code, from a Lisp built with Claude",
@@ -72,20 +114,61 @@
       "summary_ja": "Title: Templates for shipping AI-built code, from a Lisp built with Claude\nArticle title: GitHub - QFiSouthaven/starter-kit: AI Project Starter Kit — the spec-first, pinned-output AI development system that shipped Sxpr (78 versions, 1,454 tests), packaged as templates. The language is the proof of concept; the methodology is the product. · GitHub\nDescription: AI Project Starter Kit — the spec-first, pinned-output AI development system that shipped Sxpr (78 versions, 1,454 tests), packaged as templates. The language is the proof of concept; the methodology is the product. - QFiSouthaven/starter-kit\n\nArticle text:\nGitHub - QFiSouthaven/starter-kit: AI Project Starter Kit — the spec-first, pinned-output AI development system that shipped Sxpr (78 versions, 1,454 tests), packaged as templates. The language is the proof of concept; the methodology is the product. · GitHub\nSkip to content\nNav…"
     },
     {
-      "rank": 6,
-      "hn_id": 51079760,
-      "title": "Can America beat China in open AI models?",
-      "title_ja": "Can America beat China in open AI models?",
-      "hn_url": "https://news.ycombinator.com/item?id=51079760",
-      "source_url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-      "score": 1,
-      "final_score": 1,
+      "rank": 9,
+      "hn_id": 51091300,
+      "title": "Sony PlayStation privacy policy says personal data may train AI",
+      "title_ja": "Sony PlayStation privacy policy says personal data may train AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51091300",
+      "source_url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+      "image_url": "https://gmedia.playstation.com/is/image/SIEPDC/facebook-shared-social-thumbnail?$facebook$",
+      "score": 2,
+      "final_score": 2,
       "comments": 0,
-      "posted_at": "2026-12-28T00:12:41Z",
-      "summary_ja": "Title: Can America beat China in open AI models?"
+      "posted_at": "2026-12-28T17:54:32Z",
+      "summary_ja": "Title: Sony PlayStation privacy policy says personal data may train AI\nArticle title: Privacy Policy (US)\n\nArticle text:\nRead this Privacy Policy in full\nAbout Us and this Policy\nThe scope of this Privacy Policy\nThis Privacy Policy describes how the Sony Interactive Entertainment companies may collect and process information defined as personal information by the law in your country or region (“PI” or “Personal Information”), when you interact with PlayStation through our websites, products, services, or other online activities (\"Services\").\nThe full PlayStation experience is brought to you by the Sony Interactive Entertainment companies (“SIE ”, “we,” “our” and “us”). The specific SIE company that controls the PI collected when you interact with PlayStation through our Services is set out below. If you have an account with PlayStation, the SIE company that controls the PI associated wit…"
     },
     {
-      "rank": 7,
+      "rank": 10,
+      "hn_id": 51091932,
+      "title": "Anthropic's IPO Has Me Questioning My Life Choices",
+      "title_ja": "Anthropic's IPO Has Me Questioning My Life Choices",
+      "hn_url": "https://news.ycombinator.com/item?id=51091932",
+      "source_url": "https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-28T18:29:51Z",
+      "summary_ja": "Title: Anthropic's IPO Has Me Questioning My Life Choices"
+    },
+    {
+      "rank": 11,
+      "hn_id": 51091070,
+      "title": "We Are Using AI Wrong [video]",
+      "title_ja": "We Are Using AI Wrong [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=51091070",
+      "source_url": "https://www.youtube.com/watch?v=Bl9pC_nof8g",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-28T17:42:27Z",
+      "summary_ja": "Title: We Are Using AI Wrong [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+    },
+    {
+      "rank": 12,
+      "hn_id": 51091160,
+      "title": "AI coding will increase your incident rate",
+      "title_ja": "AI coding will increase your incident rate",
+      "hn_url": "https://news.ycombinator.com/item?id=51091160",
+      "source_url": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate",
+      "image_url": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate/social-card.jpg",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-28T17:47:33Z",
+      "summary_ja": "Title: AI coding will increase your incident rate\nArticle title: AI coding will increase your incident rate — Sylvain Kalache\nDescription: AI raises the number of changes reaching production. Incident rate is changes times the chance each one breaks something, so reliability work has to lower the second number.\n\nArticle text:\nAI coding will increase your incident rate — Sylvain Kalache ~/ Blog\nContact Subscribe Subscribe Back to the blog AI coding will increase your incident rate\nAI coding will increase your incident rate unless you do something about it. I first asked whether AI coding is an incident magnet in 2025, and today I believe the answer is yes, and it fits into one formula.\nMore changes mean more incidents #\nIncident rate is roughly C times P , where C is the number of changes entering your systems in a given time, and P is the probability that one of those changes breaks some…"
+    },
+    {
+      "rank": 13,
       "hn_id": 51083378,
       "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test",
       "title_ja": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test",
@@ -98,7 +181,33 @@
       "summary_ja": "Title: Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test"
     },
     {
-      "rank": 8,
+      "rank": 14,
+      "hn_id": 51079760,
+      "title": "Can America beat China in open AI models?",
+      "title_ja": "Can America beat China in open AI models?",
+      "hn_url": "https://news.ycombinator.com/item?id=51079760",
+      "source_url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-28T00:12:41Z",
+      "summary_ja": "Title: Can America beat China in open AI models?"
+    },
+    {
+      "rank": 15,
+      "hn_id": 51091177,
+      "title": "Show HN: 7MEX – trading system for AI agents (Zig, Agentic trading)",
+      "title_ja": "Show HN: 7MEX – trading system for AI agents (Zig, Agentic trading)",
+      "hn_url": "https://news.ycombinator.com/item?id=51091177",
+      "source_url": "https://7mex.ai/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-28T17:48:34Z",
+      "summary_ja": "Title: Show HN: 7MEX – trading system for AI agents (Zig, Agentic trading)\nArticle title: 7MEX — The Agentic Perp Exchange\nDescription: Sign in, fund an isolated AI Agent budget, copy one prompt, and trade perpetuals.\n\nArticle text:\n7MEX\nBETA\nDocs\nStatus\nskill.md\nGitHub\n0x0000...0000\nSign out\nNew Agent -\u003e Copy Prompt) --\u003e\nThe Agentic Perp Exchange\nTrade perpetuals with your AI Agent.\nSign in, allocate a fixed USDC budget to an isolated Agent, and paste one prompt into Claude, Cursor, or OpenClaw.\nPaste this into Claude, Cursor, or OpenClaw\nOne-time pairing code expires in 10 min · Zero secrets exposed in chat.\nManual CLI credentials (advanced) ▾\nCopy Terminal Setup\nOptional local setup without pairing code. Never paste into AI chat.\nAgents\nPositions 0\nActivity\nFills\nTransfers\nAction"
+    },
+    {
+      "rank": 16,
       "hn_id": 51079573,
       "title": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
       "title_ja": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
@@ -112,7 +221,34 @@
       "summary_ja": "Title: Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done\nArticle title: Goal Setting App for Goals You Want to Finish | GoalKicker\nDescription: GoalKicker turns one goal into dated steps and shows the next one each day. Pro syncs steps to Google Calendar and texts you when tasks are due or overdue. Works with Claude, ChatGPT, Muse and Grok Bot.\n\nArticle text:\nLive in the Claude directory GoalKicker Features Pricing Blog Sign In Start free Start free Works with\nThe goal setting app that helps you finish\nSet one goal, get dated steps, and see the next one each day.\n1 goal free. No card required.\nClarify the outcome 8 Jan List the first milestones 10 Jan Prepare the 90-day strategic plan Today Review the draft 16 Jan Example of today's next step Active goal\nClarify the outcome 8 Jan List the first milestones 10 Jan Prepare the 90-day strategic plan Today Review t…"
     },
     {
-      "rank": 9,
+      "rank": 17,
+      "hn_id": 51091520,
+      "title": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+      "title_ja": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+      "hn_url": "https://news.ycombinator.com/item?id=51091520",
+      "source_url": "https://kivwick.in/",
+      "image_url": "https://kivwick.in/assets/dsa.ea1076e1.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-28T18:05:29Z",
+      "summary_ja": "Title: Show HN: Kivwick – Floating AI desktop assistant for Windows\nArticle title: Kivwick | AI Desktop Assistant for Windows 10 and 11\nDescription: Get a floating AI assistant for Windows. Ask about screenshots, practice interviews, transcribe meetings and present with private speaker notes.\nHN text: Hi, I am an independent software developer. For many months, I have been building an app that competes with apps like LockedIn AI, Cluely, MeetAssist, Final Round AI, etc. Kivwick opens on top of the screen and does not appear while sharing your screen. Its icon does not appear on the taskbar, and it does not change the focus. It offers adjustable transparency, BYOK, and modes specially designed for DSA, live interviews, and system design. Most importantly, it has ChatGPT, Gemini, and Claude in the same window that stays on top with the same opacity and shortcuts. It gives instant answers d…"
+    },
+    {
+      "rank": 18,
+      "hn_id": 51091258,
+      "title": "AI Is Making Everything Sound the Same",
+      "title_ja": "AI Is Making Everything Sound the Same",
+      "hn_url": "https://news.ycombinator.com/item?id=51091258",
+      "source_url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-28T17:52:44Z",
+      "summary_ja": "Title: AI Is Making Everything Sound the Same"
+    },
+    {
+      "rank": 19,
       "hn_id": 51083394,
       "title": "Textbooks in the era of LLM",
       "title_ja": "Textbooks in the era of LLM",
@@ -126,7 +262,7 @@
       "summary_ja": "Title: Textbooks in the era of LLM\nArticle title: Textbooks in Tokenland - Systems Approach\nDescription: Teaching judgement and providing guidance on how to think about complex systems are areas where we think we still have the edge over LLMs.\n\nArticle text:\nTextbooks in Tokenland - Systems Approach\nSkip to content\nAbout Us\nIt has been a few years since a colleague first suggested to me that writing textbooks was no longer worthwhile when everyone could get their information from large language models (LLMs). As I always try to take a balanced view on LLMs—neither subscribing to the hype nor dismissing them out of hand—I feel the need to engage with this viewpoint rather than just writing books as we have for the last 30 years. As LLMs have improved , it’s clear that a query about a networking topic, which might have once led a student to the online version of one of our open source book…"
     },
     {
-      "rank": 10,
+      "rank": 20,
       "hn_id": 51083367,
       "title": "Who Owns AI?",
       "title_ja": "Who Owns AI?",

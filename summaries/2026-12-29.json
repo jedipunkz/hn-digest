@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T02:12:45Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51097445,
+      "title": "Removing a fraud prevention test from Claude",
+      "title_ja": "Removing a fraud prevention test from Claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51097445",
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "image_url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "score": 25,
+      "final_score": 32,
+      "comments": 8,
+      "posted_at": "2026-12-29T01:18:53Z",
+      "summary_ja": "Title: Removing a fraud prevention test from Claude\nArticle title: Removing a fraud prevention test from Claude | Claude Help Center\n\nArticle text:\nRemoving a fraud prevention test from Claude | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude\nIdentity management (SSO, JIT, SCIM)\nPrivacy and legal Removing a fraud prevention test from Claude Removing a fraud prevention test from Claude\nCopy for LLM We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.\nThi…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51097594,
+      "title": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
+      "title_ja": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
+      "hn_url": "https://news.ycombinator.com/item?id=51097594",
+      "source_url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-29T01:38:07Z",
+      "summary_ja": "Title: Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51097581,
+      "title": "Cryptographic execution receipts and post-quantum guardrails for AI agents",
+      "title_ja": "Cryptographic execution receipts and post-quantum guardrails for AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51097581",
+      "source_url": "https://github.com/cxp-oss/cxp",
+      "image_url": "https://opengraph.githubassets.com/331b17f5d037a1dc3bb0c61b9515718cf6b0b5d2ce6215385d3360aa49cca944/cxp-oss/cxp",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-29T01:36:56Z",
+      "summary_ja": "Title: Cryptographic execution receipts and post-quantum guardrails for AI agents\nArticle title: GitHub - cxp-oss/cxp: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, and sub-agent handoffs. It stops prompt injection, sub-agent escalation, and spend loops by enforcing signed, single-use permissions outside the model.\n[truncated]\nDescription: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, and sub-agent handoffs. It stops prompt injection, sub-agent escalation, and spend loops by enforcing signed, single-use permissions outside the model. One line to deploy — T\n[truncated]\n\nArticle text:\nGitHub - cxp-oss/cxp: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, an…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 51097660,
+      "title": "OpenAI's 'wedding' report shows the risks of humanizing AI",
+      "title_ja": "OpenAI's 'wedding' report shows the risks of humanizing AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51097660",
+      "source_url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446\u0026w=1920\u0026h=1080",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2026-12-29T01:46:38Z",
+      "summary_ja": "Title: OpenAI's 'wedding' report shows the risks of humanizing AI\nArticle title: OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nDescription: Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.\n\nArticle text:\nOpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say Skip Navigation Markets Pre-Markets\nSIGN IN Create free account Markets Business Investing Tech Politics \u0026 Policy Video Watchlist Investing Club PRO Livestream Menu\nOpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nOpenAI’s preliminary report described a virtual “wedding” and a smaller AI model it said the agents called their “daughter.”\nExperts say language that implies AI has intentions can shift attention away from the people who build the software, decide how to use it an…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51097872,
+      "title": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
+      "title_ja": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
+      "hn_url": "https://news.ycombinator.com/item?id=51097872",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T02:11:21Z",
+      "summary_ja": "Title: Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?\nHN text: I want a proud and positive, no apologies way to declare AI usage. I’m thinking a graphical badge: AI+ What do you think? yes we use AI and proud of it."
+    },
+    {
+      "rank": 6,
+      "hn_id": 51097864,
+      "title": "Taxing AI: Alternative Approaches",
+      "title_ja": "Taxing AI: Alternative Approaches",
+      "hn_url": "https://news.ycombinator.com/item?id=51097864",
+      "source_url": "https://www.congress.gov/crs-product/R49520",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T02:10:10Z",
+      "summary_ja": "Title: Taxing AI: Alternative Approaches"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T02:12:45Z",
+  "generated_at": "2026-12-29T10:30:45Z",
   "articles": [
     {
       "rank": 1,
@@ -31,6 +31,19 @@
     },
     {
       "rank": 3,
+      "hn_id": 51101377,
+      "title": "Ask HN: Help Me Switch from Claude",
+      "title_ja": "Ask HN: Help Me Switch from Claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51101377",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 4,
+      "posted_at": "2026-12-29T09:49:57Z",
+      "summary_ja": "Title: Ask HN: Help Me Switch from Claude\nHN text: I'm worried I've grown over-reliant on Claude Code for my work load and, in the spirit of not putting all my eggs in the same basket, I'd like to explore alternatives and start with new setup in 2027. What would you folks recommend in terms of harness + model(s) for coding projects ? I'm mostly working on Sass products, UX design, 3D and graphics and frequent admin type tasks."
+    },
+    {
+      "rank": 4,
       "hn_id": 51097581,
       "title": "Cryptographic execution receipts and post-quantum guardrails for AI agents",
       "title_ja": "Cryptographic execution receipts and post-quantum guardrails for AI agents",
@@ -44,7 +57,7 @@
       "summary_ja": "Title: Cryptographic execution receipts and post-quantum guardrails for AI agents\nArticle title: GitHub - cxp-oss/cxp: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, and sub-agent handoffs. It stops prompt injection, sub-agent escalation, and spend loops by enforcing signed, single-use permissions outside the model.\n[truncated]\nDescription: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, and sub-agent handoffs. It stops prompt injection, sub-agent escalation, and spend loops by enforcing signed, single-use permissions outside the model. One line to deploy — T\n[truncated]\n\nArticle text:\nGitHub - cxp-oss/cxp: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, an…"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "hn_id": 51097660,
       "title": "OpenAI's 'wedding' report shows the risks of humanizing AI",
       "title_ja": "OpenAI's 'wedding' report shows the risks of humanizing AI",
@@ -58,7 +71,7 @@
       "summary_ja": "Title: OpenAI's 'wedding' report shows the risks of humanizing AI\nArticle title: OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nDescription: Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.\n\nArticle text:\nOpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say Skip Navigation Markets Pre-Markets\nSIGN IN Create free account Markets Business Investing Tech Politics \u0026 Policy Video Watchlist Investing Club PRO Livestream Menu\nOpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nOpenAI’s preliminary report described a virtual “wedding” and a smaller AI model it said the agents called their “daughter.”\nExperts say language that implies AI has intentions can shift attention away from the people who build the software, decide how to use it an…"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "hn_id": 51097872,
       "title": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
       "title_ja": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
@@ -71,7 +84,49 @@
       "summary_ja": "Title: Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?\nHN text: I want a proud and positive, no apologies way to declare AI usage. I’m thinking a graphical badge: AI+ What do you think? yes we use AI and proud of it."
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "hn_id": 51101518,
+      "title": "Capable Notes with Offline AI",
+      "title_ja": "Capable Notes with Offline AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51101518",
+      "source_url": "https://notes.capabletech.net/",
+      "image_url": "https://notes.capabletech.net/assets/brand/logo.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T10:11:26Z",
+      "summary_ja": "Title: Capable Notes with Offline AI\nArticle title: Capable Notes — local-first notes with private AI\nDescription: Capable Notes is a local-first notes, wiki and project app for Windows with a block editor, private on-device AI, and sync to Google Drive, Cloudflare R2 or an external drive. Your notes stay plain Markdown files you own.\n\nArticle text:\nYour notes, your files, your AI.\nCapable Notes is a local-first notes, wiki and project app for Windows. Write in a fast block editor, track\nwork in databases, keep your passwords next to your notes, and let AI that runs on your own PC help out. Every\npage stays a plain Markdown file you own.\nWorks offline · No account needed · Windows 10 and 11\nNew site goes live on 1 December . Brief and copy are in Launch checklist ; design\nfeedback is linked from Meeting notes .\nOptional end-to-end encryption\nReal screens from the app, with a sample vault…"
+    },
+    {
+      "rank": 8,
+      "hn_id": 51101602,
+      "title": "LibreFang is a production-grade runtime for autonomous AI agents",
+      "title_ja": "LibreFang is a production-grade runtime for autonomous AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51101602",
+      "source_url": "https://librefang.ai/",
+      "image_url": "https://librefang.ai/og-image.svg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T10:22:03Z",
+      "summary_ja": "Title: LibreFang is a production-grade runtime for autonomous AI agents\nArticle title: LibreFang - The Agent Operating System\nDescription: LibreFang - The Agent Operating System. Run autonomous AI agents 24/7. Built in Rust for production workloads.\n\nArticle text:\nLibreFang - The Agent Operating System"
+    },
+    {
+      "rank": 9,
+      "hn_id": 51101346,
+      "title": "Show HN: Delivrie – email API with spending limits and approvals for AI agents",
+      "title_ja": "Show HN: Delivrie – email API with spending limits and approvals for AI agents",
+      "hn_url": "https://news.ycombinator.com/item?id=51101346",
+      "source_url": "https://delivrie.io/docs/mcp",
+      "image_url": "https://delivrie.io/assets/og-image.jpg?v=7",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T09:46:30Z",
+      "summary_ja": "Title: Show HN: Delivrie – email API with spending limits and approvals for AI agents\nArticle title: MCP server · Delivrie Docs\nDescription: Connect Claude, ChatGPT, Cursor, Codex, Antigravity or VS Code to Delivrie with the remote MCP server at https://delivrie.io/api/mcp: 106 tools, OAuth sign-in and scoped access.\n\nArticle text:\nServer URL: https://delivrie.io/api/mcp (streamable HTTP). Sign in with OAuth or use an API key. 106 tools for sending email, broadcasts, automations, contacts, domains, metrics and inbox replies.\nWhy isn't my domain verifying?"
+    },
+    {
+      "rank": 10,
       "hn_id": 51097864,
       "title": "Taxing AI: Alternative Approaches",
       "title_ja": "Taxing AI: Alternative Approaches",

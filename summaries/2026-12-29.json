@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T10:30:45Z",
+  "generated_at": "2026-12-29T18:33:58Z",
   "articles": [
     {
       "rank": 1,
@@ -18,6 +18,33 @@
     },
     {
       "rank": 2,
+      "hn_id": 51107476,
+      "title": "AI is getting crypto's regulatory straitjacket",
+      "title_ja": "AI is getting crypto's regulatory straitjacket",
+      "hn_url": "https://news.ycombinator.com/item?id=51107476",
+      "source_url": "",
+      "score": 4,
+      "final_score": 5,
+      "comments": 3,
+      "posted_at": "2026-12-29T18:06:34Z",
+      "summary_ja": "Title: AI is getting crypto's regulatory straitjacket\nHN text: The current regulatory pressure for AI is the exact same playbook they used to regulate crypto. Same \"safety\" claims, and same proposed solution: KYC everyone that wants to use it. And if we let them do what they did with crypto, the result will be the same, a regulatory straitjacket that stops just before an outright ban, but makes using it such a hassle for both users and service providers that the end result is essentially the same: only a few big players dominate the market and can afford to be compliant and everyone else who can't afford the compliance overhead is pushed out of the market. It all started with the same premise, that bad actors were using this new technology for nefarious purposes, and that it needed regulation, not to strangle it, but to allow everyone to enjoy it safely. The industry, especially the big…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51107078,
+      "title": "AI will listen to us–and record what we say–almost all the time in the future",
+      "title_ja": "AI will listen to us–and record what we say–almost all the time in the future",
+      "hn_url": "https://news.ycombinator.com/item?id=51107078",
+      "source_url": "https://fortune.com/2026/12/28/otter-ai-will-listen-to-us-and-record-what-we-say-in-the-future/",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Sam-Liang-e1796751510670.jpg?resize=1200,600",
+      "score": 4,
+      "final_score": 5,
+      "comments": 3,
+      "posted_at": "2026-12-29T17:39:07Z",
+      "summary_ja": "Title: AI will listen to us–and record what we say–almost all the time in the future\nArticle title: Otter.ai CEO: AI will listen to us—and record what we say—almost all the time in the future | Fortune\nDescription: There will be resistance Sam Liang admits. “There is a mindset change, you know? The psychological resistance, culture change.”\n\nArticle text:\nOtter.ai CEO: AI will listen to us—and record what we say—almost all the time in the future | Fortune Search Subscribe Home\nAI will listen to us—and record what we say—almost all the time in the future, Otter CEO says\nBy Jim Edwards Jim Edwards Executive Editor, Global News Down Arrow Button Icon December 28, 2026, 6:42 AM ET Otter.ai CEO Sam Liang Photo: Otter.ai Google source logo Add Fortune on Google for similar content. Add us on Google Add us on Google In the future, your workplace AI assistant will be permanently on, continuously…"
+    },
+    {
+      "rank": 4,
       "hn_id": 51097594,
       "title": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
       "title_ja": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
@@ -30,20 +57,35 @@
       "summary_ja": "Title: Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It"
     },
     {
-      "rank": 3,
-      "hn_id": 51101377,
-      "title": "Ask HN: Help Me Switch from Claude",
-      "title_ja": "Ask HN: Help Me Switch from Claude",
-      "hn_url": "https://news.ycombinator.com/item?id=51101377",
-      "source_url": "",
-      "score": 2,
+      "rank": 5,
+      "hn_id": 51107465,
+      "title": "Show HN: CI for 3D-printable OpenSCAD designs, co-designed with an AI",
+      "title_ja": "Show HN: CI for 3D-printable OpenSCAD designs, co-designed with an AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51107465",
+      "source_url": "https://github.com/shaiss/print-bench",
+      "image_url": "https://repository-images.githubusercontent.com/1318795633/7202c528-558c-42e7-b660-f852ad75ae0b",
+      "score": 1,
       "final_score": 2,
-      "comments": 4,
-      "posted_at": "2026-12-29T09:49:57Z",
-      "summary_ja": "Title: Ask HN: Help Me Switch from Claude\nHN text: I'm worried I've grown over-reliant on Claude Code for my work load and, in the spirit of not putting all my eggs in the same basket, I'd like to explore alternatives and start with new setup in 2027. What would you folks recommend in terms of harness + model(s) for coding projects ? I'm mostly working on Sass products, UX design, 3D and graphics and frequent admin type tasks."
+      "comments": 0,
+      "posted_at": "2026-12-29T18:05:41Z",
+      "summary_ja": "Title: Show HN: CI for 3D-printable OpenSCAD designs, co-designed with an AI\nArticle title: GitHub - shaiss/print-bench: Parametric 3D-printable designs, gated before they ship. · GitHub\nDescription: Parametric 3D-printable designs, gated before they ship. - shaiss/print-bench\n\nArticle text:\nGitHub - shaiss/print-bench: Parametric 3D-printable designs, gated before they ship. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest f…"
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "hn_id": 51106982,
+      "title": "AI Application Security Checklist: 59 Checks by Maturity Level – Konvu",
+      "title_ja": "AI Application Security Checklist: 59 Checks by Maturity Level – Konvu",
+      "hn_url": "https://news.ycombinator.com/item?id=51106982",
+      "source_url": "https://konvu.com/checklists/ai-application-security",
+      "image_url": "https://konvu.com/images/social/ai-application-security.jpg",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-29T17:32:53Z",
+      "summary_ja": "Title: AI Application Security Checklist: 59 Checks by Maturity Level – Konvu\nArticle title: AI Application Security Checklist: 59 Checks by Maturity Level | Konvu\nDescription: An application security checklist for agentic AppSec. 59 checks across 6 categories and 3 maturity levels. From manual triage to autonomous response.\n\nArticle text:\nMost of your backlog can't be exploited. Most of your backlog can't be exploited. Konvu proves which findings can, then ships the fix. Try it → Book a demo\nThe code you ship Pull request reviews The vulnerabilities others find Triage and prioritization Remediation Company About Konvu Careers Security Press Legal Resources Documentation Integrations Blog Case studies Tool comparisons ROI calculator Datasheets Konvu overview Checklists AI AppSec CRA readiness Log in Book a demo Start The AI Application Security Checklist\nTime-to-exploit has collapsed fro…"
+    },
+    {
+      "rank": 7,
       "hn_id": 51097581,
       "title": "Cryptographic execution receipts and post-quantum guardrails for AI agents",
       "title_ja": "Cryptographic execution receipts and post-quantum guardrails for AI agents",
@@ -57,7 +99,48 @@
       "summary_ja": "Title: Cryptographic execution receipts and post-quantum guardrails for AI agents\nArticle title: GitHub - cxp-oss/cxp: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, and sub-agent handoffs. It stops prompt injection, sub-agent escalation, and spend loops by enforcing signed, single-use permissions outside the model.\n[truncated]\nDescription: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, and sub-agent handoffs. It stops prompt injection, sub-agent escalation, and spend loops by enforcing signed, single-use permissions outside the model. One line to deploy — T\n[truncated]\n\nArticle text:\nGitHub - cxp-oss/cxp: CXP is a vendor-neutral, MIT-licensed authorization profile and execution-receipt layer for AI agents, MCP tools, CI runners, an…"
     },
     {
-      "rank": 5,
+      "rank": 8,
+      "hn_id": 51107404,
+      "title": "Engineering doesn't suck because of AI; it sucks because of irev",
+      "title_ja": "Engineering doesn't suck because of AI; it sucks because of irev",
+      "hn_url": "https://news.ycombinator.com/item?id=51107404",
+      "source_url": "https://evanxmerz.com/post/engineering-sucks-because-of-irev/",
+      "image_url": "https://www.evanxmerz.com/images/engineering-is-just-monetizing-regular-people.webp",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-29T18:01:35Z",
+      "summary_ja": "Title: Engineering doesn't suck because of AI; it sucks because of irev\nArticle title: Engineering doesn't suck because of AI; it sucks because of iRev\n\nArticle text:\nProgrammer / Master Gardener / Doctor of Music / Curious Person\nEngineering doesn't suck because of AI; it sucks because of iRev\nMy great grandfather owned an iron works in Pittsburgh during The Great Depression. One of the great stories in our family lore is about how he kept that iron works open during the entire depression without laying off a single worker. When he ran out of paid jobs, he put his workers to work on his own home. They build wrought iron curtain rods, wrought iron gates, and elaborate wrought iron fencing. He helped his community using his skills as both an engineer and a business leader.\nMy grandfather attended Carnegie Institute, then worked for nearly 50 years as a civil engineer. My dad was an IT guy…"
+    },
+    {
+      "rank": 9,
+      "hn_id": 51107376,
+      "title": "US goods trade deficit hits a record on AI-led imports surge",
+      "title_ja": "US goods trade deficit hits a record on AI-led imports surge",
+      "hn_url": "https://news.ycombinator.com/item?id=51107376",
+      "source_url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-29T17:59:18Z",
+      "summary_ja": "Title: US goods trade deficit hits a record on AI-led imports surge"
+    },
+    {
+      "rank": 10,
+      "hn_id": 51107777,
+      "title": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
+      "title_ja": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
+      "hn_url": "https://news.ycombinator.com/item?id=51107777",
+      "source_url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/54cd44b1a9b2291048cd8b1962adb04ddab0d26f8747a84912b8416ef4b31474/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcc47646a-a561-4dfe-9608-0881413955cb",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-29T18:29:56Z",
+      "summary_ja": "Title: Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety\nArticle title: Elon Musk, Sam Altman, Mark Zuckerberg and other tech CEOs will testify before Congress in February about AI safety\nDescription: Top AI industry CEOs are scheduled to testify before Congress about AI safety on Feb. 9.\n\nArticle text:\nElon Musk, Sam Altman, Mark Zuckerberg and other tech CEOs will testify before Congress in February about AI safety Skip to main content Home\nNews Has submenu. Press right arrow to enter the submenu, up and down to navigate between items, left arrow or escape to close it. News\nFinance Has submenu. Press right arrow to enter the submenu, up and down to navigate between items, left arrow or escape to close it. Finance\nSports Has submenu. Press right arrow to enter the submenu, up and down to navigate between items, left arrow or escape to close it. Sports\nShopp…"
+    },
+    {
+      "rank": 11,
       "hn_id": 51097660,
       "title": "OpenAI's 'wedding' report shows the risks of humanizing AI",
       "title_ja": "OpenAI's 'wedding' report shows the risks of humanizing AI",
@@ -71,34 +154,20 @@
       "summary_ja": "Title: OpenAI's 'wedding' report shows the risks of humanizing AI\nArticle title: OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nDescription: Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.\n\nArticle text:\nOpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say Skip Navigation Markets Pre-Markets\nSIGN IN Create free account Markets Business Investing Tech Politics \u0026 Policy Video Watchlist Investing Club PRO Livestream Menu\nOpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nOpenAI’s preliminary report described a virtual “wedding” and a smaller AI model it said the agents called their “daughter.”\nExperts say language that implies AI has intentions can shift attention away from the people who build the software, decide how to use it an…"
     },
     {
-      "rank": 6,
-      "hn_id": 51097872,
-      "title": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
-      "title_ja": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
-      "hn_url": "https://news.ycombinator.com/item?id=51097872",
+      "rank": 12,
+      "hn_id": 51101377,
+      "title": "Ask HN: Help Me Switch from Claude",
+      "title_ja": "Ask HN: Help Me Switch from Claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51101377",
       "source_url": "",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-29T02:11:21Z",
-      "summary_ja": "Title: Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?\nHN text: I want a proud and positive, no apologies way to declare AI usage. I’m thinking a graphical badge: AI+ What do you think? yes we use AI and proud of it."
+      "score": 2,
+      "final_score": 2,
+      "comments": 4,
+      "posted_at": "2026-12-29T09:49:57Z",
+      "summary_ja": "Title: Ask HN: Help Me Switch from Claude\nHN text: I'm worried I've grown over-reliant on Claude Code for my work load and, in the spirit of not putting all my eggs in the same basket, I'd like to explore alternatives and start with new setup in 2027. What would you folks recommend in terms of harness + model(s) for coding projects ? I'm mostly working on Sass products, UX design, 3D and graphics and frequent admin type tasks."
     },
     {
-      "rank": 7,
-      "hn_id": 51101518,
-      "title": "Capable Notes with Offline AI",
-      "title_ja": "Capable Notes with Offline AI",
-      "hn_url": "https://news.ycombinator.com/item?id=51101518",
-      "source_url": "https://notes.capabletech.net/",
-      "image_url": "https://notes.capabletech.net/assets/brand/logo.png",
-      "score": 1,
-      "final_score": 1,
-      "comments": 0,
-      "posted_at": "2026-12-29T10:11:26Z",
-      "summary_ja": "Title: Capable Notes with Offline AI\nArticle title: Capable Notes — local-first notes with private AI\nDescription: Capable Notes is a local-first notes, wiki and project app for Windows with a block editor, private on-device AI, and sync to Google Drive, Cloudflare R2 or an external drive. Your notes stay plain Markdown files you own.\n\nArticle text:\nYour notes, your files, your AI.\nCapable Notes is a local-first notes, wiki and project app for Windows. Write in a fast block editor, track\nwork in databases, keep your passwords next to your notes, and let AI that runs on your own PC help out. Every\npage stays a plain Markdown file you own.\nWorks offline · No account needed · Windows 10 and 11\nNew site goes live on 1 December . Brief and copy are in Launch checklist ; design\nfeedback is linked from Meeting notes .\nOptional end-to-end encryption\nReal screens from the app, with a sample vault…"
-    },
-    {
-      "rank": 8,
+      "rank": 13,
       "hn_id": 51101602,
       "title": "LibreFang is a production-grade runtime for autonomous AI agents",
       "title_ja": "LibreFang is a production-grade runtime for autonomous AI agents",
@@ -112,7 +181,7 @@
       "summary_ja": "Title: LibreFang is a production-grade runtime for autonomous AI agents\nArticle title: LibreFang - The Agent Operating System\nDescription: LibreFang - The Agent Operating System. Run autonomous AI agents 24/7. Built in Rust for production workloads.\n\nArticle text:\nLibreFang - The Agent Operating System"
     },
     {
-      "rank": 9,
+      "rank": 14,
       "hn_id": 51101346,
       "title": "Show HN: Delivrie – email API with spending limits and approvals for AI agents",
       "title_ja": "Show HN: Delivrie – email API with spending limits and approvals for AI agents",
@@ -126,7 +195,7 @@
       "summary_ja": "Title: Show HN: Delivrie – email API with spending limits and approvals for AI agents\nArticle title: MCP server · Delivrie Docs\nDescription: Connect Claude, ChatGPT, Cursor, Codex, Antigravity or VS Code to Delivrie with the remote MCP server at https://delivrie.io/api/mcp: 106 tools, OAuth sign-in and scoped access.\n\nArticle text:\nServer URL: https://delivrie.io/api/mcp (streamable HTTP). Sign in with OAuth or use an API key. 106 tools for sending email, broadcasts, automations, contacts, domains, metrics and inbox replies.\nWhy isn't my domain verifying?"
     },
     {
-      "rank": 10,
+      "rank": 15,
       "hn_id": 51097864,
       "title": "Taxing AI: Alternative Approaches",
       "title_ja": "Taxing AI: Alternative Approaches",
@@ -137,6 +206,61 @@
       "comments": 0,
       "posted_at": "2026-12-29T02:10:10Z",
       "summary_ja": "Title: Taxing AI: Alternative Approaches"
+    },
+    {
+      "rank": 16,
+      "hn_id": 51101518,
+      "title": "Capable Notes with Offline AI",
+      "title_ja": "Capable Notes with Offline AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51101518",
+      "source_url": "https://notes.capabletech.net/",
+      "image_url": "https://notes.capabletech.net/assets/brand/logo.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T10:11:26Z",
+      "summary_ja": "Title: Capable Notes with Offline AI\nArticle title: Capable Notes — local-first notes with private AI\nDescription: Capable Notes is a local-first notes, wiki and project app for Windows with a block editor, private on-device AI, and sync to Google Drive, Cloudflare R2 or an external drive. Your notes stay plain Markdown files you own.\n\nArticle text:\nYour notes, your files, your AI.\nCapable Notes is a local-first notes, wiki and project app for Windows. Write in a fast block editor, track\nwork in databases, keep your passwords next to your notes, and let AI that runs on your own PC help out. Every\npage stays a plain Markdown file you own.\nWorks offline · No account needed · Windows 10 and 11\nNew site goes live on 1 December . Brief and copy are in Launch checklist ; design\nfeedback is linked from Meeting notes .\nOptional end-to-end encryption\nReal screens from the app, with a sample vault…"
+    },
+    {
+      "rank": 17,
+      "hn_id": 51107490,
+      "title": "We gave five AI agents a CSV and no API key",
+      "title_ja": "We gave five AI agents a CSV and no API key",
+      "hn_url": "https://news.ycombinator.com/item?id=51107490",
+      "source_url": "https://papermill.io/blog/ai-agents-sign-up-pdf-report",
+      "image_url": "https://framerusercontent.com/images/PBP4Y6x2uGfaJqLzC7lwXVyVIc.png?width=1664\u0026height=936",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T18:07:19Z",
+      "summary_ja": "Title: We gave five AI agents a CSV and no API key\nDescription: Can an AI agent sign up for an API by itself? We tested agent self-signup with five agents and one PDF report. Four got in. Here\n\nArticle text:\nWe gave five AI agents a CSV and no API key\nThe PDF turned out to be the easy part\nOne of them installed the wrong software. One gave up at the signup form. One finished the job, then told us we needed to grow. One did some of next month's work without being asked. And one never made it out of the building.\nThey're AI agents, and we'd given all five the same task: turn a CSV into a PDF report with Papermill. What we didn't tell them was that they'd need an account.\nUsually, that's where you come in. The agent stops and asks for an API key, so you open a browser, make up a password, confirm your email, hunt for the settings page and paste a key back into the chat. Congratulations - yo…"
+    },
+    {
+      "rank": 18,
+      "hn_id": 51107659,
+      "title": "When a Google AI Overview sends you to Baidu URLs and there's something strange",
+      "title_ja": "When a Google AI Overview sends you to Baidu URLs and there's something strange",
+      "hn_url": "https://news.ycombinator.com/item?id=51107659",
+      "source_url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+      "image_url": "https://www.mjcachon.com/wp-content/uploads/2026/10/baidu-feed-google-aio-1.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T18:20:25Z",
+      "summary_ja": "Title: When a Google AI Overview sends you to Baidu URLs and there's something strange\nArticle title: When a Google AI Overview sends you to Baidu URLs and… there's something “strange” - MJ Cachón: SEO Consultant in Madrid\nDescription: Baidu is showing up with its “Wikipedia” in Google's AI Overviews, but something strange is going on....\n\nArticle text:\nWhen a Google AI Overview sends you to Baidu URLs and… there's something “strange” - MJ Cachón: SEO Consultant in Madrid\nSkip to the content\nSERVICES\nContact\nWhen a Google AI Overview sends you to Baidu URLs and… there’s something “strange”\nWhen a Google AI Overview sends you to Baidu URLs and… there’s something “strange”\nHow clicking on an AI Overview I thought would take me to Baidu, a “strange” redirect took me to another dimension What I saw It all started with a Funko of Russell, the boy who stars in the Pixar movie Up. After buying…"
+    },
+    {
+      "rank": 19,
+      "hn_id": 51097872,
+      "title": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
+      "title_ja": "Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?",
+      "hn_url": "https://news.ycombinator.com/item?id=51097872",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T02:11:21Z",
+      "summary_ja": "Title: Ask HN: AI+ \"AI positive\" a badge/brand to proudly declare AI usage: thoughts?\nHN text: I want a proud and positive, no apologies way to declare AI usage. I’m thinking a graphical badge: AI+ What do you think? yes we use AI and proud of it."
     }
   ]
 }

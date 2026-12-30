@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T00:09:36Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51111915,
+      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "title_ja": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "hn_url": "https://news.ycombinator.com/item?id=51111915",
+      "source_url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+      "image_url": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png",
+      "score": 8,
+      "final_score": 10,
+      "comments": 3,
+      "posted_at": "2026-12-29T23:32:27Z",
+      "summary_ja": "Title: Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too\nArticle title: Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too - Decrypt\nDescription: Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.\n\nArticle text:\nAnthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too - Decrypt Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too\nNews Predict Perps Learn Trenches Videos Newsletter Partner with us News Perps Learn Videos Crypto Stocks Commodities Memecoins BTC $48,104.00 -1.93%\nDecrypt News Artificial Intelligence Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too\nAnthropic detailed what Claude Desktop collected from users’ computers, down to whether they ra…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51111913,
+      "title": "T3 Code faces App Store removal after mentioning Claude in its description",
+      "title_ja": "T3 Code faces App Store removal after mentioning Claude in its description",
+      "hn_url": "https://news.ycombinator.com/item?id=51111913",
+      "source_url": "https://twitter.com/theo/status/2138016006954193180",
+      "score": 4,
+      "final_score": 5,
+      "comments": 1,
+      "posted_at": "2026-12-29T23:31:54Z",
+      "summary_ja": "Title: T3 Code faces App Store removal after mentioning Claude in its description\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51112264,
+      "title": "Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs",
+      "title_ja": "Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs",
+      "hn_url": "https://news.ycombinator.com/item?id=51112264",
+      "source_url": "https://github.com/mishafyi/OpenFigma-MCP",
+      "image_url": "https://repository-images.githubusercontent.com/1477078749/06910d10-f357-4d5f-9c9e-6c7dc9ad9ba3",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-30T00:04:17Z",
+      "summary_ja": "Title: Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs\nArticle title: GitHub - mishafyi/OpenFigma-MCP: 🎨 Let Claude Code, Cursor or any AI agent read and edit your Figma designs. Open-source MCP server + Figma plugin. · GitHub\nDescription: 🎨 Let Claude Code, Cursor or any AI agent read and edit your Figma designs. Open-source MCP server + Figma plugin. - mishafyi/OpenFigma-MCP\n\nArticle text:\nGitHub - mishafyi/OpenFigma-MCP: 🎨 Let Claude Code, Cursor or any AI agent read and edit your Figma designs. Open-source MCP server + Figma plugin. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSec…"
+    },
+    {
+      "rank": 4,
+      "hn_id": 51111869,
+      "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+      "title_ja": "Ohio State's Risky Bet on an 'AI-First' Education",
+      "hn_url": "https://news.ycombinator.com/item?id=51111869",
+      "source_url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-29T23:29:26Z",
+      "summary_ja": "Title: Ohio State's Risky Bet on an 'AI-First' Education"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51112163,
+      "title": "AI Transformation in Manufacturing 2027",
+      "title_ja": "AI Transformation in Manufacturing 2027",
+      "hn_url": "https://news.ycombinator.com/item?id=51112163",
+      "source_url": "https://noelpaliath.com/reports/ground-truth/",
+      "image_url": "https://noelpaliath.com/img/report/og.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2026-12-29T23:55:14Z",
+      "summary_ja": "Title: AI Transformation in Manufacturing 2027\nArticle title: Ground Truth: AI Transformation in Manufacturing 2027 · Noel Paliath\nDescription: A free 2027 report on AI in manufacturing by Noel Paliath: where AI pays back, what stops it, 49 sources, five rules and a 90-day plan for a plant.\n\nArticle text:\nSkip to content noel . OpsAgent BottleCo\nHow do you stop an AI agent from making up factory numbers?\nMost firms are still early on AI\nAI Transformation in Manufacturing 2027\nGo back to basics. Build small. Own your context. Three facts, five rules and a 90-day plan for a plant.\nPDF, 22 MB, 32 pages. Free, no form. Or read it here: 32 min.\nDo not buy one big brain for the factory. Build a team.\nMany small, light models. Each one does one task well. You can replace them.\nOne coordinator that knows the context and sends each task to the right expert. You can rent it.\nThe memory, methods an…"
+    },
+    {
+      "rank": 6,
+      "hn_id": 51111655,
+      "title": "Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
+      "title_ja": "Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
+      "hn_url": "https://news.ycombinator.com/item?id=51111655",
+      "source_url": "https://cursormesh.app/",
+      "image_url": "https://cursormesh.app/og-image-en.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T23:09:46Z",
+      "summary_ja": "Title: Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge\nArticle title: CursorMesh — Multiplayer AI Cursors for Chrome \u0026 Edge\nDescription: Connect Antigravity, Claude Code, Cursor, or Windsurf — or chat in 1 click from the Side Panel — and watch visible AI cursors work in parallel without stealing your mouse or focus.\n\nArticle text:\nCursorMesh — Multiplayer AI Cursors for Chrome \u0026 Edge CM\nCursor Mesh Features Security Guide / Docs Extensions (7) Pricing Privacy EN ES Get CursorMesh\nUniversal MCP + 1-Click Google + BYOK\nMultiplayer AI cursors inside your Chrome\nConnect Antigravity, Claude Code, Cursor, or Windsurf — or chat in 1 click from the Side Panel — and watch your agents work with color-coded cursors in parallel, without hijacking your physical mouse.\nAntigravity · click\nResearcher · snapshot\nClaude · typing…\nAntigravity Researcher Claude ■ STOP\nBuilt fo…"
+    },
+    {
+      "rank": 7,
+      "hn_id": 51112187,
+      "title": "We tested 1,140 AI search checklists. Every one missed a change",
+      "title_ja": "We tested 1,140 AI search checklists. Every one missed a change",
+      "hn_url": "https://news.ycombinator.com/item?id=51112187",
+      "source_url": "https://strideinnovate.com/guides/ai-search-robots-txt-checklist",
+      "image_url": "https://strideinnovate.com/brand/strideinnovate-og.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-29T23:56:52Z",
+      "summary_ja": "Title: We tested 1,140 AI search checklists. Every one missed a change\nArticle title: We tested 1,140 AI search checklists. Every one missed a change. | StrideInnovate\nDescription: We replayed a robots.txt edit on 527 archived files. See what 1,140 three-URL checklists missed and how to test your own rules for ChatGPT search.\n\nArticle text:\nWe tested 1,140 AI search checklists. Every one missed a change. | StrideInnovate\nStrideInnovate / Founder notes December 29, 2026 We tested 1,140 AI search checklists. Every one missed a change.\nThe number I keep coming back to is 57. In 57 of our offline tests, we asked ChatGPT's search crawler to skip an archive and, in the process, gave it the go-ahead to visit a different URL. The total stayed the same. If I'd checked just the count, I'd have signed off on the wrong result.\nShare The page I wouldn't have thought to check\nImagine you run a shoe sh…"
+    }
+  ]
+}

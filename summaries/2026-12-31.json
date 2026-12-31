@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T02:13:11Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51127182,
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "title_ja": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "hn_url": "https://news.ycombinator.com/item?id=51127182",
+      "source_url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "score": 22,
+      "final_score": 28,
+      "comments": 1,
+      "posted_at": "2026-12-31T01:14:32Z",
+      "summary_ja": "Title: Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51127221,
+      "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+      "title_ja": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+      "hn_url": "https://news.ycombinator.com/item?id=51127221",
+      "source_url": "https://github.com/Hilo-Inc/ai-cli-usage",
+      "image_url": "https://opengraph.githubassets.com/201266e1a6b0251c8e4e1d20f7852d50a65a62cc901fed73db29a7c1b08d550a/Hilo-Inc/ai-cli-usage",
+      "score": 2,
+      "final_score": 4,
+      "comments": 1,
+      "posted_at": "2026-12-31T01:20:17Z",
+      "summary_ja": "Title: Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity\nArticle title: GitHub - Hilo-Inc/ai-cli-usage: Windows 11 floating desktop widget displaying 5-hour session and weekly remaining usage for installed AI CLIs (Claude Code, Codex CLI, Antigravity) · GitHub\nDescription: Windows 11 floating desktop widget displaying 5-hour session and weekly remaining usage for installed AI CLIs (Claude Code, Codex CLI, Antigravity) - Hilo-Inc/ai-cli-usage\n\nArticle text:\nGitHub - Hilo-Inc/ai-cli-usage: Windows 11 floating desktop widget displaying 5-hour session and weekly remaining usage for installed AI CLIs (Claude Code, Codex CLI, Antigravity) · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automati…"
+    },
+    {
+      "rank": 3,
+      "hn_id": 51127319,
+      "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+      "title_ja": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+      "hn_url": "https://news.ycombinator.com/item?id=51127319",
+      "source_url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+      "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-Alexandr-Wang-rs-0a677e.jpg",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-31T01:32:55Z",
+      "summary_ja": "Title: Meta's AI chief apologizes for using a slur and calling humans 'stupid'\nArticle title: Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’\nDescription: Meta’s chief AI officer apologized Tuesday after The New York Times reported comments he made at a private conference in which he called humans “retards” whom AI would supplant.\n\nArticle text:\nMeta’s AI chief apologizes for using a slur and calling humans ‘stupid’\nIE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content NBC News Logo Politics\nThere are no new alerts at this time\nMeta’s AI chief apologizes for using a slur and calling humans ‘stupid’\nListen to this article with a free profile 00:00 00:00\non Share Add NBC News to Google Dec. 30, 2026, 11:34 AM EST By Rob Wile Meta’s chief AI officer apologized Tuesday after The New York Times reported comments he made at…"
+    }
+  ]
+}

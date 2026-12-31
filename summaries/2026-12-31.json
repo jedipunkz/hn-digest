@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T10:17:03Z",
+  "generated_at": "2026-12-31T18:27:54Z",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,19 @@
     },
     {
       "rank": 2,
+      "hn_id": 51136327,
+      "title": "Anthropic is f***ing done",
+      "title_ja": "Anthropic is f***ing done",
+      "hn_url": "https://news.ycombinator.com/item?id=51136327",
+      "source_url": "https://twitter.com/atmoio/status/2138267028167467154",
+      "score": 12,
+      "final_score": 15,
+      "comments": 1,
+      "posted_at": "2026-12-31T18:00:35Z",
+      "summary_ja": "Title: Anthropic is f***ing done\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 3,
       "hn_id": 51130327,
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "title_ja": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
@@ -29,7 +42,35 @@
       "summary_ja": "Title: Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "hn_id": 51136467,
+      "title": "DDR5 AI Autorouter",
+      "title_ja": "DDR5 AI Autorouter",
+      "hn_url": "https://news.ycombinator.com/item?id=51136467",
+      "source_url": "https://github.com/PureEngineering/coppercompiler-outputs",
+      "image_url": "https://opengraph.githubassets.com/484107aec426711e26c68927cda92958cf99490972aafa31b8fe24e527d04387/PureEngineering/coppercompiler-outputs",
+      "score": 2,
+      "final_score": 4,
+      "comments": 1,
+      "posted_at": "2026-12-31T18:10:37Z",
+      "summary_ja": "Title: DDR5 AI Autorouter\nArticle title: GitHub - PureEngineering/coppercompiler-outputs: CopperCompiler routed PCB outputs (KiCad, Altium Designer, and fabrication files) for public review · GitHub\nDescription: CopperCompiler routed PCB outputs (KiCad, Altium Designer, and fabrication files) for public review - PureEngineering/coppercompiler-outputs\n\nArticle text:\nGitHub - PureEngineering/coppercompiler-outputs: CopperCompiler routed PCB outputs (KiCad, Altium Designer, and fabrication files) for public review · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remedia…"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51135817,
+      "title": "Pump–Local AI Memory and CLI Engine in Blood and Apple Metal",
+      "title_ja": "Pump–Local AI Memory and CLI Engine in Blood and Apple Metal",
+      "hn_url": "https://news.ycombinator.com/item?id=51135817",
+      "source_url": "https://github.com/seedmonkey/pump",
+      "image_url": "https://opengraph.githubassets.com/157b94739191ca21125b8bdd218f0b35e209c5c7720c510a3e117c5cd8df4c10/seedmonkey/pump",
+      "score": 2,
+      "final_score": 4,
+      "comments": 0,
+      "posted_at": "2026-12-31T17:27:32Z",
+      "summary_ja": "Title: Pump–Local AI Memory and CLI Engine in Blood and Apple Metal\nArticle title: GitHub - seedmonkey/pump: PUMP (Persistent Unified Memory Pipeline) // Sanguline — Zero-Python Blood + Metal 4 circulatory AI memory engine for Apple Silicon · GitHub\nDescription: PUMP (Persistent Unified Memory Pipeline) // Sanguline — Zero-Python Blood + Metal 4 circulatory AI memory engine for Apple Silicon - seedmonkey/pump\n\nArticle text:\nGitHub - seedmonkey/pump: PUMP (Persistent Unified Memory Pipeline) // Sanguline — Zero-Python Blood + Metal 4 circulatory AI memory engine for Apple Silicon · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development…"
+    },
+    {
+      "rank": 6,
       "hn_id": 51130664,
       "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
       "title_ja": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
@@ -42,7 +83,7 @@
       "summary_ja": "Title: 2027 inflation comes early: Gemini Flash API prices double Jan 1\nHN text: Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models. Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same treatment on December 1, so at least it's consistent. Flash-Lite is spared, for now. https://ai.google.dev/gemini-api/docs/pricing Happy New Year."
     },
     {
-      "rank": 4,
+      "rank": 7,
       "hn_id": 51127221,
       "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
       "title_ja": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
@@ -56,7 +97,7 @@
       "summary_ja": "Title: Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity\nArticle title: GitHub - Hilo-Inc/ai-cli-usage: Windows 11 floating desktop widget displaying 5-hour session and weekly remaining usage for installed AI CLIs (Claude Code, Codex CLI, Antigravity) · GitHub\nDescription: Windows 11 floating desktop widget displaying 5-hour session and weekly remaining usage for installed AI CLIs (Claude Code, Codex CLI, Antigravity) - Hilo-Inc/ai-cli-usage\n\nArticle text:\nGitHub - Hilo-Inc/ai-cli-usage: Windows 11 floating desktop widget displaying 5-hour session and weekly remaining usage for installed AI CLIs (Claude Code, Codex CLI, Antigravity) · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automati…"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "hn_id": 51130373,
       "title": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
       "title_ja": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
@@ -70,7 +111,7 @@
       "summary_ja": "Title: Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents\nArticle title: GitHub - AmateurHour81/claudebus: Single-file, zero-dependency LAN message bus for AI coding agents · GitHub\nDescription: Single-file, zero-dependency LAN message bus for AI coding agents - AmateurHour81/claudebus\n\nArticle text:\nGitHub - AmateurHour81/claudebus: Single-file, zero-dependency LAN message bus for AI coding agents · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nCha…"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "hn_id": 51130571,
       "title": "Anthropic' class action lawsuit after Claude Desktop scanned users' PCs",
       "title_ja": "Anthropic' class action lawsuit after Claude Desktop scanned users' PCs",
@@ -84,7 +125,7 @@
       "summary_ja": "Title: Anthropic' class action lawsuit after Claude Desktop scanned users' PCs\nArticle title: Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs - Notebookcheck News\nDescription: Two Claude subscribers filed a proposed class action against Anthropic over a device-check test in Claude Desktop. The complaint alleges inspections without user consent; Anthropic says fewer than 10% of eligible accounts were reached on Dec. 30.\n\nArticle text:\nAnthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs - Notebookcheck News\n▼\nAnthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs\nⓘ Brecht Corbeel via Unsplash Anthropic says the test ran from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. Two Claude subscribers filed a proposed class action…"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "hn_id": 51127319,
       "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
       "title_ja": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
@@ -98,7 +139,21 @@
       "summary_ja": "Title: Meta's AI chief apologizes for using a slur and calling humans 'stupid'\nArticle title: Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’\nDescription: Meta’s chief AI officer apologized Tuesday after The New York Times reported comments he made at a private conference in which he called humans “retards” whom AI would supplant.\n\nArticle text:\nMeta’s AI chief apologizes for using a slur and calling humans ‘stupid’\nIE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content NBC News Logo Politics\nThere are no new alerts at this time\nMeta’s AI chief apologizes for using a slur and calling humans ‘stupid’\nListen to this article with a free profile 00:00 00:00\non Share Add NBC News to Google Dec. 30, 2026, 11:34 AM EST By Rob Wile Meta’s chief AI officer apologized Tuesday after The New York Times reported comments he made at…"
     },
     {
-      "rank": 8,
+      "rank": 11,
+      "hn_id": 51136429,
+      "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "title_ja": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "hn_url": "https://news.ycombinator.com/item?id=51136429",
+      "source_url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+      "image_url": "https://images.theconversation.com/files/775807/original/file-20261203-62-8pvawa.jpg?ixlib=rb-4.1.1\u0026rect=1260%2C1532%2C4139%2C2069\u0026q=45\u0026auto=format\u0026w=1356\u0026h=668\u0026fit=crop",
+      "score": 3,
+      "final_score": 3,
+      "comments": 0,
+      "posted_at": "2026-12-31T18:08:16Z",
+      "summary_ja": "Title: I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes\nArticle title: AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent\nDescription: These tools capture many conversations as nurses and visitors cycle through your hospital room, creating more chances for the software to make mistakes.\n\nArticle text:\nAI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent\nSearch analysis, research, academics…\nHome\nArts + Culture\nEconomy\nEducation\nEnvironment + Energy\nEthics + Religion\nHealth\nPolitics + Society\nScience + Tech\nWorld\nPodcasts\nLocal\nAI scribes, which record interactions between clinicians and patients, help nurses spend less time typing information into patients’ medical records.\nYaroslav Astakhov/iStock via Getty Images Plus\nAI scribes are coming to your hospital bedside,…"
+    },
+    {
+      "rank": 12,
       "hn_id": 51130686,
       "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
       "title_ja": "Math's 'grand unified theory' may be partly solved thanks to AI",
@@ -112,33 +167,62 @@
       "summary_ja": "Title: Math's 'grand unified theory' may be partly solved thanks to AI\nArticle title: Was math’s ‘grand unified theory’ just solved by AI? | Scientific American\nDescription: An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program\n\nArticle text:\nSkip to main content Scientific American December Issue\nMath’s ‘grand unified theory’ may be partly solved thanks to AI\nAn anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program\nBy Joseph Howlett edited by Lee Billings\nA schematic illustration of a neural network, similar to those powering modern artificial intelligence models.\nAn anonymous GitHub user who employed artificial intelligence has posted a claimed proof…"
     },
     {
-      "rank": 9,
-      "hn_id": 51130612,
-      "title": "A game where time only moves inside the flashlight beam (OpenAI internal)",
-      "title_ja": "A game where time only moves inside the flashlight beam (OpenAI internal)",
-      "hn_url": "https://news.ycombinator.com/item?id=51130612",
-      "source_url": "https://twitter.com/jankrom123/status/2138474705061310571",
+      "rank": 13,
+      "hn_id": 51135894,
+      "title": "I used a Raspberry Pi 5's image processor to train a neural network",
+      "title_ja": "I used a Raspberry Pi 5's image processor to train a neural network",
+      "hn_url": "https://news.ycombinator.com/item?id=51135894",
+      "source_url": "https://github.com/Anharmoniclabs/APieceofthePi",
+      "image_url": "https://opengraph.githubassets.com/53f8ca13f99f1485428dfcf4d0b0f9bf10fd90d2246960d274a92812d3c332a6/Anharmoniclabs/APieceofthePi",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-31T17:32:32Z",
+      "summary_ja": "Title: I used a Raspberry Pi 5's image processor to train a neural network\nArticle title: GitHub - Anharmoniclabs/APieceofthePi: paper / test · GitHub\nDescription: paper / test . Contribute to Anharmoniclabs/APieceofthePi development by creating an account on GitHub.\n\nArticle text:\nGitHub - Anharmoniclabs/APieceofthePi: paper / test · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvements, and fixes across GitH…"
+    },
+    {
+      "rank": 14,
+      "hn_id": 51136605,
+      "title": "Show HN: I gave Claude ears on a 6 year old laptop with 6 GB RAM",
+      "title_ja": "Show HN: I gave Claude ears on a 6 year old laptop with 6 GB RAM",
+      "hn_url": "https://news.ycombinator.com/item?id=51136605",
+      "source_url": "https://github.com/ryman-dev/oreille-mcp",
+      "image_url": "https://opengraph.githubassets.com/e14743d14f3d2dea8918e4fe33d404a6a158c9b9ba5d0406223b0f60d1da35e0/ryman-dev/oreille-mcp",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2026-12-31T18:18:49Z",
+      "summary_ja": "Title: Show HN: I gave Claude ears on a 6 year old laptop with 6 GB RAM\nArticle title: GitHub - ryman-dev/oreille-mcp: Give AI assistants ears on low-end PCs: local MCP server for timed transcripts, voice measures, sound tags and spectrograms. CPU only, no PyTorch, no API key. · GitHub\nDescription: Give AI assistants ears on low-end PCs: local MCP server for timed transcripts, voice measures, sound tags and spectrograms. CPU only, no PyTorch, no API key. - ryman-dev/oreille-mcp\n\nArticle text:\nGitHub - ryman-dev/oreille-mcp: Give AI assistants ears on low-end PCs: local MCP server for timed transcripts, voice measures, sound tags and spectrograms. CPU only, no PyTorch, no API key. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions C…"
+    },
+    {
+      "rank": 15,
+      "hn_id": 51130729,
+      "title": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
+      "title_ja": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
+      "hn_url": "https://news.ycombinator.com/item?id=51130729",
+      "source_url": "https://eitherway.io/posts/llm-engine-comparison/",
+      "image_url": "https://eitherway.io/img/posts/llm-engine-comparison/llm-engine-comparison-preview.png",
       "score": 1,
       "final_score": 1,
       "comments": 0,
-      "posted_at": "2026-12-31T09:51:31Z",
-      "summary_ja": "Title: A game where time only moves inside the flashlight beam (OpenAI internal)\nArticle title: X\n\nArticle text:\nX"
+      "posted_at": "2026-12-31T10:06:34Z",
+      "summary_ja": "Title: Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster\nArticle title: Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster | eitherway\nDescription: A comparison of three local LLM inference apps and engines: MLX, llama.cpp and Splash. Tested on a MacBook Pro M4 Pro with real-world scenarios.\n\nArticle text:\nVia, the one-eyed monster of eitherway\nComparison of Local LLM Engines: Same Model , Same M4 Pro, 3x Faster\nThe wild jungle of local LLM engines Quick intro into model variant descriptions / abbreviations\nTwo years ago I tried out local LLMs for the first time. Back then they were slow and error-prone, but recently I saw more and more impressive demos of local LLMs (see this demo of Muse Glimmer 1.5 from ariwilson on HackerNews ). So I thought I might give it another shot.\nThe problem is: How? Should I use Ollama? Splash? Unsloth? oMLX? LM Studio? Wha…"
     },
     {
-      "rank": 10,
-      "hn_id": 51130438,
-      "title": "Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]",
-      "title_ja": "Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]",
-      "hn_url": "https://news.ycombinator.com/item?id=51130438",
-      "source_url": "https://www.youtube.com/watch?v=rv9l90v4mnI",
+      "rank": 16,
+      "hn_id": 51135947,
+      "title": "Civoryx and the Business of AI Visibility",
+      "title_ja": "Civoryx and the Business of AI Visibility",
+      "hn_url": "https://news.ycombinator.com/item?id=51135947",
+      "source_url": "https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy",
       "score": 1,
       "final_score": 1,
       "comments": 0,
-      "posted_at": "2026-12-31T09:30:08Z",
-      "summary_ja": "Title: Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+      "posted_at": "2026-12-31T17:35:11Z",
+      "summary_ja": "Title: Civoryx and the Business of AI Visibility\nArticle title: Civoryx and the business of AI visibility | CyberWatch Desk\nDescription: Eleven websites helped an experimental fraud index acquire the trappings of an established authority. Their articles, the rise of billion-dollar AI visibility c…\n\nArticle text:\nSkip to content\nCyberWatch Desk Discovery. Evidence. Understanding.\nIndependent publication\nHome\nArticles\nActivity\nSearch Submit a tip\nSearch reporting Search Close\nTechnology \u0026 Media · Investigation\nA reputation built for machines: How AI visibility became a business\n1 A public service with a peculiar history\n2 Eleven websites in search of a subject\n3 Forty-two thousand citations, one AI referral\n4 From London to Silicon Valley\n5 An industry that acquired its own trade press\n6 Teaching a machine what to call you\n7 A price list for the world's media\n8 China's fourteen-dollar expe…"
     },
     {
-      "rank": 11,
+      "rank": 17,
       "hn_id": 51130461,
       "title": "Ask HN: Where I can read about AI assisted decompilation?",
       "title_ja": "Ask HN: Where I can read about AI assisted decompilation?",
@@ -151,18 +235,56 @@
       "summary_ja": "Title: Ask HN: Where I can read about AI assisted decompilation?\nHN text: Hi all, is there any blog regarding AI assisted decompilation flows? I guess Claude with new guide rails won't help me with this"
     },
     {
-      "rank": 12,
-      "hn_id": 51130729,
-      "title": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
-      "title_ja": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
-      "hn_url": "https://news.ycombinator.com/item?id=51130729",
-      "source_url": "https://eitherway.io/posts/llm-engine-comparison/",
-      "image_url": "https://eitherway.io/img/posts/llm-engine-comparison/llm-engine-comparison-preview.png",
+      "rank": 18,
+      "hn_id": 51136552,
+      "title": "Anthropic keeps on chugging, includes spyware in Claude Desktop [video]",
+      "title_ja": "Anthropic keeps on chugging, includes spyware in Claude Desktop [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=51136552",
+      "source_url": "https://www.youtube.com/watch?v=y982L9vAwN8",
       "score": 1,
       "final_score": 1,
       "comments": 0,
-      "posted_at": "2026-12-31T10:06:34Z",
-      "summary_ja": "Title: Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster\nArticle title: Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster | eitherway\nDescription: A comparison of three local LLM inference apps and engines: MLX, llama.cpp and Splash. Tested on a MacBook Pro M4 Pro with real-world scenarios.\n\nArticle text:\nVia, the one-eyed monster of eitherway\nComparison of Local LLM Engines: Same Model , Same M4 Pro, 3x Faster\nThe wild jungle of local LLM engines Quick intro into model variant descriptions / abbreviations\nTwo years ago I tried out local LLMs for the first time. Back then they were slow and error-prone, but recently I saw more and more impressive demos of local LLMs (see this demo of Muse Glimmer 1.5 from ariwilson on HackerNews ). So I thought I might give it another shot.\nThe problem is: How? Should I use Ollama? Splash? Unsloth? oMLX? LM Studio? Wha…"
+      "posted_at": "2026-12-31T18:15:24Z",
+      "summary_ja": "Title: Anthropic keeps on chugging, includes spyware in Claude Desktop [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+    },
+    {
+      "rank": 19,
+      "hn_id": 51130438,
+      "title": "Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]",
+      "title_ja": "Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]",
+      "hn_url": "https://news.ycombinator.com/item?id=51130438",
+      "source_url": "https://www.youtube.com/watch?v=rv9l90v4mnI",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-31T09:30:08Z",
+      "summary_ja": "Title: Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]\nArticle title: - YouTube\nDescription: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nArticle text:\n- YouTube Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy \u0026 Safety How YouTube works Test new features NFL Sunday Ticket"
+    },
+    {
+      "rank": 20,
+      "hn_id": 51130612,
+      "title": "A game where time only moves inside the flashlight beam (OpenAI internal)",
+      "title_ja": "A game where time only moves inside the flashlight beam (OpenAI internal)",
+      "hn_url": "https://news.ycombinator.com/item?id=51130612",
+      "source_url": "https://twitter.com/jankrom123/status/2138474705061310571",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-31T09:51:31Z",
+      "summary_ja": "Title: A game where time only moves inside the flashlight beam (OpenAI internal)\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 21,
+      "hn_id": 51135810,
+      "title": "Why Asia's Physical AI boom will be decided at the camera, not the model (2026)",
+      "title_ja": "Why Asia's Physical AI boom will be decided at the camera, not the model (2026)",
+      "hn_url": "https://news.ycombinator.com/item?id=51135810",
+      "source_url": "https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2026-12-31T17:26:57Z",
+      "summary_ja": "Title: Why Asia's Physical AI boom will be decided at the camera, not the model (2026)"
     }
   ]
 }

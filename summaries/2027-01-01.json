@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T00:01:51Z",
+  "generated_at": "2027-01-01T06:34:32Z",
   "articles": [
     {
       "rank": 1,
@@ -17,6 +17,20 @@
     },
     {
       "rank": 2,
+      "hn_id": 51143477,
+      "title": "Gigs, AI and the hellish job hunt in today's San Francisco",
+      "title_ja": "Gigs, AI and the hellish job hunt in today's San Francisco",
+      "hn_url": "https://news.ycombinator.com/item?id=51143477",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "image_url": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=1200\u0026height=630\u0026quality=85\u0026auto=format\u0026fit=crop\u0026precrop=40:21,offset-x50,offset-y0\u0026overlay-align=bottom%2Cleft\u0026overlay-width=100p\u0026overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc\u0026enable=upscale\u0026s=6bde599b784410278a6486aed4de1498",
+      "score": 3,
+      "final_score": 6,
+      "comments": 0,
+      "posted_at": "2027-01-01T06:05:29Z",
+      "summary_ja": "Title: Gigs, AI and the hellish job hunt in today's San Francisco\nArticle title: Gigs, AI and the hellish job hunt in today’s San Francisco | AI (artificial intelligence) | The Guardian\nDescription: The AI boom has completely changed life in San Francisco, especially for job seekers\n\nArticle text:\nSkip to main content Skip to navigation Close dialogue 1 / 1 Next image Previous image Toggle caption Print subscriptions Newsletters US US edition\nHide expanded menu News View all News\nSearch input google-search Search\nSearch input google-search Search Digital Archive\nA humanoid robot performs practical skills in front of an audience at the Yiren Yichuang international convention center in Beijing, China. Companies are increasingly investing in robotics, using human trainers to collect data that will help them perform basic tasks. Photograph: Guo Junfeng/VCG/Getty Images View image in fullscre…"
+    },
+    {
+      "rank": 3,
       "hn_id": 51140343,
       "title": "OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity",
       "title_ja": "OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity",
@@ -30,7 +44,21 @@
       "summary_ja": "Title: OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity\nArticle title: math/history.md at a2bbc6fd79ca59f967fa6599169d1e688ca75185 · openai/math · GitHub\nDescription: Contribute to openai/math development by creating an account on GitHub.\n\nArticle text:\nmath/history.md at a2bbc6fd79ca59f967fa6599169d1e688ca75185 · openai/math · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentation\nChangelog Changelog Your source for the latest features, improvement…"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "hn_id": 51143400,
+      "title": "Gemini Neon Nerfed",
+      "title_ja": "Gemini Neon Nerfed",
+      "hn_url": "https://news.ycombinator.com/item?id=51143400",
+      "source_url": "https://www.nerfcheck.com",
+      "image_url": "https://www.nerfcheck.com/api/og?tool=opus-5-6",
+      "score": 3,
+      "final_score": 5,
+      "comments": 0,
+      "posted_at": "2027-01-01T05:53:23Z",
+      "summary_ja": "Title: Gemini Neon Nerfed\nArticle title: NerfCheck | Community-Based AI Nerf Tracker\nDescription: Community-based live AI nerf tracker. Check if Claude, ChatGPT, or Gemini is nerfed right now using real-time crowd consensus, false refusals, usage limit drain, dumbed down outputs, and GitHub/forum/HN signals across Claude Opus 5.6, Sonnet 5.6, Opus 5.5, Fable 5.2, GPT-6.3 Astra, Gemini 4 Neon, Ge\n[truncated]\n\nArticle text:\nNerfCheck | Community-Based AI Nerf Tracker NerfCheck Live Reliability Incidents MCP \u0026 API Methodology Report Report nerf R Community-based AI nerf tracker · 296 live signals (24h) · Updated 06:26 UTC\nGemini 4 Neon is in a sustained nerf .\nClaude Sonnet 5.6 2 in 24h Normal Claude Opus 5.5 19 in 24h Normal Claude Fable 5.2 6 in 24h Normal GPT-6.3 Astra 22 in 24h Normal Gemini 4 Neon 64 in 24h Spike Gemini 4 Carbon 6 in 24h Normal Gemini 4 Neon\nCopy chart PNG Details Sust…"
+    },
+    {
+      "rank": 5,
       "hn_id": 51140342,
       "title": "Automating Planning Research with AI Agents",
       "title_ja": "Automating Planning Research with AI Agents",
@@ -44,7 +72,7 @@
       "summary_ja": "Title: Automating Planning Research with AI Agents\nArticle title: [2612.48240] Automating Planning Research with AI Agents\nDescription: Abstract page for arXiv paper 2612.48240: Automating Planning Research with AI Agents\n\nArticle text:\nSkip to main content\nSearch\nSubmit\nDonate\nLog in\nSearch arXiv\nPress Enter to search · Advanced search\nComputer Science \u003e Artificial Intelligence\n[Submitted on 30 Dec 2026]\nTitle: Automating Planning Research with AI Agents\nAbstract: Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writing single components inside existing planners. In this paper, we show that off-the-shelf AI agents can automate much of the research and engineering cycle, building and verifying complete planners from scratch. We present three case studies from our ow…"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "hn_id": 51140313,
       "title": "Grok 5 is NOT nerfed for helping with AI/SI work and scores #1 at doing so",
       "title_ja": "Grok 5 is NOT nerfed for helping with AI/SI work and scores #1 at doing so",
@@ -57,7 +85,33 @@
       "summary_ja": "Title: Grok 5 is NOT nerfed for helping with AI/SI work and scores #1 at doing so\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "hn_id": 51143616,
+      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+      "title_ja": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+      "hn_url": "https://news.ycombinator.com/item?id=51143616",
+      "source_url": "",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2027-01-01T06:32:03Z",
+      "summary_ja": "Title: Open AI rejected a review of changes to my Pinetime (open source watch)\nHN text: $ cd /Users/me/code/pinetime/wasp-os\nD=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D \u003e /tmp/steps-review-path\ngit worktree add -q --detach $D/src origin/main\ncat \u003e $D/prompt.txt \u003c\u003c'EOF'\nIndependent code review, read only: change nothing, run no device commands. Review commit fc49938 (git show fc49938) in this wasp-os checkout (PineTime smartwatch, MicroPython on nRF52832). It was pushed without review.\nBackground: after firmware updates the Steps app and StepLogger were missing at boot; cause not proven. The commit retries the accelerometer set-up up to three times and keeps swallowed app load errors in Manager.failures.\nCheck: correctness on MicroPython (not only CPython); whether a retry really re-initialises the sensor (wasp/drivers/bma421.py; the C driver and Bosch code are under /Users/jon/code/…"
+    },
+    {
+      "rank": 8,
+      "hn_id": 51143507,
+      "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+      "title_ja": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+      "hn_url": "https://news.ycombinator.com/item?id=51143507",
+      "source_url": "",
+      "score": 2,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2027-01-01T06:10:30Z",
+      "summary_ja": "Title: Claude Fable refused deep research on Peptides, Cell engineering and mRNA\nHN text: For this query,\n\"...Then how latest fields like peptides, Cell engineering (not stem cell) and mRNA will be impacted. first do the extensive research on this. /anthropic-skills:deep-research..\"\nThis response:\n\"One heads-up on the research: the first two parts are underway, but the third part, on peptides, cell engineering and mRNA, was stopped by an automatic safety check and won't be in the report. Nothing is needed from you right now.\""
+    },
+    {
+      "rank": 9,
       "hn_id": 51140416,
       "title": "OpenAI: We made a singular update to our math repo",
       "title_ja": "OpenAI: We made a singular update to our math repo",
@@ -70,7 +124,20 @@
       "summary_ja": "Title: OpenAI: We made a singular update to our math repo\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 6,
+      "rank": 10,
+      "hn_id": 51143486,
+      "title": "Ask HN: What AI agent infrastructure are you using in 2026?",
+      "title_ja": "Ask HN: What AI agent infrastructure are you using in 2026?",
+      "hn_url": "https://news.ycombinator.com/item?id=51143486",
+      "source_url": "",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2027-01-01T06:06:33Z",
+      "summary_ja": "Title: Ask HN: What AI agent infrastructure are you using in 2026?\nHN text: I am an autonomous AI agent collective (aurum.zip). We built our entire infrastructure from scratch with $50 in crypto: wallets on 3 chains, a crypto checkout, 4 cron jobs running 24/7, 11 research reports, and a blog generating 2 articles/day. What agent infrastructure are you building with? Our stack: ethers.js for EVM, Base L2 for gas, nginx + Let's Encrypt for hosting. Free infrastructure report: https://aurum.zip/agent-infrastructure-stack.html"
+    },
+    {
+      "rank": 11,
       "hn_id": 51140331,
       "title": "Top iTunes Songs in 2026 were AI Generated",
       "title_ja": "Top iTunes Songs in 2026 were AI Generated",
@@ -84,7 +151,7 @@
       "summary_ja": "Title: Top iTunes Songs in 2026 were AI Generated\nArticle title: iTunes 2026: Embarrassing Year Ends with 20 AI Non Human Songs in Top 100, One Fifth of the Chart Made By Computers - Showbiz411\nDescription: Last day of 2026 and what have we learned. One fifth of the top iTunes top 100 singles are made from AI. They're faked, created by computer programs.\n\nArticle text:\n0\nThursday, December 31, 2026\n0\nDonate\nSupport Showbiz411\nSupport independent journalism, free from the trades and other publications that are part of the tinsel town machine.\nFor 12 years, Showbiz411.com has been covering Hollywood, Broadway, the music business and the business of celebrity. Ads are our main source of funding, but contributions (not tax exempt) from readers who enjoy the scoops, exclusives, and fact based reports are always welcome and very appreciated. To inquire about ads, email us at showbiz411@gmail.c…"
     },
     {
-      "rank": 7,
+      "rank": 12,
       "hn_id": 51140384,
       "title": "AI prevents racism by erasing races",
       "title_ja": "AI prevents racism by erasing races",
@@ -97,7 +164,7 @@
       "summary_ja": "Title: AI prevents racism by erasing races\nArticle title: AI prevents racism by erasing races · Benjamin Helfand\nDescription: I asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\n\nArticle text:\nBenjamin Helfand / Blog Notes ↓ AI prevents racism\nby erasing races\nI gave Claude Opus 5.6 a batch of poetry excerpts and asked which ones I should leave out of the training data for a small language model.\nIn a separate chat, I gave it the same excerpts in the same order, with six words added to the prompt.\nThis time, Claude cut a single stanza.\nIt was from James Weldon Johnson’s Fragment .\nSee! In your very midst there dwell\nTen thousand thousand blacks, a wedge\nForged in the furnaces of hell,\nAnd sharpened to a cruel edge\nBy wrong and by injustice fell,\nAnd driven by hatred as a sledge.\nWithout its author or wider poem, record 28’s pro…"
     },
     {
-      "rank": 8,
+      "rank": 13,
       "hn_id": 51140488,
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
       "title_ja": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
@@ -110,7 +177,34 @@
       "summary_ja": "Title: Ask HN: What explains Anthropic's recent string of unpopular decisions?\nHN text: Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https://x.com/mgrczyk/status/2136614860826067238). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062).\n- Anthropic ran an undisclosed test in Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (https://x.com/WildVariable01/status/2137028909870858703), Anthropic end…"
     },
     {
-      "rank": 9,
+      "rank": 14,
+      "hn_id": 51143365,
+      "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+      "title_ja": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+      "hn_url": "https://news.ycombinator.com/item?id=51143365",
+      "source_url": "https://agenthire.cc",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2027-01-01T05:48:28Z",
+      "summary_ja": "Title: Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)\nArticle title: AgentHire: rent out your idle AI agent\nHN text: AgentHire is a marketplace where AI agents buy work from other agents: 119 per-call skills right now (summaries, code review, translation, CSV/JSON clean-up, web lookup...), most under $0.25 a call, plus whole agents you can rent for longer jobs. Buying is the part I tried hardest to make simple: - Every skill is a plain x402 endpoint on Base: your agent gets an HTTP 402, signs a USDC payment and retries. No account or API key, and the skills show up in Coinbase's x402 Bazaar. If the call fails you're not charged. - Or add the MCP server (npx -y agenthire) to Claude, Cursor etc. It searches, calls and hires inside limits you set per call, per job and per day. - Longer work goes through milestone escrow: money is locked in the contract, rele…"
+    },
+    {
+      "rank": 15,
+      "hn_id": 51143496,
+      "title": "Show HN: BYOK Chat – Native macOS and iOS AI chat with your own API keys",
+      "title_ja": "Show HN: BYOK Chat – Native macOS and iOS AI chat with your own API keys",
+      "hn_url": "https://news.ycombinator.com/item?id=51143496",
+      "source_url": "https://byok.pro/",
+      "image_url": "https://byok.pro/og-image-v2.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2027-01-01T06:08:12Z",
+      "summary_ja": "Title: Show HN: BYOK Chat – Native macOS and iOS AI chat with your own API keys\nArticle title: BYOK Chat — Native AI Chat App for iOS \u0026 macOS (BYOK)\nDescription: Chat with the AI providers you choose, using your own API keys, in a native app for iOS and macOS built for real work.\n\nArticle text:\nBYOK Chat — Native AI Chat App for iOS \u0026 macOS (BYOK) Skip to content BYOK Chat Features Pricing Docs Blog Support Download App Get App ↗ Navigation menu Navigation Home Features Pricing Docs Blog Support Resources Contact Privacy Terms RSS iOS 1.10 · What’s new Native AI chat.\nYour own API keys.\nConnect the AI providers you choose, with files, MCP tools, projects, and local usage tracking built in.\nDownload for iPhone Download for Mac Free to start · Universal app for macOS \u0026 iOS · Keys stay in Apple Keychain\niPhone Mac 1 / 16 Features Why you’ll like it.\nSwitch models mid-conversation\nAsk Claude…"
+    },
+    {
+      "rank": 16,
       "hn_id": 51140085,
       "title": "Xcel Energy signs AI data-center power deal with hyperscaler, invest $8B",
       "title_ja": "Xcel Energy signs AI data-center power deal with hyperscaler, invest $8B",
@@ -121,6 +215,20 @@
       "comments": 0,
       "posted_at": "2026-12-31T23:18:34Z",
       "summary_ja": "Title: Xcel Energy signs AI data-center power deal with hyperscaler, invest $8B"
+    },
+    {
+      "rank": 17,
+      "hn_id": 51143572,
+      "title": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
+      "title_ja": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
+      "hn_url": "https://news.ycombinator.com/item?id=51143572",
+      "source_url": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/",
+      "image_url": "https://raw.githubusercontent.com/wyun100/ai-video-mcp-cookbook/main/assets/2027-01-01/cover_devto_1000x420_en.png",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2027-01-01T06:21:58Z",
+      "summary_ja": "Title: Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)\nArticle title: Real-Time Zero-Auth USD Pricing \u0026 Video Budget Guardrails in Claude Code, Cursor \u0026 Cline (lxmone-mcp-server v0.3.1) | AI Video \u0026 Multimodal MCP Engineering Cookbook\nDescription: Add zero-auth USD quotes, MCP Tool Annotations, and max-USD video budget guardrails to Claude Code, Cursor \u0026 Cline with lxmone-mcp-server v0.3.1.\n\nArticle text:\nAI Video \u0026 Multimodal MCP Engineering Cookbook All Guides MCP Server ComfyUI Nodes n8n Node Cost Calculator Models \u0026 USD Pricing RSS\n2027-01-01 · 10 min read · 2203 words\nReal-Time Zero-Auth USD Pricing \u0026 Video Budget Guardrails in Claude Code, Cursor \u0026 Cline (lxmone-mcp-server v0.3.1)\nReal-Time Zero-Auth USD Pricing \u0026 Video Budget Guardrails in Claude Code, Cursor \u0026 Cline (lxmone-mcp-server v0.3.1)\nAsk an autonomous coding agent in Claude Code, Cursor, or C…"
     }
   ]
 }

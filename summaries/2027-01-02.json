@@ -1,9 +1,36 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T02:35:57Z",
+  "generated_at": "2027-01-02T09:58:01Z",
   "articles": [
     {
       "rank": 1,
+      "hn_id": 51158254,
+      "title": "AI swarm for testing ideas with synthetic customers",
+      "title_ja": "AI swarm for testing ideas with synthetic customers",
+      "hn_url": "https://news.ycombinator.com/item?id=51158254",
+      "source_url": "https://github.com/alexisvalentino/CrucibleFishSwarm",
+      "image_url": "https://opengraph.githubassets.com/ff5e19e08c35dbda7419438395987bf0130fbd29b3b3311c82d9b079e3d3f1d1/alexisvalentino/CrucibleFishSwarm",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:46:36Z",
+      "summary_ja": "Title: AI swarm for testing ideas with synthetic customers\nArticle title: GitHub - alexisvalentino/CrucibleFishSwarm: Multi-agent AI swarm for testing ideas with synthetic customers. · GitHub\nDescription: Multi-agent AI swarm for testing ideas with synthetic customers. - alexisvalentino/CrucibleFishSwarm\n\nArticle text:\nGitHub - alexisvalentino/CrucibleFishSwarm: Multi-agent AI swarm for testing ideas with synthetic customers. · GitHub\nSkip to content\nNavigation Menu\nSign in Products Platform GitHub Repository hosting, code review, and collaboration\nCopilot AI coding agent for tasks, projects, and automated work\nBuild \u0026 Ship Actions CI/CD and automation\nCode Quality Quality analysis, fixes, and enforcement\nCodespaces Cloud development environments\nSecure Code Security Vulnerability detection and remediation\nSecret Protection Secret scanning and leak prevention\nDevelopers Learn Documentati…"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51158217,
+      "title": "An AI disclosure scale for creative and technical works",
+      "title_ja": "An AI disclosure scale for creative and technical works",
+      "hn_url": "https://news.ycombinator.com/item?id=51158217",
+      "source_url": "https://madespec.org/",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:41:15Z",
+      "summary_ja": "Title: An AI disclosure scale for creative and technical works\nArticle title: MADE v1.0.0: Measure of AI in Design \u0026 Execution\nDescription: MADE is an AI disclosure scale for creative and technical works, separating design (Ideation) from production (Execution).\n\nArticle text:\nMADE v1.0.0: Measure of AI in Design \u0026 Execution\nMADE Project Files on GitHub\nSwitch to Dark Theme\nMADE: Measure of AI in Design \u0026 Execution\nAn AI disclosure scale for creative and technical works, separating\ndesign (Ideation) from production (Execution) .\nMADE (Measure of AI in Design \u0026 Execution) is a voluntary, author-declared rating framework for published creative and technical works, including software, games, written publications, visual art, and recorded music. It gives creators a clear way to communicate whether and how AI was used in their projects. What sets MADE apart from previous AI disclosure scales…"
+    },
+    {
+      "rank": 3,
       "hn_id": 51155328,
       "title": "Anthropic pledged to \"be transparent\" about their data collection in the future",
       "title_ja": "Anthropic pledged to \"be transparent\" about their data collection in the future",
@@ -16,7 +43,87 @@
       "summary_ja": "Title: Anthropic pledged to \"be transparent\" about their data collection in the future\nArticle title: X\n\nArticle text:\nX"
     },
     {
-      "rank": 2,
+      "rank": 4,
+      "hn_id": 51157970,
+      "title": "Claude Code vs. Codex CLI for Web Development – A Practical Comparison",
+      "title_ja": "Claude Code vs. Codex CLI for Web Development – A Practical Comparison",
+      "hn_url": "https://news.ycombinator.com/item?id=51157970",
+      "source_url": "https://jeemmo.com/insights/claude-code-vs-codex-web-development/",
+      "image_url": "https://jeemmo.com/assets/og-cover.png",
+      "score": 1,
+      "final_score": 2,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:01:51Z",
+      "summary_ja": "Title: Claude Code vs. Codex CLI for Web Development – A Practical Comparison\nArticle title: Claude Code vs Codex for Web Development: How I Use Both | Jeemmo\nDescription: Claude Code vs OpenAI Codex for real web development: which I use for each task, Codex as a second reviewer, and the precautions I take on live sites.\n\nArticle text:\nSkip to content\nWeb \u0026 App\nDevelopment\nWork\nServices\nPricing\nInsights\nAbout\nContact\nStart a project\nHome\nClaude Code vs Codex for web development\nClaude Code vs Codex for web development: how I use both\nI build websites and web applications with AI coding agents every day, from one-line CSS fixes to server work across several live sites. This is how I actually split the work between Claude Code and OpenAI Codex, with real examples, and the precautions I use to reduce the risk of mistakes on live sites.\nNeed a website or web app built this way? Email me at […"
+    },
+    {
+      "rank": 5,
+      "hn_id": 51158294,
+      "title": "AI Game Jam",
+      "title_ja": "AI Game Jam",
+      "hn_url": "https://news.ycombinator.com/item?id=51158294",
+      "source_url": "https://joinaigamejam.com/",
+      "image_url": "https://joinaigamejam.com/assets/jam-2027.jpg",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:52:52Z",
+      "summary_ja": "Title: AI Game Jam\nArticle title: Asmongold’s AI Game Jam · 2027\nDescription: Build a game in 28 days. Compete for $100,000 in cash prizes and 5,000 gifted subscriptions. January 1 – February 1, 2027.\n\nArticle text:\nSkip to content\nAI GAME JAM\nOverview Prizes Schedule Rules Trailers FAQ\nSign in Join Discord\nRetry\nAI GAME JAM\nSubmit a game Live finals Results Safety Participation Privacy Effects\n#asmongamejam\n×\n×\nSite effects\nShort sounds for clicks and successful actions. Off by default."
+    },
+    {
+      "rank": 6,
+      "hn_id": 51158257,
+      "title": "Ask HN: How many tokens were generated by LLMs in 2026?",
+      "title_ja": "Ask HN: How many tokens were generated by LLMs in 2026?",
+      "hn_url": "https://news.ycombinator.com/item?id=51158257",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:46:48Z",
+      "summary_ja": "Title: Ask HN: How many tokens were generated by LLMs in 2026?\nHN text: Hi. I'm looking at it mostly as an engineering estimation exercise. What are your educated guesses/estimates? P.S. In case it's not clear, I mean any sort of generative model, running anywhere."
+    },
+    {
+      "rank": 7,
+      "hn_id": 51157999,
+      "title": "Bring Your Reading into Claude",
+      "title_ja": "Bring Your Reading into Claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51157999",
+      "source_url": "https://claude.ai/plugins/id/plugin_01CeF7kXkeiwcCcEaxdpem6x",
+      "score": 1,
+      "final_score": 1,
+      "comments": 1,
+      "posted_at": "2027-01-02T09:06:58Z",
+      "summary_ja": "Title: Bring Your Reading into Claude"
+    },
+    {
+      "rank": 8,
+      "hn_id": 51158083,
+      "title": "Doing more with less in the age of AI",
+      "title_ja": "Doing more with less in the age of AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51158083",
+      "source_url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:21:55Z",
+      "summary_ja": "Title: Doing more with less in the age of AI\n\nArticle text:\nSkip to content Paolo Melchiorre home blog article howto talks code Home 2027 01 01 Doing more with less in the age of AI\nSome personal reflections on software craftsmanship, the joy of computing with limited resources, and why I hope the values of free software will shape the future of AI. © 2026 Paolo Melchiorre (CC BY-SA) “Sunlight filtering through a bare tree and reflecting on a partially frozen Swiss Alpine lake, with snow-covered mountains in the background.” As I do every year, I had planned to write a blog post about what I had done over the past year. But, being the procrastinator that I am, I managed to get through the last day of the year without publishing it. Looking back at the articles I published on this blog in 2026 , I realized that I had already written about many of the experiences I wanted to include in tha…"
+    },
+    {
+      "rank": 9,
+      "hn_id": 51158005,
+      "title": "Physical AI's big year came with warning signs of a possible slowdown",
+      "title_ja": "Physical AI's big year came with warning signs of a possible slowdown",
+      "hn_url": "https://news.ycombinator.com/item?id=51158005",
+      "source_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashes-of-a-possible-slowdown/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:08:11Z",
+      "summary_ja": "Title: Physical AI's big year came with warning signs of a possible slowdown"
+    },
+    {
+      "rank": 10,
       "hn_id": 51155421,
       "title": "Reasons to be optimistic about software engineering and AI",
       "title_ja": "Reasons to be optimistic about software engineering and AI",
@@ -27,6 +134,19 @@
       "comments": 0,
       "posted_at": "2027-01-02T02:28:11Z",
       "summary_ja": "Title: Reasons to be optimistic about software engineering and AI\nArticle title: Ten reasons to be optimistic about software engineering and AI\nDescription: In 2018, my job was typing out code. In 2026, I don’t know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for…\n\nArticle text:\nTen reasons to be optimistic about software engineering and AI\nIn 2018, my job was typing out code. In 2026, I don’t know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for tech companies to pay me at all. It’s easy to be pessimistic about the impact of AI on software engineering, but I think there are also some reasons to be optimistic. Let me try and list ten of them.\nFirst, when we look at AI that has become genuinely superhuman in other domains like chess, there’s still typically a few decades where human-AI par…"
+    },
+    {
+      "rank": 11,
+      "hn_id": 51158134,
+      "title": "Top Predictions for AI in 2027",
+      "title_ja": "Top Predictions for AI in 2027",
+      "hn_url": "https://news.ycombinator.com/item?id=51158134",
+      "source_url": "",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2027-01-02T09:30:10Z",
+      "summary_ja": "Title: Top Predictions for AI in 2027\nHN text: They say this will be the most momentous year yet. What changes do you expect?"
     }
   ]
 }

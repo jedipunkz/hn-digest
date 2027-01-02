@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T02:35:57Z",
+  "articles": [
+    {
+      "rank": 1,
+      "hn_id": 51155328,
+      "title": "Anthropic pledged to \"be transparent\" about their data collection in the future",
+      "title_ja": "Anthropic pledged to \"be transparent\" about their data collection in the future",
+      "hn_url": "https://news.ycombinator.com/item?id=51155328",
+      "source_url": "https://twitter.com/AnthropicAI/status/2138823724597948788",
+      "score": 2,
+      "final_score": 2,
+      "comments": 1,
+      "posted_at": "2027-01-02T02:16:00Z",
+      "summary_ja": "Title: Anthropic pledged to \"be transparent\" about their data collection in the future\nArticle title: X\n\nArticle text:\nX"
+    },
+    {
+      "rank": 2,
+      "hn_id": 51155421,
+      "title": "Reasons to be optimistic about software engineering and AI",
+      "title_ja": "Reasons to be optimistic about software engineering and AI",
+      "hn_url": "https://news.ycombinator.com/item?id=51155421",
+      "source_url": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
+      "score": 1,
+      "final_score": 1,
+      "comments": 0,
+      "posted_at": "2027-01-02T02:28:11Z",
+      "summary_ja": "Title: Reasons to be optimistic about software engineering and AI\nArticle title: Ten reasons to be optimistic about software engineering and AI\nDescription: In 2018, my job was typing out code. In 2026, I don’t know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for…\n\nArticle text:\nTen reasons to be optimistic about software engineering and AI\nIn 2018, my job was typing out code. In 2026, I don’t know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for tech companies to pay me at all. It’s easy to be pessimistic about the impact of AI on software engineering, but I think there are also some reasons to be optimistic. Let me try and list ten of them.\nFirst, when we look at AI that has become genuinely superhuman in other domains like chess, there’s still typically a few decades where human-AI par…"
+    }
+  ]
+}
